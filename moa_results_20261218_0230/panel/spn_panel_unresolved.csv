@@ -1,0 +1,7 @@
+gene,synonyms,protein_name,pathway,moa_class,essential_literature,rationale,probe_accession,probe_route,probe_pdb,reason
+ltaS,,Lipoteichoic acid synthase,lipoteichoic acid,cell_envelope,no,lipoteichoic acid synthase,,unresolved,,"no UniProt entry by gene, synonym or protein name"
+dxs,,1-deoxy-D-xylulose-5-phosphate synthase,isoprenoid MEP pathway,isoprenoid,yes,1-deoxy-D-xylulose-5-phosphate synthase; ThDP enzyme,,unresolved,,"no UniProt entry by gene, synonym or protein name"
+dxr,ispC,1-deoxy-D-xylulose 5-phosphate reductoisomerase,isoprenoid MEP pathway,isoprenoid,yes,DXP reductoisomerase; fosmidomycin target; Mg-dependent,,unresolved,,"no UniProt entry by gene, synonym or protein name"
+ispE,ychB,4-diphosphocytidyl-2-C-methyl-D-erythritol kinase,isoprenoid MEP pathway,isoprenoid,yes,CDP-ME kinase,,unresolved,,"no UniProt entry by gene, synonym or protein name"
+ispF,ygbB,"2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase",isoprenoid MEP pathway,isoprenoid,yes,MECDP synthase; Zn-dependent,,unresolved,,"no UniProt entry by gene, synonym or protein name"
+ispG,gcpE,4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin),isoprenoid MEP pathway,isoprenoid,yes,HMBPP synthase; Fe-S cluster,,unresolved,,"no UniProt entry by gene, synonym or protein name"

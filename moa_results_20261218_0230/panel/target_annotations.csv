@@ -1,0 +1,72 @@
+target,uniprot,gene,description,known_target,pathway,moa_class,essential_literature
+5WI5,Q97NQ4,murA,UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1,"UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1, murA",peptidoglycan precursor,cell_wall,yes
+AF-B8ZKN7-F1,B8ZKN7,murB,UDP-N-acetylenolpyruvoylglucosamine reductase,"UDP-N-acetylenolpyruvoylglucosamine reductase, murB",peptidoglycan precursor,cell_wall,yes
+AF-B8ZLC2-F1,B8ZLC2,murC,UDP-N-acetylmuramate--L-alanine ligase,"UDP-N-acetylmuramate--L-alanine ligase, murC",peptidoglycan precursor,cell_wall,yes
+AF-B8ZMZ6-F1,B8ZMZ6,murD,UDP-N-acetylmuramoylalanine--D-glutamate ligase,"UDP-N-acetylmuramoylalanine--D-glutamate ligase, murD",peptidoglycan precursor,cell_wall,yes
+AF-Q97PS1-F1,Q97PS1,murE,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--L-lysine ligase,"UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--L-lysine ligase, murE",peptidoglycan precursor,cell_wall,yes
+2AM1,Q8DNV6,murF,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,"UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase, murF",peptidoglycan precursor,cell_wall,yes
+AF-B8ZL54-F1,B8ZL54,mraY,Phospho-N-acetylmuramoyl-pentapeptide-transferase,"Phospho-N-acetylmuramoyl-pentapeptide-transferase, mraY",peptidoglycan precursor,cell_wall,yes
+AF-B8ZMZ7-F1,B8ZMZ7,murG,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,"UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase, murG",peptidoglycan precursor,cell_wall,yes
+1G95,Q97R46,glmU,Bifunctional protein GlmU,"Bifunctional protein GlmU, glmU",amino sugar synthesis,cell_wall,yes
+AF-B8ZLM2-F1,B8ZLM2,glmM,Phosphoglucosamine mutase,"Phosphoglucosamine mutase, glmM",amino sugar synthesis,cell_wall,yes
+AF-B8ZMG1-F1,B8ZMG1,alr,Alanine racemase,"Alanine racemase, alr",D-amino acid metabolism,cell_wall,yes
+AF-B8ZM66-F1,B8ZM66,ddl,D-alanine--D-alanine ligase,"D-alanine--D-alanine ligase, ddl",D-amino acid metabolism,cell_wall,yes
+1K25,O34006,pbp2x,,", pbp2x",peptidoglycan crosslinking,cell_wall,yes
+2WAD,P0A3M6,pbp2b,Penicillin-binding protein 2B,"Penicillin-binding protein 2B, pbp2b",peptidoglycan crosslinking,cell_wall,yes
+2V2F,Q9RET4,pbp1a,Penicillin-binding protein 1A,"Penicillin-binding protein 1A, pbp1a",peptidoglycan crosslinking,cell_wall,yes
+6FQB,Q8DNZ9,murT,Lipid II isoglutaminyl synthase (glutamine-hydrolyzing) subunit MurT,"Lipid II isoglutaminyl synthase (glutamine-hydrolyzing) subunit MurT, murT",lipid II amidation,cell_wall,yes
+6FQB,Q8DNZ8,gatD,Lipid II isoglutaminyl synthase (glutamine-hydrolyzing) subunit GatD,"Lipid II isoglutaminyl synthase (glutamine-hydrolyzing) subunit GatD, gatD",lipid II amidation,cell_wall,yes
+AF-B8ZQ14-F1,B8ZQ14,dltA,D-alanine--D-alanyl carrier protein ligase,"D-alanine--D-alanyl carrier protein ligase, dltA",teichoic acid D-alanylation,cell_envelope,no
+AF-A0A0H2ZQQ1-F1,A0A0H2ZQQ1,folA,Dihydrofolate reductase,"Dihydrofolate reductase, folA",folate,folate,yes
+AF-A0A0H2ZPY0-F1,A0A0H2ZPY0,folP,Dihydropteroate synthase,"Dihydropteroate synthase, folP",folate,folate,yes
+AF-A0A0H2UNA3-F1,A0A0H2UNA3,folC,tetrahydrofolate synthase,"tetrahydrofolate synthase, folC",folate,folate,yes
+2CG8,P59657,folK,Bifunctional folate synthesis protein,"Bifunctional folate synthesis protein, folK",folate,folate,yes
+AF-B8ZL26-F1,B8ZL26,folE,GTP cyclohydrolase 1,"GTP cyclohydrolase 1, folE",folate,folate,yes
+AF-B8ZMQ1-F1,B8ZMQ1,thyA,Thymidylate synthase,"Thymidylate synthase, thyA",thymidylate,folate,yes
+4Z2C,Q8DPM2,gyrA,DNA gyrase subunit A,"DNA gyrase subunit A, gyrA",DNA topology,dna,yes
+4Z2C,P0A4M0,gyrB,DNA gyrase subunit B,"DNA gyrase subunit B, gyrB",DNA topology,dna,yes
+2NOV,P72525,parC,DNA topoisomerase 4 subunit A,"DNA topoisomerase 4 subunit A, parC",DNA topology,dna,yes
+3FOE,Q59961,parE,DNA topoisomerase 4 subunit B,"DNA topoisomerase 4 subunit B, parE",DNA topology,dna,yes
+2AWA,O06672,dnaN,Beta sliding clamp,"Beta sliding clamp, dnaN",DNA replication,dna,yes
+AF-Q8DQ86-F1,Q8DQ86,dnaE,DNA polymerase III subunit alpha,"DNA polymerase III subunit alpha, dnaE",DNA replication,dna,yes
+AF-B8ZPV9-F1,B8ZPV9,ligA,DNA ligase,"DNA ligase, ligA",DNA replication,dna,yes
+AF-B8ZNW7-F1,B8ZNW7,rpoB,DNA-directed RNA polymerase subunit beta,"DNA-directed RNA polymerase subunit beta, rpoB",transcription,rna,yes
+AF-B8ZNW6-F1,B8ZNW6,rpoC,DNA-directed RNA polymerase subunit beta',"DNA-directed RNA polymerase subunit beta', rpoC",transcription,rna,yes
+AF-B8ZL02-F1,B8ZL02,def,Peptide deformylase,"Peptide deformylase, def",protein maturation,protein,yes
+AF-B8ZMJ8-F1,B8ZMJ8,fmt,Methionyl-tRNA formyltransferase,"Methionyl-tRNA formyltransferase, fmt",protein maturation,protein,yes
+AF-Q8DPV1-F1,Q8DPV1,map,Methionine aminopeptidase,"Methionine aminopeptidase, map",protein maturation,protein,yes
+AF-B8ZM55-F1,B8ZM55,ileS,Isoleucine--tRNA ligase,"Isoleucine--tRNA ligase, ileS",aminoacyl-tRNA synthesis,protein,yes
+4K47,B8ZKS5,leuS,Leucine--tRNA ligase,"Leucine--tRNA ligase, leuS",aminoacyl-tRNA synthesis,protein,yes
+9SHC,P67580,metG,Methionine--tRNA ligase,"Methionine--tRNA ligase, metG",aminoacyl-tRNA synthesis,protein,yes
+AF-Q8DQT8-F1,Q8DQT8,pheS,Phenylalanine--tRNA ligase alpha subunit,"Phenylalanine--tRNA ligase alpha subunit, pheS",aminoacyl-tRNA synthesis,protein,yes
+AF-B8ZM32-F1,B8ZM32,thrS,Threonine--tRNA ligase,"Threonine--tRNA ligase, thrS",aminoacyl-tRNA synthesis,protein,yes
+AF-B8ZKU0-F1,B8ZKU0,fusA,Elongation factor G,"Elongation factor G, fusA",translation elongation,protein,yes
+AF-B8ZJI3-F1,B8ZJI3,pth,Peptidyl-tRNA hydrolase,"Peptidyl-tRNA hydrolase, pth",translation quality control,protein,yes
+2Z6I,Q9FBC5,fabK,Probable nitronate monooxygenase,"Probable nitronate monooxygenase, fabK",fatty acid synthesis,fatty_acid,yes
+1OX0,Q9FBC2,fabF,3-oxoacyl-[acyl-carrier-protein] synthase 2,"3-oxoacyl-[acyl-carrier-protein] synthase 2, fabF",fatty acid synthesis,fatty_acid,yes
+AF-B8ZLI3-F1,B8ZLI3,fabH,Beta-ketoacyl-[acyl-carrier-protein] synthase III,"Beta-ketoacyl-[acyl-carrier-protein] synthase III, fabH",fatty acid synthesis,fatty_acid,yes
+AF-B8ZLJ0-F1,B8ZLJ0,fabZ,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,"3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ, fabZ",fatty acid synthesis,fatty_acid,yes
+AF-P0A2W1-F1,P0A2W1,acpP,Acyl carrier protein,"Acyl carrier protein, acpP",fatty acid synthesis,fatty_acid,yes
+7PJ3,P59206,ispH,Putative endo-beta-N-acetylglucosaminidase,"Putative endo-beta-N-acetylglucosaminidase, ispH",isoprenoid MEP pathway,isoprenoid,yes
+AF-P65505-F1,P65505,nadD,Probable nicotinate-nucleotide adenylyltransferase,"Probable nicotinate-nucleotide adenylyltransferase, nadD",NAD biosynthesis,cofactor,yes
+AF-B8ZKX7-F1,B8ZKX7,nadE,NH(3)-dependent NAD(+) synthetase,"NH(3)-dependent NAD(+) synthetase, nadE",NAD biosynthesis,cofactor,yes
+AF-A0A0H2ZRN9-F1,A0A0H2ZRN9,ribF,Riboflavin biosynthesis protein,"Riboflavin biosynthesis protein, ribF",riboflavin/FAD,cofactor,yes
+AF-B8ZNX4-F1,B8ZNX4,coaD,Phosphopantetheine adenylyltransferase,"Phosphopantetheine adenylyltransferase, coaD",coenzyme A,cofactor,yes
+AF-Q8DQ32-F1,Q8DQ32,coaE,Dephospho-CoA kinase,"Dephospho-CoA kinase, coaE",coenzyme A,cofactor,yes
+AF-Q8DMX2-F1,Q8DMX2,guaB,Inosine-5'-monophosphate dehydrogenase,"Inosine-5'-monophosphate dehydrogenase, guaB",purine nucleotide,nucleotide,yes
+AF-Q8DQY0-F1,Q8DQY0,pyrG,CTP synthase,"CTP synthase, pyrG",pyrimidine nucleotide,nucleotide,yes
+AF-Q97R83-F1,Q97R83,pyrH,Uridylate kinase,"Uridylate kinase, pyrH",pyrimidine nucleotide,nucleotide,yes
+AF-B8ZJJ5-F1,B8ZJJ5,purA,Adenylosuccinate synthetase,"Adenylosuccinate synthetase, purA",purine nucleotide,nucleotide,yes
+AF-A0A0H2ZNE0-F1,A0A0H2ZNE0,ftsZ,Cell division protein FtsZ,"Cell division protein FtsZ, ftsZ",cell division,division,yes
+AF-A0A0H2ZPT5-F1,A0A0H2ZPT5,ftsA,Cell division protein FtsA,"Cell division protein FtsA, ftsA",cell division,division,yes
+AF-Q8DNT8-F1,Q8DNT8,secA,Protein translocase subunit SecA,"Protein translocase subunit SecA, secA",protein export,export,yes
+AF-Q8DQ64-F1,Q8DQ64,lspA,Lipoprotein signal peptidase,"Lipoprotein signal peptidase, lspA",lipoprotein processing,export,yes
+4O8L,Q8DPM3,srtA,,", srtA",surface protein anchoring,virulence,no
+4ZGH,Q04IN8,ply,Pneumolysin,"Pneumolysin, ply",pore formation,virulence,no
+1GVM,P06653,lytA,Autolysin,"Autolysin, lytA",autolysis,virulence,no
+2VVZ,P62575,nanA,Sialidase A,"Sialidase A, nanA",host glycan cleavage,virulence,no
+1PSZ,P0A4G2,psaA,Manganese ABC transporter substrate-binding lipoprotein PsaA,"Manganese ABC transporter substrate-binding lipoprotein PsaA, psaA",manganese acquisition,metal,no
+7JJ8,Q8CWN2,adcA,Zinc-binding lipoprotein AdcA,"Zinc-binding lipoprotein AdcA, adcA",zinc acquisition,metal,no
+AF-B8ZPW9-F1,B8ZPW9,eno,Enolase,"Enolase, eno",glycolysis,metabolism,yes
+5M6D,I6L8L9,gap,Glyceraldehyde-3-phosphate dehydrogenase,"Glyceraldehyde-3-phosphate dehydrogenase, gap",glycolysis,metabolism,yes
+AF-B8ZQ84-F1,B8ZQ84,ldh,L-lactate dehydrogenase,"L-lactate dehydrogenase, ldh",fermentation,metabolism,no

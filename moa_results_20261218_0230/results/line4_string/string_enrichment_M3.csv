@@ -1,0 +1,52 @@
+category,term,number_of_genes,number_of_genes_in_background,ncbiTaxonId,inputGenes,preferredNames,p_value,fdr,description
+Process,GO:0044281,10,366,171101,"171101.spr0038,171101.spr0178,171101.spr0268,171101.spr0382,171101.spr0384,171101.spr0585,171101.spr0873,171101.spr1100,171101.spr1592,171101.spr1783","acpP,folC,sulC,fabF,fabZ,thyA,coaE,ldh,nadD,kdtB",1.44e-06,0.0016,Small molecule metabolic process
+Process,GO:0009058,11,574,171101,"171101.spr0038,171101.spr0178,171101.spr0268,171101.spr0382,171101.spr0384,171101.spr0585,171101.spr0873,171101.spr1408,171101.spr1580,171101.spr1592,171101.spr1783","acpP,folC,sulC,fabF,fabZ,thyA,coaE,def,fmt,nadD,kdtB",7.19e-06,0.0039,Biosynthetic process
+Process,GO:0019637,7,164,171101,"171101.spr0038,171101.spr0384,171101.spr0585,171101.spr0873,171101.spr1100,171101.spr1592,171101.spr1783","acpP,fabZ,thyA,coaE,ldh,nadD,kdtB",1.07e-05,0.0039,Organophosphate metabolic process
+Process,GO:0006796,7,187,171101,"171101.spr0038,171101.spr0384,171101.spr0585,171101.spr0873,171101.spr1100,171101.spr1592,171101.spr1783","acpP,fabZ,thyA,coaE,ldh,nadD,kdtB",2.57e-05,0.0055,Phosphate-containing compound metabolic process
+Process,GO:0090407,6,124,171101,"171101.spr0038,171101.spr0384,171101.spr0585,171101.spr0873,171101.spr1592,171101.spr1783","acpP,fabZ,thyA,coaE,nadD,kdtB",3.03e-05,0.0055,Organophosphate biosynthetic process
+Process,GO:0032787,4,42,171101,"171101.spr0038,171101.spr0382,171101.spr0384,171101.spr1100","acpP,fabF,fabZ,ldh",6.79e-05,0.0106,Monocarboxylic acid metabolic process
+Process,GO:0006633,3,18,171101,"171101.spr0038,171101.spr0382,171101.spr0384","acpP,fabF,fabZ",0.00012,0.0147,Fatty acid biosynthetic process
+Process,GO:0009245,2,4,171101,"171101.spr0038,171101.spr0384","acpP,fabZ",0.00019,0.0147,Lipid A biosynthetic process
+Process,GO:0015937,2,5,171101,"171101.spr0873,171101.spr1783","coaE,kdtB",0.00031,0.0228,Coenzyme A biosynthetic process
+Process,GO:0006753,5,127,171101,"171101.spr0585,171101.spr0873,171101.spr1100,171101.spr1592,171101.spr1783","thyA,coaE,ldh,nadD,kdtB",0.00048,0.029,Nucleoside phosphate metabolic process
+Process,GO:0008152,12,1103,171101,"171101.spr0038,171101.spr0178,171101.spr0268,171101.spr0382,171101.spr0384,171101.spr0585,171101.spr0873,171101.spr1100,171101.spr1408,171101.spr1580,171101.spr1592,171101.spr1783","acpP,folC,sulC,fabF,fabZ,thyA,coaE,ldh,def,fmt,nadD,kdtB",0.0006,0.0343,Metabolic process
+Component,GO:0005737,12,878,171101,"171101.spr0038,171101.spr0178,171101.spr0268,171101.spr0382,171101.spr0384,171101.spr0585,171101.spr0873,171101.spr1100,171101.spr1408,171101.spr1580,171101.spr1592,171101.spr1783","acpP,folC,sulC,fabF,fabZ,thyA,coaE,ldh,def,fmt,nadD,kdtB",3.8e-05,0.0031,Cytoplasm
+Keyword,KW-0173,2,3,171101,"171101.spr0873,171101.spr1783","coaE,kdtB",9.46e-05,0.0192,Coenzyme A biosynthesis
+Keyword,KW-0444,3,25,171101,"171101.spr0038,171101.spr0382,171101.spr0384","acpP,fabF,fabZ",0.00033,0.0192,Lipid biosynthesis
+Keyword,KW-0963,7,262,171101,"171101.spr0038,171101.spr0178,171101.spr0384,171101.spr0585,171101.spr0873,171101.spr1100,171101.spr1783","acpP,folC,fabZ,thyA,coaE,ldh,kdtB",0.00024,0.0192,Cytoplasm
+KEGG,spr01240,7,69,171101,"171101.spr0178,171101.spr0268,171101.spr0382,171101.spr0384,171101.spr0873,171101.spr1592,171101.spr1783","folC,sulC,fabF,fabZ,coaE,nadD,kdtB",2.56e-08,2.58e-06,Biosynthesis of cofactors
+KEGG,spr01100,11,387,171101,"171101.spr0038,171101.spr0178,171101.spr0268,171101.spr0382,171101.spr0384,171101.spr0585,171101.spr0873,171101.spr1100,171101.spr1580,171101.spr1592,171101.spr1783","acpP,folC,sulC,fabF,fabZ,thyA,coaE,ldh,fmt,nadD,kdtB",9.99e-08,5.05e-06,Metabolic pathways
+KEGG,spr00780,2,5,171101,"171101.spr0382,171101.spr0384","fabF,fabZ",0.00031,0.0105,Biotin metabolism
+KEGG,spr00790,2,9,171101,"171101.spr0178,171101.spr0268","folC,sulC",0.0011,0.0281,Folate biosynthesis
+KEGG,spr00770,2,11,171101,"171101.spr0873,171101.spr1783","coaE,kdtB",0.0017,0.034,Pantothenate and CoA biosynthesis
+KEGG,spr01212,2,12,171101,"171101.spr0382,171101.spr0384","fabF,fabZ",0.002,0.034,Fatty acid metabolism
+KEGG,spr00061,2,13,171101,"171101.spr0382,171101.spr0384","fabF,fabZ",0.0024,0.0344,Fatty acid biosynthesis
+InterPro,IPR004821,2,2,171101,"171101.spr1592,171101.spr1783","nadD,kdtB",3.16e-05,0.0315,Cytidyltransferase-like domain
+Pfam,PF01467,2,3,171101,"171101.spr1592,171101.spr1783","nadD,kdtB",9.46e-05,0.029,Cytidylyltransferase-like
+PMID,PMID:36114002,9,51,171101,"171101.spr0038,171101.spr0178,171101.spr0268,171101.spr0585,171101.spr0873,171101.spr1100,171101.spr1580,171101.spr1592,171101.spr1783","acpP,folC,sulC,thyA,coaE,ldh,fmt,nadD,kdtB",3.77e-13,3.31e-09,(2022) Listeria monocytogenes genes supporting growth under standard laboratory cultivation conditions and during macrophage infection.
+PMID,PMID:26562505,5,7,171101,"171101.spr0038,171101.spr0382,171101.spr0384,171101.spr0873,171101.spr1783","acpP,fabF,fabZ,coaE,kdtB",5.6e-11,2.46e-07,(2016) A Substrate Mimic Allows High-Throughput Assay of the FabA Protein and Consequently the Identification of a Novel Inhibitor of Pseudomonas aeruginosa FabA.
+PMID,PMID:32265440,5,8,171101,"171101.spr0038,171101.spr0382,171101.spr0384,171101.spr0873,171101.spr1783","acpP,fabF,fabZ,coaE,kdtB",1.49e-10,4.37e-07,(2020) Gating mechanism of elongating beta-ketoacyl-ACP synthases.
+PMID,PMID:24454817,5,29,171101,"171101.spr0178,171101.spr0268,171101.spr0873,171101.spr1592,171101.spr1783","folC,sulC,coaE,nadD,kdtB",2.97e-07,0.00065,(2014) Metabolic network analysis-based identification of antimicrobial drug targets in category A bioterrorism agents.
+PMID,PMID:36100979,3,7,171101,"171101.spr0038,171101.spr0382,171101.spr0384","acpP,fabF,fabZ",5.35e-06,0.0094,(2022) Unsaturated fatty acid synthesis in Enterococcus faecalis requires a specific enoyl-ACP reductase.
+PMID,PMID:35015509,2,2,171101,"171101.spr0873,171101.spr1783","coaE,kdtB",3.16e-05,0.0186,(2022) A d-Phenylalanine-Benzoxazole Derivative Reveals the Role of the Essential Enzyme Rv3603c in the Pantothenate Biosynthetic Pathway of Mycobacterium tuberculosis.
+PMID,PMID:35712348,2,2,171101,"171101.spr0873,171101.spr1783","coaE,kdtB",3.16e-05,0.0186,(2022) Structural Characterization of Mycobacterium abscessus Phosphopantetheine Adenylyl Transferase Ligand Interactions: Implications for Fragment-Based Drug Design.
+PMID,PMID:35744996,2,2,171101,"171101.spr0268,171101.spr1100","sulC,ldh",3.16e-05,0.0186,"(2022) CYP450 Epoxygenase Metabolites, Epoxyeicosatrienoic Acids, as Novel Anti-Inflammatory Mediators."
+PMID,PMID:34987490,2,2,171101,"171101.spr0873,171101.spr1783","coaE,kdtB",3.16e-05,0.0186,(2021) Evaluating the Genetic Capacity of Mycoplasmas for Coenzyme A Biosynthesis in a Search for New Anti-mycoplasma Targets.
+PMID,PMID:29162929,3,10,171101,"171101.spr0038,171101.spr0382,171101.spr0384","acpP,fabF,fabZ",1.82e-05,0.0186,(2017) Genomic assessment in Lactobacillus plantarum links the butyrogenic pathway with glutamine metabolism.
+PMID,PMID:26962082,2,2,171101,"171101.spr0178,171101.spr0268","folC,sulC",3.16e-05,0.0186,"(2016) Phylogenetic Analysis of Invasive Serotype 1 Pneumococcus in South Africa, 1989 to 2013."
+PMID,PMID:27610104,3,10,171101,"171101.spr0038,171101.spr0382,171101.spr0384","acpP,fabF,fabZ",1.82e-05,0.0186,(2016) The Response Regulator YycF Inhibits Expression of the Fatty Acid Biosynthesis Repressor FabT in Streptococcus pneumoniae.
+PMID,PMID:24085780,3,9,171101,"171101.spr0038,171101.spr0382,171101.spr0384","acpP,fabF,fabZ",1.28e-05,0.0186,(2013) The two functional enoyl-acyl carrier protein reductases of Enterococcus faecalis do not mediate triclosan resistance.
+PMID,PMID:22315614,2,2,171101,"171101.spr0268,171101.spr0585","sulC,thyA",3.16e-05,0.0186,(2012) Cotrimoxazole Prophylaxis Specifically Selects for Cotrimoxazole Resistance in Streptococcus mutans and Streptococcus sobrinus with Varied Polymorphisms in the Target Genes folA and folP.
+PMID,PMID:27725548,2,2,171101,"171101.spr0585,171101.spr1100","thyA,ldh",3.16e-05,0.0186,(....) Drug-induced Pneumonitis Following the Administration of TAS-102.
+PMID,PMID:37097155,2,3,171101,"171101.spr0585,171101.spr1100","thyA,ldh",9.46e-05,0.0378,(2023) Development of a Serum-Free Medium To Aid Large-Scale Production of Mycoplasma-Based Therapies.
+PMID,PMID:33384970,2,3,171101,"171101.spr0873,171101.spr1783","coaE,kdtB",9.46e-05,0.0378,(2020) Vitamin in the Crosshairs: Targeting Pantothenate and Coenzyme A Biosynthesis for New Antituberculosis Agents.
+PMID,PMID:28045020,2,3,171101,"171101.spr0382,171101.spr0384","fabF,fabZ",9.46e-05,0.0378,(2017) Structural characterisation of the fatty acid biosynthesis enzyme FabF from the pathogen Listeria monocytogenes.
+PMID,PMID:27676316,2,3,171101,"171101.spr0873,171101.spr1783","coaE,kdtB",9.46e-05,0.0378,(2016) Validation of CoaBC as a Bactericidal Target in the Coenzyme A Pathway of Mycobacterium tuberculosis.
+PMID,PMID:24082790,2,3,171101,"171101.spr0382,171101.spr0384","fabF,fabZ",9.46e-05,0.0378,(2013) The use of platensimycin and platencin to fight antibiotic resistance.
+PMID,PMID:22558350,2,3,171101,"171101.spr0382,171101.spr0384","fabF,fabZ",9.46e-05,0.0378,(2012) Disrupting the Acyl Carrier ProteinSpoT interaction in vivo: identification of ACP residues involved in the interaction and consequence on growth.
+PMID,PMID:20941840,2,3,171101,"171101.spr0038,171101.spr0382","acpP,fabF",9.46e-05,0.0378,(2010) A rainbow coalition of lipid transcriptional regulators.
+NetworkNeighborAL,CL:836,3,10,171101,"171101.spr0178,171101.spr0268,171101.spr0585","folC,sulC,thyA",1.82e-05,0.0087,Pteridine-containing compound metabolic process
+NetworkNeighborAL,CL:886,3,17,171101,"171101.spr0038,171101.spr0382,171101.spr0384","acpP,fabF,fabZ",0.0001,0.016,"Fatty acid metabolic process, and Monooxygenase activity"
+NetworkNeighborAL,CL:750,4,61,171101,"171101.spr0178,171101.spr0268,171101.spr0585,171101.spr1783","folC,sulC,thyA,kdtB",0.0003,0.0213,"Nucleoside monophosphate metabolic process, and Pteridine-containing compound metabolic process"
+NetworkNeighborAL,CL:837,2,5,171101,"171101.spr0178,171101.spr0268","folC,sulC",0.00031,0.0213,Folate biosynthesis
+NetworkNeighborAL,CL:892,2,5,171101,"171101.spr0382,171101.spr0384","fabF,fabZ",0.00031,0.0213,"Biotin metabolism, and Fatty acid elongation"

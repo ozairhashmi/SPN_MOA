@@ -1,0 +1,66 @@
+consensus_rank,target,target_label,rank_product,mean_rank,best_rank,worst_rank,mean_consensus_z,best_consensus_z,borda,mean_affinity,qc_flag,n_actives,n_background
+1,AF-B8ZLM2-F1,AF-B8ZLM2-F1 (glmM; Phosphoglucosamine mutase),3.728,6.4,1,15,-2.6508,-3.4082,298,-7.659,,5,24
+2,1PSZ,1PSZ (psaA; Manganese ABC transporter substrate-binding lipoprotein PsaA),4.196,15.8,1,50,-2.4381,-4.215,251,-6.751,,5,24
+3,2WAD,2WAD (pbp2b; Penicillin-binding protein 2B),4.743,6.2,1,12,-2.6383,-3.2749,299,-8.555,,5,24
+4,4ZGH,4ZGH (ply; Pneumolysin),7.036,9.6,2,17,-2.2019,-4.0331,282,-6.827,,5,24
+5,6FQB,6FQB (gatD; Lipid II isoglutaminyl synthase (glutamine-hydrolyzing) subunit GatD),7.58,8.2,5,13,-2.1691,-3.6498,289,-6.872,,5,24
+6,AF-Q8DQY0-F1,AF-Q8DQY0-F1 (pyrG; CTP synthase),8.254,11.4,3,24,-2.0948,-3.7519,273,-7.408,,5,24
+7,AF-B8ZNX4-F1,AF-B8ZNX4-F1 (coaD; Phosphopantetheine adenylyltransferase),9.692,19.0,2,48,-2.0727,-3.9481,235,-8.034,,5,24
+8,2VVZ,2VVZ (nanA; Sialidase A),11.459,18.8,3,49,-1.9309,-3.4594,236,-7.657,,5,24
+9,AF-B8ZNW7-F1,AF-B8ZNW7-F1 (rpoB; DNA-directed RNA polymerase subunit beta),14.844,29.4,4,65,-0.653,-3.3267,183,-6.367,,5,24
+10,AF-B8ZL54-F1,AF-B8ZL54-F1 (mraY; Phospho-N-acetylmuramoyl-pentapeptide-transferase),15.794,17.0,10,30,-1.7338,-3.2502,245,-7.072,,5,24
+11,AF-A0A0H2UNA3-F1,AF-A0A0H2UNA3-F1 (folC; tetrahydrofolate synthase),17.881,23.0,4,40,-1.7695,-2.9694,215,-9.718,,5,24
+12,AF-B8ZJJ5-F1,AF-B8ZJJ5-F1 (purA; Adenylosuccinate synthetase),19.563,21.6,14,43,-1.6831,-3.1184,222,-9.21,,5,24
+13,AF-B8ZKU0-F1,AF-B8ZKU0-F1 (fusA; Elongation factor G),20.054,28.6,6,52,-1.6942,-3.6033,187,-7.475,,5,24
+14,AF-A0A0H2ZPY0-F1,AF-A0A0H2ZPY0-F1 (folP; Dihydropteroate synthase),20.38,33.0,3,63,-1.4243,-2.211,165,-5.633,,5,24
+15,7JJ8,7JJ8 (adcA; Zinc-binding lipoprotein AdcA),20.671,27.0,8,56,-1.4166,-1.7565,195,-7.264,,5,24
+16,2NOV,2NOV (parC; DNA topoisomerase 4 subunit A),21.009,25.0,8,49,-1.4909,-1.8442,205,-8.274,,5,24
+17,AF-Q8DPV1-F1,AF-Q8DPV1-F1 (map; Methionine aminopeptidase),21.127,24.0,9,41,-1.6516,-3.1363,210,-7.166,,5,24
+18,9SHC,9SHC (metG; Methionine--tRNA ligase),21.411,27.2,6,60,-1.4473,-2.3222,194,-8.631,,5,24
+19,AF-B8ZMZ7-F1,AF-B8ZMZ7-F1 (murG; UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase),22.003,29.6,9,58,-1.4909,-3.3664,182,-8.69,,5,24
+20,AF-B8ZPV9-F1,AF-B8ZPV9-F1 (ligA; DNA ligase),22.476,35.2,2,59,-1.2891,-2.446,154,-7.9,,5,24
+21,1G95,1G95 (glmU; Bifunctional protein GlmU),23.08,30.4,6,55,-1.4343,-2.1493,178,-5.399,,5,24
+22,1K25,1K25 (pbp2x),23.099,25.8,10,41,-1.6088,-2.6407,201,-7.67,,5,24
+23,AF-B8ZL02-F1,AF-B8ZL02-F1 (def; Peptide deformylase),24.098,33.0,5,60,-1.1955,-2.0011,165,-5.876,,5,24
+24,AF-Q8DNT8-F1,AF-Q8DNT8-F1 (secA; Protein translocase subunit SecA),24.156,26.2,12,40,-1.4689,-2.6958,199,-6.671,,5,24
+25,AF-B8ZKX7-F1,AF-B8ZKX7-F1 (nadE; NH(3)-dependent NAD(+) synthetase),24.293,28.0,11,46,-1.4811,-2.4395,190,-9.441,,5,24
+26,AF-B8ZLC2-F1,AF-B8ZLC2-F1 (murC; UDP-N-acetylmuramate--L-alanine ligase),24.908,33.4,6,58,-1.3262,-3.2125,163,-8.834,,5,24
+27,5WI5,5WI5 (murA; UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1),25.03,26.0,18,38,-1.5816,-3.09,200,-9.726,,5,24
+28,AF-B8ZLJ0-F1,AF-B8ZLJ0-F1 (fabZ; 3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ),25.383,29.0,8,42,-1.467,-2.6283,185,-6.228,,5,24
+29,1GVM,1GVM (lytA; Autolysin),26.847,29.8,12,45,-1.3703,-2.0017,181,-7.089,,5,24
+30,AF-B8ZJI3-F1,AF-B8ZJI3-F1 (pth; Peptidyl-tRNA hydrolase),26.915,34.0,11,64,-1.0471,-1.9109,160,-6.744,,5,24
+31,5M6D,5M6D (gap; Glyceraldehyde-3-phosphate dehydrogenase),28.45,38.6,4,54,-1.333,-2.9314,137,-7.407,,5,24
+32,AF-B8ZMJ8-F1,AF-B8ZMJ8-F1 (fmt; Methionyl-tRNA formyltransferase),28.98,33.0,13,60,-1.3289,-2.1829,165,-8.964,,5,24
+33,AF-B8ZNW6-F1,AF-B8ZNW6-F1 (rpoC; DNA-directed RNA polymerase subunit beta'),29.103,32.4,15,57,-1.3694,-2.3332,168,-7.298,,5,24
+34,AF-Q97PS1-F1,AF-Q97PS1-F1 (murE; UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--L-lysine ligase),29.396,39.0,7,61,-1.011,-1.4477,135,-7.808,,5,24
+35,AF-P65505-F1,AF-P65505-F1 (nadD; Probable nicotinate-nucleotide adenylyltransferase),29.876,31.2,21,46,-1.393,-2.3286,174,-8.526,,5,24
+36,AF-A0A0H2ZPT5-F1,AF-A0A0H2ZPT5-F1 (ftsA; Cell division protein FtsA),30.068,33.8,16,57,-1.2814,-2.9687,161,-8.226,,5,24
+37,1OX0,1OX0 (fabF; 3-oxoacyl-[acyl-carrier-protein] synthase 2),30.135,34.6,10,55,-1.2013,-2.1357,157,-6.277,,5,24
+38,AF-Q97R83-F1,AF-Q97R83-F1 (pyrH; Uridylate kinase),30.303,40.8,7,64,-1.2285,-3.5358,126,-6.746,,5,24
+39,AF-Q8DQT8-F1,AF-Q8DQT8-F1 (pheS; Phenylalanine--tRNA ligase alpha subunit),30.506,34.6,10,50,-1.3741,-3.3532,157,-8.943,,5,24
+40,AF-B8ZQ84-F1,AF-B8ZQ84-F1 (ldh; L-lactate dehydrogenase),31.404,36.8,11,59,-1.2645,-2.1392,146,-7.109,,5,24
+41,4K47,4K47 (leuS; Leucine--tRNA ligase),31.763,33.4,18,44,-1.3783,-3.1057,163,-8.788,,5,24
+42,AF-B8ZKN7-F1,AF-B8ZKN7-F1 (murB; UDP-N-acetylenolpyruvoylglucosamine reductase),31.796,42.8,9,65,-0.5277,-1.1447,116,-8.205,,5,24
+43,2AM1,2AM1 (murF; UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase),32.735,37.0,17,65,-0.9602,-2.0843,145,-9.108,,5,24
+44,AF-B8ZL26-F1,AF-B8ZL26-F1 (folE; GTP cyclohydrolase 1),34.5,36.8,22,57,-1.2184,-1.8712,146,-5.653,,5,24
+45,AF-B8ZPW9-F1,AF-B8ZPW9-F1 (eno; Enolase),35.051,36.4,25,51,-1.2367,-2.6924,148,-8.129,,5,24
+46,AF-B8ZQ14-F1,AF-B8ZQ14-F1 (dltA; D-alanine--D-alanyl carrier protein ligase),35.35,36.6,23,50,-1.1336,-2.0905,147,-7.561,,5,24
+47,AF-P0A2W1-F1,AF-P0A2W1-F1 (acpP; Acyl carrier protein),35.536,36.4,24,44,-1.1792,-2.405,148,-6.778,,5,24
+48,AF-B8ZM55-F1,AF-B8ZM55-F1 (ileS; Isoleucine--tRNA ligase),36.675,37.4,27,47,-1.1172,-1.9979,143,-9.344,,5,24
+49,AF-Q8DQ32-F1,AF-Q8DQ32-F1 (coaE; Dephospho-CoA kinase),36.805,37.6,31,53,-1.1797,-2.3312,142,-7.394,,5,24
+50,7PJ3,7PJ3 (ispH; Putative endo-beta-N-acetylglucosaminidase),36.819,40.6,18,63,-1.0885,-1.9713,127,-6.226,,5,24
+51,2CG8,2CG8 (folK; Bifunctional folate synthesis protein),37.682,40.0,23,65,-1.0926,-2.7321,130,-5.38,,5,24
+52,AF-A0A0H2ZRN9-F1,AF-A0A0H2ZRN9-F1 (ribF; Riboflavin biosynthesis protein),38.958,41.0,23,62,-1.1041,-2.2366,125,-8.97,,5,24
+53,4Z2C,4Z2C (gyrB; DNA gyrase subunit B),39.106,41.8,22,61,-1.1705,-2.6198,121,-7.087,,5,24
+54,AF-B8ZM66-F1,AF-B8ZM66-F1 (ddl; D-alanine--D-alanine ligase),40.066,42.4,20,58,-1.152,-3.0795,118,-6.649,,5,24
+55,AF-B8ZLI3-F1,AF-B8ZLI3-F1 (fabH; Beta-ketoacyl-[acyl-carrier-protein] synthase III),40.206,44.6,16,60,-0.9668,-1.5628,107,-7.983,,5,24
+56,AF-B8ZM32-F1,AF-B8ZM32-F1 (thrS; Threonine--tRNA ligase),40.786,43.4,19,55,-0.9838,-1.8249,113,-6.601,,5,24
+57,4O8L,4O8L (srtA),41.309,42.4,30,56,-1.1095,-2.4573,118,-7.902,,5,24
+58,AF-A0A0H2ZNE0-F1,AF-A0A0H2ZNE0-F1 (ftsZ; Cell division protein FtsZ),44.28,44.6,35,49,-1.0251,-1.9763,107,-6.749,,5,24
+59,AF-B8ZMZ6-F1,AF-B8ZMZ6-F1 (murD; UDP-N-acetylmuramoylalanine--D-glutamate ligase),44.944,45.4,37,52,-0.9585,-1.7312,103,-6.045,,5,24
+60,AF-Q8DQ64-F1,AF-Q8DQ64-F1 (lspA; Lipoprotein signal peptidase),45.061,47.0,26,58,-0.937,-2.655,95,-6.598,,5,24
+61,AF-Q8DQ86-F1,AF-Q8DQ86-F1 (dnaE; DNA polymerase III subunit alpha),48.679,50.0,30,58,-0.8405,-1.6209,80,-6.462,,5,24
+62,AF-B8ZMQ1-F1,AF-B8ZMQ1-F1 (thyA; Thymidylate synthase),48.878,51.2,31,64,-0.5187,-1.494,74,-8.593,,5,24
+63,AF-A0A0H2ZQQ1-F1,AF-A0A0H2ZQQ1-F1 (folA; Dihydrofolate reductase),50.547,51.4,37,62,-0.7673,-1.728,73,-8.698,,5,24
+64,AF-B8ZMG1-F1,AF-B8ZMG1-F1 (alr; Alanine racemase),57.809,58.0,51,63,-0.5208,-1.1056,40,-6.15,,5,24
+65,AF-Q8DMX2-F1,AF-Q8DMX2-F1 (guaB; Inosine-5'-monophosphate dehydrogenase),60.27,60.4,54,65,-0.46,-1.7042,28,-6.848,,5,24

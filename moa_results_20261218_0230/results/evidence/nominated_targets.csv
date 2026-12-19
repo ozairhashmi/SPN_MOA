@@ -1,0 +1,55 @@
+identifier,uniprot,protein_name,nominated_by,n_lines,compounds,n_compounds
+acpP,P0A2W1,Acyl carrier protein,docking,1,ketoconazole,1
+adcA,Q8CWN2,Zinc-binding lipoprotein AdcA,docking,1,BA-II-19;amitriptyline;ciprofloxacin;methotrexate,4
+coaD,B8ZNX4,Phosphopantetheine adenylyltransferase,docking,1,MTM-I-74_86;MTM-II-41;MTM-II-62;dexamethasone;ketoconazole;levofloxacin;methotrexate;novobiocin;warfarin,9
+coaE,Q8DQ32,Dephospho-CoA kinase,docking,1,cetirizine,1
+ddl,B8ZM66,D-alanine--D-alanine ligase,docking,1,amitriptyline;celecoxib;ketoconazole;novobiocin;warfarin,5
+def,B8ZL02,Peptide deformylase,docking,1,FAS-I-53a,1
+dnaE,Q8DQ86,DNA polymerase III subunit alpha,docking,1,ciprofloxacin;levofloxacin,2
+fabF,Q9FBC2,3-oxoacyl-[acyl-carrier-protein] synthase 2,docking,1,BA-II-19,1
+fabZ,B8ZLJ0,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,docking,1,MTM-I-74_86;dexamethasone;diazepam,3
+fmt,B8ZMJ8,Methionyl-tRNA formyltransferase,docking,1,benzylpenicillin;loratadine;omeprazole,3
+folA,A0A0H2ZQQ1,Dihydrofolate reductase,docking,1,ciprofloxacin,1
+folC,A0A0H2UNA3,tetrahydrofolate synthase,docking,1,MTM-I-74_86;cetirizine,2
+folE,B8ZL26,GTP cyclohydrolase 1,docking,1,cetirizine;loratadine,2
+folK,P59657,Bifunctional folate synthesis protein,docking,1,amitriptyline;celecoxib;novobiocin;warfarin,4
+folP,A0A0H2ZPY0,Dihydropteroate synthase,docking,1,BA-II-19;amitriptyline;celecoxib;diazepam,4
+ftsA,A0A0H2ZPT5,Cell division protein FtsA,docking,1,cetirizine;hydrochlorothiazide;ketoconazole;methotrexate;omeprazole,5
+ftsZ,A0A0H2ZNE0,Cell division protein FtsZ,docking,1,levofloxacin,1
+fusA,B8ZKU0,Elongation factor G,docking,1,MTM-II-41;MTM-II-62;cetirizine;loratadine,4
+gap,I6L8L9,Glyceraldehyde-3-phosphate dehydrogenase,docking,1,MTM-II-62;benzylpenicillin;dexamethasone;levofloxacin;loratadine;methotrexate,6
+gatD,Q8DNZ8,Lipid II isoglutaminyl synthase (glutamine-hydrolyzing) subunit GatD,docking,1,MTM-I-74_86;MTM-II-41;MTM-II-62;benzylpenicillin;ciprofloxacin;warfarin,6
+glmM,B8ZLM2,Phosphoglucosamine mutase,docking,1,BA-II-19;FAS-I-53a;MTM-II-62;benzylpenicillin;cetirizine;omeprazole;sulfamethoxazole;triclosan;warfarin,9
+glmU,Q97R46,Bifunctional protein GlmU,docking,1,BA-II-19;amitriptyline;benzylpenicillin;diazepam;tamoxifen,5
+guaB,Q8DMX2,Inosine-5'-monophosphate dehydrogenase,docking,1,amitriptyline;dexamethasone;diazepam;naproxen,4
+gyrB,P0A4M0,DNA gyrase subunit B,docking,1,amitriptyline,1
+ispH,P59206,Putative endo-beta-N-acetylglucosaminidase,docking,1,ciprofloxacin,1
+ldh,B8ZQ84,L-lactate dehydrogenase,docking,1,dexamethasone;ketoconazole;loratadine;novobiocin,4
+leuS,B8ZKS5,Leucine--tRNA ligase,docking,1,dexamethasone;loratadine;warfarin,3
+ligA,B8ZPV9,DNA ligase,docking,1,BA-II-19;benzylpenicillin;omeprazole,3
+lytA,P06653,Autolysin,docking,1,amitriptyline;cetirizine;diazepam;tamoxifen,4
+map,Q8DPV1,Methionine aminopeptidase,docking,1,MTM-I-74_86,1
+metG,P67580,Methionine--tRNA ligase,docking,1,MTM-I-74_86;celecoxib,2
+murB,B8ZKN7,UDP-N-acetylenolpyruvoylglucosamine reductase,docking,1,celecoxib;cetirizine;ciprofloxacin;levofloxacin;verapamil,5
+murC,B8ZLC2,UDP-N-acetylmuramate--L-alanine ligase,docking,1,FAS-I-53a;celecoxib,2
+murE,Q97PS1,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--L-lysine ligase,docking,1,ciprofloxacin;diazepam;furosemide;ketoconazole;methotrexate;novobiocin;omeprazole;sulfamethoxazole;verapamil;warfarin,10
+murF,Q8DNV6,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,docking,1,diazepam;ketoconazole;methotrexate;verapamil,4
+murG,B8ZMZ7,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,docking,1,MTM-I-74_86;MTM-II-41;benzylpenicillin;levofloxacin;loratadine,5
+nadD,P65505,Probable nicotinate-nucleotide adenylyltransferase,docking,1,dexamethasone;levofloxacin;loratadine;methotrexate,4
+nanA,P62575,Sialidase A,docking,1,FAS-I-53a;MTM-II-41;MTM-II-62;benzylpenicillin;dexamethasone;hydrochlorothiazide;levofloxacin,7
+parC,P72525,DNA topoisomerase 4 subunit A,docking,1,BA-II-19;levofloxacin;tamoxifen,3
+pbp2b,P0A3M6,Penicillin-binding protein 2B,docking,1,BA-II-19;FAS-I-53a;MTM-I-74_86;MTM-II-62;ciprofloxacin;furosemide;methotrexate;novobiocin;omeprazole;sulfamethoxazole,10
+pbp2x,O34006,1K25,docking,1,MTM-II-62;celecoxib;cetirizine;loratadine,4
+pheS,Q8DQT8,Phenylalanine--tRNA ligase alpha subunit,docking,1,MTM-II-41,1
+ply,Q04IN8,Pneumolysin,docking,1,MTM-II-41;MTM-II-62;celecoxib;cetirizine;warfarin,5
+psaA,P0A4G2,Manganese ABC transporter substrate-binding lipoprotein PsaA,docking,1,MTM-I-74_86;MTM-II-41;MTM-II-62;benzylpenicillin;omeprazole,5
+pth,B8ZJI3,Peptidyl-tRNA hydrolase,docking,1,ketoconazole;omeprazole,2
+purA,B8ZJJ5,Adenylosuccinate synthetase,docking,1,novobiocin;omeprazole,2
+pyrG,Q8DQY0,CTP synthase,docking,1,BA-II-19;MTM-I-74_86;MTM-II-41;amitriptyline;dexamethasone;ketoconazole;novobiocin,7
+pyrH,Q97R83,Uridylate kinase,docking,1,MTM-II-41;celecoxib;diazepam,3
+ribF,A0A0H2ZRN9,Riboflavin biosynthesis protein,docking,1,ketoconazole;levofloxacin;novobiocin,3
+rpoB,B8ZNW7,DNA-directed RNA polymerase subunit beta,docking,1,BA-II-19;FAS-I-53a;amitriptyline;benzylpenicillin;celecoxib;furosemide;methotrexate;omeprazole;warfarin,9
+rpoC,B8ZNW6,DNA-directed RNA polymerase subunit beta',docking,1,dexamethasone;diazepam;loratadine,3
+secA,Q8DNT8,Protein translocase subunit SecA,docking,1,diazepam;methotrexate;warfarin,3
+thrS,B8ZM32,Threonine--tRNA ligase,docking,1,novobiocin,1
+thyA,B8ZMQ1,Thymidylate synthase,docking,1,tamoxifen,1
