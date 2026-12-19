@@ -1,0 +1,30 @@
+uniprot,gene,protein,why,reviewed,organism
+P0DB08,folP,Dihydropteroate synthase,dihydropteroate synthase - sulfonamide target,1,Streptococcus pyogenes serotype M3 (strain ATCC BAA-595 / MGAS315)
+Q5XCA6,folK,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase,"6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",1,Streptococcus pyogenes serotype M6 (strain ATCC BAA-946 / MGAS10394)
+P0C0C1,folE,GTP cyclohydrolase 1,GTP cyclohydrolase I,1,Streptococcus pyogenes
+Q5XCX7,murA,UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1,UDP-GlcNAc enolpyruvyl transferase - fosfomycin target,1,Streptococcus pyogenes serotype M6 (strain ATCC BAA-946 / MGAS10394)
+Q5XCA5,murB,UDP-N-acetylenolpyruvoylglucosamine reductase,UDP-N-acetylenolpyruvoylglucosamine reductase,1,Streptococcus pyogenes serotype M6 (strain ATCC BAA-946 / MGAS10394)
+Q1JNC1,murC,UDP-N-acetylmuramate--L-alanine ligase,UDP-N-acetylmuramate--L-alanine ligase,1,Streptococcus pyogenes serotype M12 (strain MGAS9429)
+P0C0D7,murD,UDP-N-acetylmuramoylalanine--D-glutamate ligase,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase,1,Streptococcus pyogenes
+Q9A196,murE,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--L-lysine ligase,UDP-N-acetylmuramoyl-tripeptide synthetase,1,Streptococcus pyogenes serotype M1
+Q99Z35,murF,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,0,Streptococcus pyogenes serotype M1
+P0DB43,mraY,Phospho-N-acetylmuramoyl-pentapeptide-transferase,phospho-N-acetylmuramoyl-pentapeptide-transferase,1,Streptococcus pyogenes serotype M3 (strain SSI-1)
+Q1JG11,murG,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,N-acetylglucosaminyl transferase,1,Streptococcus pyogenes serotype M2 (strain MGAS10270)
+A2RDW0,ddl,D-alanine--D-alanine ligase,D-alanine--D-alanine ligase - D-cycloserine target,1,Streptococcus pyogenes serotype M5 (strain Manfredo)
+A2RCT3,alr,Alanine racemase,alanine racemase - D-cycloserine target,1,Streptococcus pyogenes serotype M5 (strain Manfredo)
+Q8P116,gyrA,DNA gyrase subunit A,DNA gyrase subunit A - fluoroquinolone target,1,Streptococcus pyogenes serotype M18 (strain MGAS8232)
+P0DG05,gyrB,DNA gyrase subunit B,DNA gyrase subunit B - novobiocin/ATP-site target,1,Streptococcus pyogenes serotype M3 (strain SSI-1)
+Q5XCJ9,parC,DNA topoisomerase 4 subunit A,topoisomerase IV subunit A - fluoroquinolone target,1,Streptococcus pyogenes serotype M6 (strain ATCC BAA-946 / MGAS10394)
+A0A0H2UU62,parE,DNA topoisomerase 4 subunit B,topoisomerase IV subunit B,0,Streptococcus pyogenes serotype M3 (strain ATCC BAA-595 / MGAS315)
+Q99YD4,fabK,Probable nitronate monooxygenase,trans-2-enoyl-ACP reductase II - triclosan-insensitive isoform,0,Streptococcus pyogenes serotype M1
+P64110,fabZ,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,3-hydroxyacyl-ACP dehydratase,1,Streptococcus pyogenes serotype M1
+A2RCX0,fabH,Beta-ketoacyl-[acyl-carrier-protein] synthase III,beta-ketoacyl-ACP synthase III,1,Streptococcus pyogenes serotype M5 (strain Manfredo)
+Q1J744,thyA,Thymidylate synthase,thymidylate synthase,1,Streptococcus pyogenes serotype M4 (strain MGAS10750)
+P0DG43,ileS,Isoleucine--tRNA ligase,isoleucyl-tRNA synthetase - mupirocin target,1,Streptococcus pyogenes serotype M3 (strain SSI-1)
+Q99YV7,ftsZ,Cell division protein FtsZ,cell division protein FtsZ,0,Streptococcus pyogenes serotype M1
+A2RF66,lspA,Lipoprotein signal peptidase,lipoprotein signal peptidase II - globomycin target,1,Streptococcus pyogenes serotype M5 (strain Manfredo)
+P0DC62,nadD,Probable nicotinate-nucleotide adenylyltransferase,nicotinate-nucleotide adenylyltransferase,1,Streptococcus pyogenes serotype M3 (strain ATCC BAA-595 / MGAS315)
+P0DC03,tmk,Thymidylate kinase,thymidylate kinase,1,Streptococcus pyogenes serotype M3 (strain SSI-1)
+Q8NZF8,pyrG,CTP synthase,CTP synthase,1,Streptococcus pyogenes serotype M18 (strain MGAS8232)
+A0A0H2UUM4,dyr,dihydrofolate reductase,dihydrofolate reductase - trimethoprim/methotrexate target,0,Streptococcus pyogenes
+Q99YK1,pbpX,penicillin binding protein 2X,penicillin-binding protein 2X - beta-lactam target,0,Streptococcus pyogenes

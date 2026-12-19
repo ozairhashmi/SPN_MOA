@@ -1,0 +1,79 @@
+gene,synonyms,protein_name,pathway,moa_class,essential_literature,rationale,probe_accession,probe_route,probe_pdb
+murA,murA1;murAA;murZ,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,peptidoglycan precursor,cell_wall,yes,UDP-GlcNAc enolpyruvyl transferase; fosfomycin target,Q8DNE8,gene@171101,
+murB,,UDP-N-acetylenolpyruvoylglucosamine reductase,peptidoglycan precursor,cell_wall,yes,UDP-GlcNAc reductase,P65467,gene@171101,
+murC,,UDP-N-acetylmuramate--L-alanine ligase,peptidoglycan precursor,cell_wall,yes,UDP-MurNAc-L-Ala ligase,Q8DP40,gene@171101,
+murD,,UDP-N-acetylmuramoylalanine--D-glutamate ligase,peptidoglycan precursor,cell_wall,yes,UDP-MurNAc-L-Ala-D-Glu ligase,Q8DQM2,gene@171101,
+murE,,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--L-lysine ligase,peptidoglycan precursor,cell_wall,yes,meso-DAP/L-Lys adding enzyme,Q8CWQ5,gene@171101,
+murF,,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,peptidoglycan precursor,cell_wall,yes,D-Ala-D-Ala adding enzyme,Q8DNV6,gene@171101,2AM1;2AM2
+mraY,,Phospho-N-acetylmuramoyl-pentapeptide-transferase,peptidoglycan precursor,cell_wall,yes,phospho-MurNAc-pentapeptide translocase,Q8DR69,gene@171101,
+murG,,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,peptidoglycan precursor,cell_wall,yes,lipid II synthase,Q8DQM1,gene@171101,
+glmU,,Bifunctional protein GlmU,amino sugar synthesis,cell_wall,yes,bifunctional GlcNAc-1-P uridyltransferase; metal-dependent,Q8DQ18,gene@171101,4AAW;4AC3
+glmM,,Phosphoglucosamine mutase,amino sugar synthesis,cell_wall,yes,phosphoglucosamine mutase; metal-dependent,Q8DP16,gene@171101,
+alr,alr1;dadB,Alanine racemase,D-amino acid metabolism,cell_wall,yes,alanine racemase; D-cycloserine target; PLP enzyme,P0A2W9,gene@171101,
+ddl,,D-alanine--D-alanine ligase,D-amino acid metabolism,cell_wall,yes,D-Ala-D-Ala ligase; D-cycloserine target,Q8DNV5,gene@171101,
+pbp2x,pbpX;pbp2X,Penicillin-binding protein 2X,peptidoglycan crosslinking,cell_wall,yes,class B PBP; beta-lactam resistance determinant,O34006,gene@species,1K25
+pbp2b,pbpB;penA;pbp2B,Penicillin-binding protein 2B,peptidoglycan crosslinking,cell_wall,yes,class B PBP,P0A3M6,gene@171101,2WAD;2WAE
+pbp1a,pbp1A;ponA,Penicillin-binding protein 1A,peptidoglycan crosslinking,cell_wall,yes,class A bifunctional PBP,Q9RET4,gene@species,2V2F
+murT,,Lipid II isoglutaminyl synthase (glutamine-hydrolyzing) subunit MurT,lipid II amidation,cell_wall,yes,amidotransferase with GatD; validated target in streptococci,Q8DNZ9,gene@171101,6FQB
+gatD,,Glutamine amidotransferase subunit GatD,lipid II amidation,cell_wall,yes,glutaminase partner of MurT,Q8DNZ8,gene@171101,6FQB
+dltA,,D-alanine--D-alanyl carrier protein ligase,teichoic acid D-alanylation,cell_envelope,no,D-alanine-D-alanyl carrier protein ligase,P0A399,gene@171101,
+ltaS,,Lipoteichoic acid synthase,lipoteichoic acid,cell_envelope,no,lipoteichoic acid synthase,,unresolved,
+folA,dfr;dhfR;dhfr;folA1,Dihydrofolate reductase,folate,folate,yes,dihydrofolate reductase; trimethoprim target,A0A0H2ZQQ1,gene@species,
+folP,sulA;sul,Dihydropteroate synthase,folate,folate,yes,dihydropteroate synthase; sulfonamide target,A0A0H2ZPY0,gene@species,
+folC,,Folylpolyglutamate synthase,folate,folate,yes,folylpolyglutamate synthase,Q8DRE0,gene@171101,
+folK,,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase,folate,folate,yes,HPPK,P59657,protein name,2CG8
+folE,,GTP cyclohydrolase 1,folate,folate,yes,GTP cyclohydrolase I; zinc enzyme,P59656,gene@171101,
+thyA,,Thymidylate synthase,thymidylate,folate,yes,thymidylate synthase,P67050,gene@171101,
+gyrA,,DNA gyrase subunit A,DNA topology,dna,yes,DNA gyrase subunit A; fluoroquinolone target,Q8DPM2,gene@171101,4Z2C;4Z2D
+gyrB,,DNA gyrase subunit B,DNA topology,dna,yes,DNA gyrase subunit B ATPase; novobiocin target,P0A4M0,gene@171101,4Z2C;4Z2D
+parC,,DNA topoisomerase 4 subunit A,DNA topology,dna,yes,topoisomerase IV subunit A; fluoroquinolone target,Q8DQB4,gene@171101,
+parE,,DNA topoisomerase 4 subunit B,DNA topology,dna,yes,topoisomerase IV subunit B,Q8DQB5,gene@171101,4LP0;4LPB
+dnaN,,Beta sliding clamp,DNA replication,dna,yes,DNA polymerase III beta sliding clamp,P59651,gene@171101,
+dnaE,polC,DNA polymerase III subunit alpha,DNA replication,dna,yes,DNA polymerase III alpha,Q8DQ86,gene@171101,
+ligA,,DNA ligase,DNA replication,dna,yes,NAD-dependent DNA ligase,Q8DPS9,gene@171101,
+rpoB,,DNA-directed RNA polymerase subunit beta,transcription,rna,yes,RNA polymerase beta; rifampicin target,Q8DNF0,gene@171101,
+rpoC,,DNA-directed RNA polymerase subunit beta',transcription,rna,yes,RNA polymerase beta-prime,Q8DNF1,gene@171101,
+def,def1;defB,Peptide deformylase,protein maturation,protein,yes,peptide deformylase; Fe(II) metalloenzyme; actinonin target,Q8DP79,gene@171101,2AI7;2AIA
+fmt,,Methionyl-tRNA formyltransferase,protein maturation,protein,yes,methionyl-tRNA formyltransferase,Q8DNR7,gene@171101,
+map,pepM;map1,Methionine aminopeptidase,protein maturation,protein,yes,methionine aminopeptidase; dinuclear metal centre,Q8DPV1,gene@171101,
+ileS,ileRS,Isoleucine--tRNA ligase,aminoacyl-tRNA synthesis,protein,yes,isoleucyl-tRNA synthetase; mupirocin target,Q8DNW4,gene@171101,
+leuS,,Leucine--tRNA ligase,aminoacyl-tRNA synthesis,protein,yes,leucyl-tRNA synthetase,Q8DRB6,gene@171101,
+metG,metS,Methionine--tRNA ligase,aminoacyl-tRNA synthesis,protein,yes,methionyl-tRNA synthetase,P67581,gene@171101,
+pheS,,Phenylalanine--tRNA ligase alpha subunit,aminoacyl-tRNA synthesis,protein,yes,phenylalanyl-tRNA synthetase alpha,Q8DQT8,gene@171101,
+thrS,,Threonine--tRNA ligase,aminoacyl-tRNA synthesis,protein,yes,threonyl-tRNA synthetase,Q8DNX8,gene@171101,
+fusA,fus,Elongation factor G,translation elongation,protein,yes,elongation factor G; fusidic acid target,P64023,gene@171101,
+pth,,Peptidyl-tRNA hydrolase,translation quality control,protein,yes,peptidyl-tRNA hydrolase,Q8DRQ2,gene@171101,
+fabK,,Enoyl-[acyl-carrier-protein] reductase [NADH] FabK,fatty acid synthesis,fatty_acid,yes,enoyl-ACP reductase II; streptococcal FabI replacement; triclosan-insensitive,Q8DR17,gene@171101,
+fabF,,3-oxoacyl-[acyl-carrier-protein] synthase 2,fatty acid synthesis,fatty_acid,yes,beta-ketoacyl-ACP synthase II; platensimycin target,Q8DR14,gene@171101,
+fabH,,Beta-ketoacyl-[acyl-carrier-protein] synthase III,fatty acid synthesis,fatty_acid,yes,beta-ketoacyl-ACP synthase III,P0A3C6,gene@171101,
+fabZ,,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,fatty acid synthesis,fatty_acid,yes,beta-hydroxyacyl-ACP dehydratase,P59202,gene@171101,
+acpP,,Acyl carrier protein,fatty acid synthesis,fatty_acid,yes,acyl carrier protein,P0A2W1,gene@171101,
+dxs,,1-deoxy-D-xylulose-5-phosphate synthase,isoprenoid MEP pathway,isoprenoid,yes,1-deoxy-D-xylulose-5-phosphate synthase; ThDP enzyme,,unresolved,
+dxr,ispC,1-deoxy-D-xylulose 5-phosphate reductoisomerase,isoprenoid MEP pathway,isoprenoid,yes,DXP reductoisomerase; fosmidomycin target; Mg-dependent,,unresolved,
+ispD,ygbP,2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase,isoprenoid MEP pathway,isoprenoid,yes,MEP cytidylyltransferase,A0ACD7PRY1,gene@species,
+ispE,ychB,4-diphosphocytidyl-2-C-methyl-D-erythritol kinase,isoprenoid MEP pathway,isoprenoid,yes,CDP-ME kinase,,unresolved,
+ispF,ygbB,"2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase",isoprenoid MEP pathway,isoprenoid,yes,MECDP synthase; Zn-dependent,,unresolved,
+ispG,gcpE,4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin),isoprenoid MEP pathway,isoprenoid,yes,HMBPP synthase; Fe-S cluster,,unresolved,
+ispH,lytB,4-hydroxy-3-methylbut-2-enyl diphosphate reductase,isoprenoid MEP pathway,isoprenoid,yes,HMBPP reductase; Fe-S cluster,P59206,synonym:lytB,7PJ3;7PJ4
+nadD,,Probable nicotinate-nucleotide adenylyltransferase,NAD biosynthesis,cofactor,yes,nicotinate mononucleotide adenylyltransferase,P65505,gene@171101,
+nadE,,NH(3)-dependent NAD(+) synthetase,NAD biosynthesis,cofactor,yes,NAD synthetase,P65509,gene@171101,
+ribF,,Riboflavin biosynthesis protein RibF,riboflavin/FAD,cofactor,yes,bifunctional riboflavin kinase/FAD synthetase,A0A0H2ZRN9,gene@species,
+coaD,kdtB,Phosphopantetheine adenylyltransferase,coenzyme A,cofactor,yes,phosphopantetheine adenylyltransferase,Q8DNE6,gene@171101,
+coaE,,Dephospho-CoA kinase,coenzyme A,cofactor,yes,dephospho-CoA kinase,Q8DQ32,gene@171101,
+guaB,,Inosine-5'-monophosphate dehydrogenase,purine nucleotide,nucleotide,yes,IMP dehydrogenase,Q8DMX2,gene@171101,
+pyrG,,CTP synthase,pyrimidine nucleotide,nucleotide,yes,CTP synthase,Q8DQY0,gene@171101,
+pyrH,smbA,Uridylate kinase,pyrimidine nucleotide,nucleotide,yes,uridylate kinase,Q8DQ50,gene@171101,
+purA,,Adenylosuccinate synthetase,purine nucleotide,nucleotide,yes,adenylosuccinate synthetase,P65888,gene@171101,
+ftsZ,,Cell division protein FtsZ,cell division,division,yes,tubulin homologue; PC190723 target,,unresolved,
+ftsA,,Cell division protein FtsA,cell division,division,yes,actin homologue,,unresolved,
+secA,,Protein translocase subunit SecA,protein export,export,yes,preprotein translocase ATPase,Q8DNT8,protein name,
+lspA,,Lipoprotein signal peptidase,lipoprotein processing,export,yes,lipoprotein signal peptidase II; globomycin target,Q8DQ64,gene@171101,
+srtA,srt,Sortase A,surface protein anchoring,virulence,no,sortase A; virulence not viability,Q8DPM3,gene@171101,4O8L;4O8T
+ply,,Pneumolysin,pore formation,virulence,no,pneumolysin; virulence factor,Q7ZAK5,gene@171101,
+lytA,,Autolysin,autolysis,virulence,no,autolysin; amidase,Q7ZAK4,gene@171101,
+nanA,,Sialidase A,host glycan cleavage,virulence,no,neuraminidase A,P62576,gene@171101,2W20;3H71
+psaA,,Manganese ABC transporter substrate-binding lipoprotein,manganese acquisition,metal,no,Mn(II) solute-binding protein; probe for metal-starvation mechanisms,P0A4G3,gene@171101,
+adcA,,Zinc-binding protein AdcA,zinc acquisition,metal,no,Zn(II) solute-binding protein; probe for metal-starvation mechanisms,Q8CWN2,gene@171101,7JJ8;7JJ9
+eno,,Enolase,glycolysis,metabolism,yes,enolase; Mg-dependent; moonlighting surface protein,Q8DPS0,gene@171101,
+gap,gapA;gapdh,Glyceraldehyde-3-phosphate dehydrogenase,glycolysis,metabolism,yes,glyceraldehyde-3-phosphate dehydrogenase,I6L8L9,gene@species,5M6D
+ldh,,L-lactate dehydrogenase,fermentation,metabolism,no,L-lactate dehydrogenase,P0A3N0,gene@171101,

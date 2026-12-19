@@ -1,0 +1,15 @@
+name: revdock
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - rdkit
+  - openbabel
+  - fpocket
+  - smina
+  - pymol-open-source
+  - numpy
+  - pandas
+  - matplotlib
+  - pip
+  - pip:
+      - plip

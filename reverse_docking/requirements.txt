@@ -1,0 +1,5 @@
+# pip side; the rest comes from conda (see README)
+rdkit>=2023.9
+plip>=2.3
+matplotlib>=3.7
+numpy>=1.24

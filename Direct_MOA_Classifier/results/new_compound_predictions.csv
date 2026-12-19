@@ -1,0 +1,3 @@
+name,smiles,final_call,top_predicted_class,max_proba,max_train_similarity,nearest_train_neighbor_id,nearest_train_neighbor_label,DNA_synthesis_inhibitor,RNA_synthesis_inhibitor,cell_wall_synthesis_inhibitor,folate_pathway_inhibitor,protein_synthesis_inhibitor
+FAS-I-53a,[N+](=O)([O-])C1=CC=C(C=C1)/C=C/C(=O)C1=NC=CC=C1,RNA_synthesis_inhibitor,RNA_synthesis_inhibitor,0.366,0.364,CHEMBL362625,RNA_synthesis_inhibitor,0.25,0.366,0.106,0.266,0.012
+BA-II-19,ClC1=C(C=CC=C1Cl)NC(NNC(=O)C1=CC=C(C=C1)Cl)=S,cell_wall_synthesis_inhibitor,cell_wall_synthesis_inhibitor,0.396,0.522,CHEMBL4472847,cell_wall_synthesis_inhibitor,0.256,0.198,0.396,0.144,0.006

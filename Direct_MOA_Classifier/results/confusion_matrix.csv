@@ -1,0 +1,6 @@
+,DNA_synthesis_inhibitor,RNA_synthesis_inhibitor,cell_wall_synthesis_inhibitor,folate_pathway_inhibitor,protein_synthesis_inhibitor
+DNA_synthesis_inhibitor,217,5,0,1,0
+RNA_synthesis_inhibitor,24,220,0,0,0
+cell_wall_synthesis_inhibitor,4,0,10,0,0
+folate_pathway_inhibitor,9,4,0,418,0
+protein_synthesis_inhibitor,3,1,0,0,12

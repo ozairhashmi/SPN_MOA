@@ -1,0 +1,13 @@
+target,lig_id,role,affinity_kcal_mol,n_total,hydrophobic,hbond,waterbridge,saltbridge,pistacking,pication,halogen,metal
+1ZFJ,BA-II-19,active,-7.72220421,2,1,1,0,0,0,0,0,0
+1ZFJ,FAS-I-53a,active,-6.90789032,3,1,2,0,0,0,0,0,0
+1ZFJ,MTM-I-74,active,-6.7665534,5,4,1,0,0,0,0,0,0
+1ZFJ,MTM-II-41,active,-7.30503845,4,2,2,0,0,0,0,0,0
+1ZFJ,MTM-II-62,active,-6.69874668,6,5,1,0,0,0,0,0,0
+1ZFJ,trimethoprim,control,-7.03237581,6,0,6,0,0,0,0,0,0
+3FN5,BA-II-19,active,-6.16006136,4,1,2,0,0,1,0,0,0
+3FN5,FAS-I-53a,active,-7.14391232,7,6,0,0,0,1,0,0,0
+3FN5,MTM-I-74,active,-7.50623226,5,2,1,0,0,2,0,0,0
+3FN5,MTM-II-41,active,-9.13822651,9,6,2,0,0,1,0,0,0
+3FN5,MTM-II-62,active,-8.64327908,8,6,1,0,0,1,0,0,0
+3FN5,trimethoprim,control,-6.04523516,7,4,2,0,0,1,0,0,0

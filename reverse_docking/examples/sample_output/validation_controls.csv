@@ -1,0 +1,2 @@
+lig_id,known_target,n_targets,n_matching_targets,best_rank,best_match,percentile,in_top1,in_top3,in_top10pct
+trimethoprim,"dihydrofolate reductase, folA, dyr, dfr",2,0,,,,0,0,0

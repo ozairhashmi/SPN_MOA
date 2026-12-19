@@ -1,0 +1,39 @@
+# UniProt accessions for classic essential / validated antibacterial targets in
+# Streptococcus pyogenes (taxon 1314), resolved from UniProtKB.
+# None of these proteins has an experimental S. pyogenes structure in the PDB, so
+# a PDB-only panel cannot rank them and cannot recover the control drugs that act
+# on them. Feed this file to:
+#   python scripts/00_build_target_panel.py --alphafold-from \
+#       examples/essential_targets_uniprot.txt --model-dir models --out af_panel.csv
+# AlphaFold models are apo, so prepare them with 01 --site fpocket.
+# Note: dxr and ispD are absent on purpose - streptococci make isoprenoids by the
+# mevalonate route, not MEP, so those two are not targets in this organism.
+P0DB08      # folP   dihydropteroate synthase - sulfonamide target
+Q5XCA6      # folK   6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase
+P0C0C1      # folE   GTP cyclohydrolase I
+Q5XCX7      # murA   UDP-GlcNAc enolpyruvyl transferase - fosfomycin target
+Q5XCA5      # murB   UDP-N-acetylenolpyruvoylglucosamine reductase
+Q1JNC1      # murC   UDP-N-acetylmuramate--L-alanine ligase
+P0C0D7      # murD   UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase
+Q9A196      # murE   UDP-N-acetylmuramoyl-tripeptide synthetase
+Q99Z35      # murF   UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+P0DB43      # mraY   phospho-N-acetylmuramoyl-pentapeptide-transferase
+Q1JG11      # murG   N-acetylglucosaminyl transferase
+A2RDW0      # ddl    D-alanine--D-alanine ligase - D-cycloserine target
+A2RCT3      # alr    alanine racemase - D-cycloserine target
+Q8P116      # gyrA   DNA gyrase subunit A - fluoroquinolone target
+P0DG05      # gyrB   DNA gyrase subunit B - novobiocin/ATP-site target
+Q5XCJ9      # parC   topoisomerase IV subunit A - fluoroquinolone target
+A0A0H2UU62  # parE   topoisomerase IV subunit B
+Q99YD4      # fabK   trans-2-enoyl-ACP reductase II - triclosan-insensitive isoform
+P64110      # fabZ   3-hydroxyacyl-ACP dehydratase
+A2RCX0      # fabH   beta-ketoacyl-ACP synthase III
+Q1J744      # thyA   thymidylate synthase
+P0DG43      # ileS   isoleucyl-tRNA synthetase - mupirocin target
+Q99YV7      # ftsZ   cell division protein FtsZ
+A2RF66      # lspA   lipoprotein signal peptidase II - globomycin target
+P0DC62      # nadD   nicotinate-nucleotide adenylyltransferase
+P0DC03      # tmk    thymidylate kinase
+Q8NZF8      # pyrG   CTP synthase
+A0A0H2UUM4  # dyr    dihydrofolate reductase - trimethoprim/methotrexate target
+Q99YK1      # pbpX   penicillin-binding protein 2X - beta-lactam target

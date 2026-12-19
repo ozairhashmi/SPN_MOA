@@ -1,0 +1,40 @@
+id,smiles,role,mic_uM,known_target,note
+BA-II-19,O=C(NNC(=S)Nc1cccc(Cl)c1Cl)c1ccc(Cl)cc1,active,31.25,,"4-(2,3-dichlorophenyl)-1-[(4-chlorophenyl)carbonyl]thiosemicarbazide"
+FAS-I-53a,O=C(/C=C/c1ccc([N+](=O)[O-])cc1)c1ccccn1,active,31.25,,(E)-3-(4-nitrophenyl)-1-(pyridin-2-yl)prop-2-en-1-one
+MTM-II-62,Cc1nn(-c2ccccc2)c(O)c1C(c1cccc(Br)c1)c1c(C)nn(-c2ccccc2)c1O,active,250.0,,"4,4'-((3-bromophenyl)methylene)bis(3-methyl-1-phenyl-1H-pyrazol-5-ol)"
+MTM-II-41,Cc1nn(-c2ccccc2)c(O)c1C(c1ccc2ccccc2c1)c1c(C)nn(-c2ccccc2)c1O,active,250.0,,"4,4'-(naphthalen-2-ylmethylene)bis(3-methyl-1-phenyl-1H-pyrazol-5-ol)"
+MTM-I-74_86,Cc1nn(-c2ccccc2)c(O)c1C(c1ccccc1[N+](=O)[O-])c1c(C)nn(-c2ccccc2)c1O,active,250.0,,"4,4'-((2-nitrophenyl)methylene)bis(3-methyl-1-phenyl-1H-pyrazol-5-ol)"
+trimethoprim,COC1=CC(=CC(=C1OC)OC)CC2=CN=C(N=C2N)N,control,,"dihydrofolate reductase, folA, dyr, dfr",dihydrofolate reductase (FolA)
+sulfamethoxazole,CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N,control,,"dihydropteroate synthase, folP",dihydropteroate synthase (FolP)
+ciprofloxacin,C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O,control,,"DNA gyrase, topoisomerase 4, gyrA, parC",DNA gyrase / topoisomerase IV
+levofloxacin,CC1COC2=C3N1C=C(C(=O)C3=CC(=C2N4CCN(CC4)C)F)C(=O)O,control,,"DNA gyrase, topoisomerase 4, gyrA, parC",DNA gyrase / topoisomerase IV
+novobiocin,CC1=C(C=CC2=C1OC(=O)C(=C2O)NC(=O)C3=CC(=C(C=C3)O)CC=C(C)C)OC4C(C(C(C(O4)(C)C)OC)OC(=O)N)O,control,,"DNA gyrase subunit B, gyrB",DNA gyrase B ATPase
+fosfomycin,CC1C(O1)P(=O)(O)O,control,,"carboxyvinyltransferase, murA",UDP-GlcNAc enolpyruvyl transferase (MurA)
+D-cycloserine,C1C(C(=O)NO1)N,control,,"alanine racemase, D-alanine--D-alanine ligase, alr, ddl",alanine racemase (Alr) / D-Ala-D-Ala ligase (Ddl)
+triclosan,C1=CC(=C(C=C1Cl)O)OC2=C(C=C(C=C2)Cl)Cl,control,,"enoyl-[acyl-carrier-protein] reductase, fabK, fabI",enoyl-ACP reductase (FabK/FabI)
+benzylpenicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C,control,,"penicillin binding protein, pbpX, pbp2X",penicillin-binding protein transpeptidase
+methotrexate,CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)NC(CCC(=O)O)C(=O)O,control,,"dihydrofolate reductase, folA, dyr, dfr",dihydrofolate reductase (FolA)
+ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,background,,,
+naproxen,CC(C1=CC2=C(C=C1)C=C(C=C2)OC)C(=O)O,background,,,
+celecoxib,CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,background,,,
+paracetamol,CC(=O)NC1=CC=C(C=C1)O,background,,,
+caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,background,,,
+theophylline,CN1C2=C(C(=O)N(C1=O)C)NC=N2,background,,,
+propranolol,CC(C)NCC(COC1=CC=CC2=CC=CC=C21)O,background,,,
+atenolol,CC(C)NCC(COC1=CC=C(C=C1)CC(=O)N)O,background,,,
+verapamil,CC(C)C(CCCN(C)CCC1=CC(=C(C=C1)OC)OC)(C#N)C2=CC(=C(C=C2)OC)OC,background,,,
+nifedipine,CC1=C(C(C(=C(N1)C)C(=O)OC)C2=CC=CC=C2[N+](=O)[O-])C(=O)OC,background,,,
+amitriptyline,CN(C)CCC=C1C2=CC=CC=C2CCC3=CC=CC=C31,background,,,
+chlorpromazine,CN(C)CCCN1C2=CC=CC=C2SC3=C1C=C(C=C3)Cl,background,,,
+diazepam,CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3,background,,,
+warfarin,CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O,background,,,
+furosemide,C1=COC(=C1)CNC2=CC(=C(C=C2C(=O)O)S(=O)(=O)N)Cl,background,,,
+hydrochlorothiazide,C1NC2=CC(=C(C=C2S(=O)(=O)N1)S(=O)(=O)N)Cl,background,,,
+omeprazole,CC1=CN=C(C(=C1OC)C)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC,background,,,
+loratadine,CCOC(=O)N1CCC(=C2C3=C(CCC4=C2N=CC=C4)C=C(C=C3)Cl)CC1,background,,,
+cetirizine,C1CN(CCN1CCOCC(=O)O)C(C2=CC=CC=C2)C3=CC=C(C=C3)Cl,background,,,
+salbutamol,CC(C)(C)NCC(C1=CC(=C(C=C1)O)CO)O,background,,,
+metformin,CN(C)C(=N)N=C(N)N,background,,,
+dexamethasone,CC1CC2C3CCC4=CC(=O)C=CC4(C3(C(CC2(C1(C(=O)CO)O)C)O)F)C,background,,,
+tamoxifen,CCC(=C(C1=CC=CC=C1)C2=CC=C(C=C2)OCCN(C)C)C3=CC=CC=C3,background,,,
+ketoconazole,CC(=O)N1CCN(CC1)C2=CC=C(C=C2)OCC3COC(O3)(CN4C=CN=C4)C5=C(C=C(C=C5)Cl)Cl,background,,,

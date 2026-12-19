@@ -1,0 +1,6 @@
+id,smiles,role,mic_uM,known_target,note
+BA-II-19,O=C(NNC(=S)Nc1cccc(Cl)c1Cl)c1ccc(Cl)cc1,active,31.25,,"4-(2,3-dichlorophenyl)-1-[(4-chlorophenyl)carbonyl]thiosemicarbazide"
+FAS-I-53a,O=C(/C=C/c1ccc([N+](=O)[O-])cc1)c1ccccn1,active,31.25,,(E)-3-(4-nitrophenyl)-1-(pyridin-2-yl)prop-2-en-1-one
+MTM-II-62,Cc1nn(-c2ccccc2)c(O)c1C(c1cccc(Br)c1)c1c(C)nn(-c2ccccc2)c1O,active,250.0,,"4,4'-((3-bromophenyl)methylene)bis(3-methyl-1-phenyl-1H-pyrazol-5-ol)"
+MTM-II-41,Cc1nn(-c2ccccc2)c(O)c1C(c1ccc2ccccc2c1)c1c(C)nn(-c2ccccc2)c1O,active,250.0,,"4,4'-(naphthalen-2-ylmethylene)bis(3-methyl-1-phenyl-1H-pyrazol-5-ol)"
+MTM-I-74_86,Cc1nn(-c2ccccc2)c(O)c1C(c1ccccc1[N+](=O)[O-])c1c(C)nn(-c2ccccc2)c1O,active,250.0,,"4,4'-((2-nitrophenyl)methylene)bis(3-methyl-1-phenyl-1H-pyrazol-5-ol)"

@@ -1,0 +1,6 @@
+target,source,receptor_pdb,receptor_pdbqt,chains,n_protein_atoms,n_het_atoms_kept,center_x,center_y,center_z,size_x,size_y,size_z,site_provenance
+3FN5,work/downloads/3FN5.pdb,work/receptors/3FN5.pdb,work/receptors/3FN5.pdbqt,A,1230,0,-6.91,-8.983,1.875,20.0,22.0,20.5,fpocket pocket 1 rank 1 drugscore=0.246 score=0.405 (apo fallback)
+2OHO,work/downloads/2OHO.pdb,work/receptors/2OHO.pdb,work/receptors/2OHO.pdbqt,A,2067,0,30.096,93.723,64.043,22.7,21.6,25.9,fpocket pocket 3 rank 1 drugscore=0.373 score=0.295 (apo fallback)
+1ZFJ,work/downloads/1ZFJ.pdb,work/receptors/1ZFJ.pdb,work/receptors/1ZFJ.pdbqt,A,3544,0,96.863,62.554,19.137,18.0,20.8,18.0,co-crystal ligand IMP A500 (23 atoms)
+8XF8,work/downloads/8XF8.pdb,work/receptors/8XF8.pdb,work/receptors/8XF8.pdbqt,A,2222,4,-22.136,36.173,-2.609,18.0,20.3,18.7,co-crystal ligand 0UE A401 (40 atoms)
+2AVT,work/downloads/2AVT.pdb,work/receptors/2AVT.pdb,work/receptors/2AVT.pdbqt,A,2899,0,-35.346,40.691,1.843,22.5,20.0,19.5,fpocket pocket 1 rank 1 drugscore=0.570 score=0.270 (apo fallback)

@@ -1,0 +1,21 @@
+target,lig_id,mode,affinity_kcal_mol,rmsd_lb,rmsd_ub,engine,scoring,exhaustiveness,seed,role,mic_uM,known_target,heavy_atoms,ligand_efficiency,pose_file,score_vina,score_vinardo,score_ad4_scoring,z_affinity_kcal_mol,z_score_ad4_scoring,z_score_vina,z_score_vinardo,LE,z_LE,n_background,consensus_z
+1ZFJ,BA-II-19,1,-7.72220421,0.0,0.0,smina,default,16,42,active,62.5,,22.0,0.351,work/poses/1ZFJ__BA-II-19.sdf,-7.56381,-7.25704,-48.51238,-2.0333,-3.5147,-2.5313,-1.615,0.351,-0.7647,4,-2.4236
+3FN5,BA-II-19,1,-6.16006136,0.0,0.0,smina,default,16,42,active,62.5,,22.0,0.28,work/poses/3FN5__BA-II-19.sdf,-5.8532,-5.53568,-25.55448,-0.5591,-0.7516,-0.1749,-0.1683,0.28,-2.2349,4,-0.4135
+1ZFJ,FAS-I-53a,1,-6.90789032,0.0,0.0,smina,default,16,42,active,15.6,,19.0,0.3636,work/poses/1ZFJ__FAS-I-53a.sdf,-7.39045,-6.76861,-38.79226,-1.3406,-1.8178,-2.3042,-1.233,0.3636,-0.4696,4,-1.6739
+3FN5,FAS-I-53a,1,-7.14391232,0.0,0.0,smina,default,16,42,active,15.6,,19.0,0.376,work/poses/3FN5__FAS-I-53a.sdf,-6.56348,-6.53187,-33.25744,-1.4454,-2.1059,-0.9111,-0.9238,0.376,-0.3554,4,-1.3466
+1ZFJ,MTM-I-74,1,-6.7665534,0.0,0.0,smina,default,16,42,active,250.0,,36.0,0.188,work/poses/1ZFJ__MTM-I-74.sdf,-7.89693,-5.95557,-55.03765,-1.2204,-4.6538,-2.9675,-0.5971,0.188,-4.5821,4,-2.3597
+3FN5,MTM-I-74,1,-7.50623226,0.0,0.0,smina,default,16,42,active,250.0,,36.0,0.2085,work/poses/3FN5__MTM-I-74.sdf,-7.36653,-6.66236,-38.74261,-1.7718,-3.0702,-1.7435,-1.0227,0.2085,-3.6348,4,-1.9021
+1ZFJ,MTM-II-41,1,-7.30503845,0.0,0.0,smina,default,16,42,active,125.0,,37.0,0.1974,work/poses/1ZFJ__MTM-II-41.sdf,-9.52176,-7.06644,-55.44038,-1.6784,-4.7241,-5.0954,-1.4659,0.1974,-4.3619,4,-3.2409
+3FN5,MTM-II-41,1,-9.13822651,0.0,0.0,smina,default,16,42,active,125.0,,37.0,0.247,work/poses/3FN5__MTM-II-41.sdf,-8.32047,-8.64313,-35.77326,-3.242,-2.5482,-2.7324,-2.5248,0.247,-2.881,4,-2.7618
+3FN5,MTM-II-62,1,-8.64327908,0.0,0.0,smina,default,16,42,active,125.0,,34.0,0.2542,work/poses/3FN5__MTM-II-62.sdf,-7.27937,-7.89773,-37.18218,-2.7961,-2.7959,-1.6532,-1.9595,0.2542,-2.7401,4,-2.3012
+1ZFJ,MTM-II-62,1,-6.69874668,0.0,0.0,smina,default,16,42,active,125.0,,34.0,0.197,work/poses/1ZFJ__MTM-II-62.sdf,-7.91681,-5.6172,-51.70518,-1.1627,-4.072,-2.9935,-0.3325,0.197,-4.3713,4,-2.1402
+1ZFJ,caffeine,1,-4.16232109,0.0,0.0,smina,default,16,42,background,,,14.0,0.2973,work/poses/1ZFJ__caffeine.sdf,-5.26731,-3.98601,-24.74995,0.9949,0.6335,0.4762,0.9433,0.2973,-2.0223,4,0.762
+3FN5,caffeine,1,-4.07353926,0.0,0.0,smina,default,16,42,background,,,14.0,0.291,work/poses/3FN5__caffeine.sdf,-3.73746,-3.81916,-14.83767,1.3206,1.1324,2.0182,1.1334,0.291,-2.0196,4,1.4012
+1ZFJ,ibuprofen,1,-5.96250439,0.0,0.0,smina,default,16,42,background,,,15.0,0.3975,work/poses/1ZFJ__ibuprofen.sdf,-5.99453,-6.07138,-32.47752,-0.5364,-0.7155,-0.4762,-0.6877,0.3975,0.3244,4,-0.6039
+3FN5,ibuprofen,1,-6.18609524,0.0,0.0,smina,default,16,42,background,,,15.0,0.4124,work/poses/3FN5__ibuprofen.sdf,-6.11669,-6.23259,-24.27107,-0.5825,-0.526,-0.448,-0.6968,0.4124,0.3573,4,-0.5633
+1ZFJ,naproxen,1,-6.28717566,0.0,0.0,smina,default,16,42,background,,,17.0,0.3698,work/poses/1ZFJ__naproxen.sdf,-7.221,-6.03766,-32.0077,-0.8126,-0.6335,-2.0823,-0.6613,0.3698,-0.3244,4,-1.0474
+3FN5,naproxen,1,-6.3902483,0.0,0.0,smina,default,16,42,background,,,17.0,0.3759,work/poses/3FN5__naproxen.sdf,-6.55367,-6.17374,-25.96012,-0.7664,-0.823,-0.901,-0.6522,0.3759,-0.3573,4,-0.7856
+3FN5,paracetamol,1,-4.89282417,0.0,0.0,smina,default,16,42,background,,,11.0,0.4448,work/poses/3FN5__paracetamol.sdf,-5.25226,-4.45372,-18.28695,0.5825,0.526,0.448,0.6522,0.4448,0.9917,4,0.5522
+1ZFJ,paracetamol,1,-4.7013135,0.0,0.0,smina,default,16,42,background,,,11.0,0.4274,work/poses/1ZFJ__paracetamol.sdf,-4.96444,-4.34658,-19.00042,0.5364,1.6372,0.8728,0.6613,0.4274,1.0246,4,0.9269
+1ZFJ,trimethoprim,1,-7.03237581,0.0,0.0,smina,default,16,42,control,,"dihydrofolate reductase, folA, dyr, dfr",21.0,0.3349,work/poses/1ZFJ__trimethoprim.sdf,-7.60336,-6.73495,-39.509,-1.4465,-1.943,-2.5831,-1.2067,0.3349,-1.1417,4,-1.7948
+3FN5,trimethoprim,1,-6.04523516,0.0,0.0,smina,default,16,42,control,,"dihydrofolate reductase, folA, dyr, dfr",21.0,0.2879,work/poses/3FN5__trimethoprim.sdf,-5.52851,-5.10909,-24.97043,-0.4556,-0.649,0.1617,0.1552,0.2879,-2.0803,4,-0.1969

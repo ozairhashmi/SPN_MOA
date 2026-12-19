@@ -1,0 +1,929 @@
+chembl_id,smiles,target_chembl_id,matched_target_name,moa_label,target_organism,standard_type,standard_value,standard_units,pchembl_value
+CHEMBL33696,COc1ccc(N2C(N)=NC(N)=NC2(C)C)cc1OC,CHEMBL2575,Dihydrofolate reductase,folate_pathway_inhibitor,Gallus gallus,Ki,977.24,nM,6.01
+CHEMBL3628351,CCOC(=O)c1cnc2ccccc2c1Nc1ccc(NCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,17920.0,nM,4.75
+CHEMBL267002,Nc1nc(N)c2cc(Cl)ccc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,3981.07,nM,5.4
+CHEMBL287240,COc1cc(CN2CCc3c(oc4nc(N)nc(N)c34)C2)cc(OC)c1OC,CHEMBL5457,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium avium,IC50,12100.0,nM,4.92
+CHEMBL243185,NC(=S)N/N=C/c1ccccc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,23600.0,nM,4.63
+CHEMBL108253,O=C(O)C(=O)/C=C(\O)c1cccc(OCc2ccccc2)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,8000.0,nM,5.1
+CHEMBL3628349,CCOC(=O)c1cnc2ccc(F)cc2c1Nc1ccc(OCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,16870.0,nM,4.77
+CHEMBL4475793,O=c1/c(=C\c2ccc(Cl)cc2)sc2n1CN(c1ccccc1)CN=2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,120.0,nM,6.92
+CHEMBL119189,CCCCCOc1ccc(Cc2cnc(N)nc2N)cc1OCC,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.6,nM,8.8
+CHEMBL3350626,C[n+]1cn([C@@H]2O[C@H](COP(=O)([O-])NP(=O)([O-])OP(=O)([O-])OP(=O)([O-])OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c2nc(N)[nH]c(=O)c21.[Na+].[Na+].[Na+],CHEMBL5636,Translation initiation factor,protein_synthesis_inhibitor,Oryctolagus cuniculus,IC50,2620.0,nM,5.58
+CHEMBL440946,CC(C)c1cc(Cc2cnc(N)nc2N)cc(C(C)C)c1O,CHEMBL3565,Dihydrofolate reductase,folate_pathway_inhibitor,Neisseria gonorrhoeae,IC50,29.0,nM,7.54
+CHEMBL348151,NC1=NC(c2cccc(Oc3cccc(C(F)(F)F)c3)c2)N(c2cccc(Cl)c2)C(N)=N1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,2.7,nM,8.57
+CHEMBL60883,CCc1ccc(Cc2cnc(N)nc2N)cc1C(C)C,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,280.0,nM,6.55
+CHEMBL3952695,COC(=O)[C@H](C)NP(=O)(OCC1OC(n2ccc(=O)[nH]c2=O)[C@@]2(CCO2)[C@@H]1O)Oc1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,16710.0,nM,4.78
+CHEMBL170758,CCC(CC)n1c(C)cc2c3c(N)nc(N)nc3ccc21,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,Ki,0.03,nM,10.52
+CHEMBL197897,Cc1cc(/C(O)=C/C(=O)C(=O)O)c(C)o1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,14000.0,nM,4.85
+CHEMBL380801,O=C(O)C(=O)/C=C(\O)c1cccc(Cc2cc(Br)cc(Br)c2)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,32000.0,nM,4.5
+CHEMBL32067,Nc1ncc(Cc2cccc(CO)c2)c(N)n1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,524.81,nM,6.28
+CHEMBL14002,CCOC(=O)CCCOc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,0.47,nM,9.33
+CHEMBL359594,O=C1c2ccc3c4ccc5c6c(ccc(c7ccc(c2c37)C(=O)N1CCN1CCCCC1)c64)C(=O)N(CCN1CCCCC1)C5=O,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,5000.0,nM,5.3
+CHEMBL2017862,O=C(O)/C=C/c1ccc(NC(=O)C2(NC(=O)c3ccc4c(C5CCCCC5)c5n(c4c3)CCCc3nccnc3-5)CCCC2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2280.0,nM,5.64
+CHEMBL303075,COc1cc(Cc2cnc(N)nc2N)cc(CC(C)O)c1O,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,8.4,nM,8.08
+CHEMBL13877,COC(=O)CCCCOc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,0.76,nM,9.12
+CHEMBL22148,CCc1nc(N)nc(N)c1-c1ccccc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,2.3,nM,8.64
+CHEMBL118877,CCc1cc(Cc2cnc(N)nc2N)cc(CC)c1OCCCOc1ccccc1,CHEMBL3963,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium berghei str. ANKA,IC50,10.0,nM,8.0
+CHEMBL3961836,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4nc(C)n(Cc5ccc(F)cc5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,0.3,nM,9.52
+CHEMBL45202,COc1cc(Cc2cnc(N)nc2N)cc(OCCC(=O)NCC(=O)O)c1Br,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,Ki,4.1,nM,8.39
+CHEMBL440391,CCOC(=O)c1c(NC(=O)NS(=O)(=O)c2ccccn2)sc2c1CCC(C)(C)C2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,40.0,nM,7.4
+CHEMBL22901,CCOc1cc(Cc2cnc(N)nc2N)ccc1OCc1cc(OC)c(OC)c(OC)c1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,0.3,nM,9.52
+CHEMBL576455,Nc1nc2ncc(CCNc3ccc(C(=O)O)cc3)nc2c(=O)[nH]1,CHEMBL1075045,Dihydropteroate synthase,folate_pathway_inhibitor,Bacillus anthracis,IC50,87100.0,nM,4.06
+CHEMBL294638,COc1cc(Cc2cnc(N)nc2N)cc2c(C)ccnc12,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,20000.0,nM,4.7
+CHEMBL2403318,Cn1c(C2(NC(=O)c3ccc4c(C5CCCC5)c(-c5ncc(Br)cn5)n(C)c4c3)CCC2)nc2ccc(/C=C/C(=O)O)cc21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,19.0,nM,7.72
+CHEMBL3326848,COc1cc2nc(Sc3nnc(N)s3)n(Cc3ccccc3)c(=O)c2cc1OC,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,6000.0,nM,5.22
+CHEMBL284960,COc1cc(CN2CCc3c(oc4nc(N)nc(N)c34)C2)cc(OC)c1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,22800.0,nM,4.64
+CHEMBL57582,CCc1cc(Cc2cnc(N)nc2N)cc(CC)c1CC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,10.0,nM,8.0
+CHEMBL119188,CCOc1cc(Cc2cnc(N)nc2N)ccc1OCCCOc1ccccc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,0.6,nM,9.22
+CHEMBL3265226,CC(C)(O/N=C(\C(=O)N[C@H]1CON(C2(C(=O)O)C[C@H](N3C(=O)c4cc(O)c(O)cc4C3=O)C(=O)O2)C1=O)c1csc(N)n1)C(=O)O,CHEMBL3259512,Penicillin-binding protein,cell_wall_synthesis_inhibitor,Pseudomonas aeruginosa PAO1,IC50,30.0,nM,7.52
+CHEMBL346068,N[C@@H]1CCN(c2c(F)cc3c(=O)c(C(=O)O)cn4c3c2Oc2c-4ccc3c2ccc2ccccc23)C1,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,60.0,nM,7.22
+CHEMBL2376070,COc1cc2nc(Sc3cnc(N)s3)n(Cc3ccccc3)c(=O)c2cc1OC,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,3000.0,nM,5.52
+CHEMBL3263591,CCNC(=O)Nc1nc2cc(-c3cccnc3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,5.0,nM,8.3
+CHEMBL3263600,CCNC(=O)Nc1nc2cc(-c3cccnc3)c(NCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,90.0,nM,7.05
+CHEMBL176489,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OCCCCl,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,5.0,nM,8.3
+CHEMBL119568,Nc1ncc(Cc2ccc(OCCCOc3ccccc3)cc2)c(N)n1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,6.5,nM,8.19
+CHEMBL79279,CCc1nc(N)nc(N)c1-c1ccc(N2CCNCC2)c([N+](=O)[O-])c1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,3100.0,nM,5.51
+CHEMBL204375,Oc1nc(Nc2ccc3c(c2)CCC3)nc(O)c1CCCOc1ccccc1,CHEMBL4910,DNA polymerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,4000.0,nM,5.4
+CHEMBL301629,CCCc1cc(Cc2cnc(N)nc2N)cc2c1OC(C)(C)C2,CHEMBL3963,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium berghei str. ANKA,IC50,240.0,nM,6.62
+CHEMBL474496,N#Cc1c(Cl)cc(Cl)cc1COc1cccc(C(=O)/C=C(\O)C(=O)O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,45000.0,nM,4.35
+CHEMBL5193762,COc1ccc(Oc2ccc(CN(Cc3ccccc3)Cc3cnc4nc(N)nc(N)c4n3)cc2)cc1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,IC50,23400.0,nM,4.63
+CHEMBL118480,Nc1ncc(Cc2cc(I)c(O)c(I)c2)c(N)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,10.0,nM,8.0
+CHEMBL14001,COc1cc(Cc2cnc(N)nc2N)cc(OCCCCCC(=O)O)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,0.024,nM,10.62
+CHEMBL3884900,O=C1C(=O)N(CCN2CCN(NCc3ccccc3F)CC2)c2ccccc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,83000.0,nM,4.08
+CHEMBL73809,C[C@@]1(O)[C@H](O)[C@@H](CO)O[C@H]1n1cnc2c(N)ncnc21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1900.0,nM,5.72
+CHEMBL3290502,C=C1[C@@H]2C(C)=C[C@@H]3CC(C)=CC[C@H]3[C@@H]2[C@H](O)[C@@H](/C=C/C=C/C(=O)O)O[C@@H]1[C@H](C)CC,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,19500.0,nM,4.71
+CHEMBL3273851,CN(CC1=Nc2c(N)nc(N)nc2N(CC2CCCCC2)C1)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,IC50,870.0,nM,6.06
+CHEMBL196421,O=C(O)C(=O)/C=C(\O)c1ccc(Cc2ccccc2)s1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,68000.0,nM,4.17
+CHEMBL59946,C=CCOc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,3.0,nM,8.52
+CHEMBL3628348,CCOC(=O)c1cnc2ccc(OC)cc2c1Nc1ccc(OCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,14920.0,nM,4.83
+CHEMBL6168197,CC1CCC(C(=O)N(C)c2ccc(Oc3ccccc3C(F)(F)F)cc2C(=O)O)CC1,CHEMBL5375,RNA polymerase,RNA_synthesis_inhibitor,Hepatitis C virus,IC50,200.0,nM,6.7
+CHEMBL17453,COc1ccc(OC)c(N(C)Cc2c[nH]c3nc(N)nc(N)c23)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,3400.0,nM,5.47
+CHEMBL3114202,CCNC(=O)Nc1nc2cc(-c3cncc(C#N)c3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,4.0,nM,8.4
+CHEMBL3527166,COc1cc(C(C)C#Cc2c(C)nc(N)nc2N)cc(N2CCNCC2)c1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,IC50,130.0,nM,6.89
+CHEMBL3628456,COc1ccc2ncc(C(=O)O)c(Nc3ccc(OCCCN4CCOCC4)cc3)c2c1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,20560.0,nM,4.69
+CHEMBL2236432,N#Cc1c(-c2ccc(Br)cc2)nc(SCc2ccccc2C(F)(F)F)[nH]c1=O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,7244.36,nM,5.14
+CHEMBL172805,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OCCCO,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,4.2,nM,8.38
+CHEMBL301089,COc1ccc(Cc2cnc(N)nc2N)cc1O,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,144.54,nM,6.84
+CHEMBL3942127,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3cc4c(=O)n(Cc5ccc(F)cc5)nnc4cc3F)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,0.7,nM,9.15
+CHEMBL583912,Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,18500.0,nM,4.73
+CHEMBL3326847,Nc1nnc(Sc2nc3ccc(Cl)cc3c(=O)n2Cc2ccccc2)s1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,8000.0,nM,5.1
+CHEMBL439816,Nc1nc(N)c2cc3c(nc2n1)CCN(Cc1ccc(Cl)c(Cl)c1)C3,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,3000.0,nM,5.52
+CHEMBL56668,Nc1ncc(Cc2ccc(O)cc2)c(N)n1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,354.81,nM,6.45
+CHEMBL3628457,O=C(O)c1cnc2ccc(F)cc2c1Nc1ccc(OCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,31280.0,nM,4.5
+CHEMBL3628358,CCOC(=O)c1cnc2ccc(C(F)(F)F)cc2c1Nc1ccc(OCCCN2CCN(CC)CC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,970.0,nM,6.01
+CHEMBL4166687,Cc1[nH]c(C(=O)Nc2ccc(C(=O)N[C@@H](C)c3n[nH]c(=O)o3)cc2OC(C)C)c(Cl)c1Cl,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,85.0,nM,7.07
+CHEMBL3128019,COc1cc2nc(-c3cccs3)n(-c3cc4nc(N)nc(N)c4cc3Cl)c2cc1OC,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.048,nM,10.32
+CHEMBL573107,CC(C)CCN1c2nc(Nc3cc(F)c(O)c(F)c3)ncc2N(C)C(=O)C1C,CHEMBL5528,Ribosomal protein,protein_synthesis_inhibitor,Rattus norvegicus,IC50,31.0,nM,7.51
+CHEMBL427512,O=C(O)c1sc(-c2ccc(F)cc2)cc1NS(=O)(=O)c1ccccn1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,4000.0,nM,5.4
+CHEMBL418865,CCc1cc(Cc2cnc(N)nc2N)cc(C(C)CC)c1N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,21.0,nM,7.68
+CHEMBL3628459,O=C(O)c1cnc2ccccc2c1Nc1ccc(NCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,11330.0,nM,4.95
+CHEMBL4526073,CC(=O)c1c(C)n(Cc2ccccc2)c2ccc(OCCCC(=O)O)cc12,CHEMBL6065,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium tuberculosis,IC50,25000.0,nM,4.6
+CHEMBL59369,COc1cc(Cc2cnc(N)nc2N)ccc1O,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,28.84,nM,7.54
+CHEMBL372984,O=C(O)C(=O)/C=C(\O)c1cccn1Cc1ccccc1Cl,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,24000.0,nM,4.62
+CHEMBL26337,CCCc1cc(Cc2cnc(N)nc2N)cc(CCC)c1OC,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,3.2,nM,8.49
+CHEMBL24374,COc1c(C(C)(C)C)cc(Cc2cnc(N)nc2N)cc1C(C)(C)C,CHEMBL3963,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium berghei str. ANKA,IC50,13.0,nM,7.89
+CHEMBL322861,COc1cc(CCc2sc3nc(N)nc(N)c3c2C)cc(OC)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,18000.0,nM,4.75
+CHEMBL3326850,Cc1nc(N)sc1Sc1nc2ccc(Cl)cc2c(=O)n1Cc1ccccc1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,5000.0,nM,5.3
+CHEMBL3114197,CCNC(=O)Nc1nc2cc(-c3cncnc3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,23.0,nM,7.64
+CHEMBL124304,CC(C)c1ccc(Sc2cccc3nc(N)nc(N)c23)cc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,77.0,nM,7.11
+CHEMBL382395,CS(=O)(=O)c1nc(O)c(O)c(C(=O)O)n1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2400.0,nM,5.62
+CHEMBL1276667,CC[C@@H]1CCN(c2c(F)cc3c(=O)n(N)c(=O)n(C4CC4)c3c2C)C1,CHEMBL1858,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli K-12,IC50,3800.0,nM,5.42
+CHEMBL22357,CCc1nc(N)nc(N)c1-c1ccc(Cl)cc1Cl,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,12.6,nM,7.9
+CHEMBL4594122,O=c1/c(=C\c2ccccc2)sc2n1CN(c1ccccc1)CN=2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,620.0,nM,6.21
+CHEMBL4448077,O=c1/c(=C\c2ccccc2Cl)sc2n1CN(c1ccc(Cl)cc1)CN=2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,90.0,nM,7.05
+CHEMBL57812,CCOC(=O)C1CNc2c(cc(Cc3cnc(N)nc3N)cc2OC)C1,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,19.0,nM,7.72
+CHEMBL293013,CCc1ccc(Cc2cnc(N)nc2N)cc1CC,CHEMBL3963,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium berghei str. ANKA,IC50,68.0,nM,7.17
+CHEMBL253138,O=C1c2c(ccc(O)c2O)CN1Cc1ccc(F)cc1,CHEMBL6066226,RNA polymerase,RNA_synthesis_inhibitor,Andes orthohantavirus,IC50,1700.0,nM,5.77
+CHEMBL3884713,COc1ccc2c(c1)C(=O)C(=O)N2CCN1CCN(NCc2ccccc2OCc2ccccc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,69700.0,nM,4.16
+CHEMBL419231,CCCOc1cc(Cc2cnc(N)nc2N)ccc1OC,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.8,nM,8.74
+CHEMBL31,COc1c(N2CCNC(C)C2)c(F)cc2c(=O)c(C(=O)O)cn(C3CC3)c12,CHEMBL4088,DNA topoisomerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,1200.0,nM,5.92
+CHEMBL56325,Cc1cc(N2CCOCC2)nc2cc(Cc3cnc(N)nc3N)ccc12,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,88.0,nM,7.06
+CHEMBL13636,CC1N=C(N)N=C(N)N1c1cccc(Cl)c1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,10.2,nM,7.99
+CHEMBL6772,Nc1nc(N)c2c(Cl)c(Cl)ccc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,199.53,nM,6.7
+CHEMBL5197890,Nc1ncc(Cc2ccc(Oc3ccccc3)cc2)c(N)n1,CHEMBL1163130,Dihydrofolate reductase,folate_pathway_inhibitor,Trypanosoma cruzi,Ki,30.0,nM,7.52
+CHEMBL5562428,Cc1ccc(CN2Cc3ccc(O)c(O)c3C2=O)cc1,CHEMBL5725024,RNA polymerase,RNA_synthesis_inhibitor,Toscana virus,IC50,1500.0,nM,5.82
+CHEMBL3944097,COc1ccc2c(c1)CC1Cn3c-2c(C2CCCCC2)c2ccc(cc23)C(=O)NS(=O)(=O)N(C)CCOCCN(C)C1=O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,410.0,nM,6.39
+CHEMBL3604787,CN1CCN(c2cccc(-c3ccncc3-c3cc(F)c(O)c(F)c3)c2)CC1,CHEMBL3297641,Ribosomal protein,protein_synthesis_inhibitor,Mus musculus,EC50,1100.0,nM,5.96
+CHEMBL56602,Cc1cc(C)cc(Cc2cnc(N)nc2N)c1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,35.48,nM,7.45
+CHEMBL154935,CCc1[nH]c(N)nc2nc(C)c(CCc3ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc3)c1-2,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,22000.0,nM,4.66
+CHEMBL374256,COc1cc(CCc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,90200.0,nM,4.04
+CHEMBL118490,COc1cccc(Sc2cccc3nc(N)nc(N)c23)c1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,50.0,nM,7.3
+CHEMBL19672,Nc1ccc(Cc2cnc(N)nc2N)cc1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,501.19,nM,6.3
+CHEMBL29712,Nc1ncc(Cc2cccc(I)c2)c(N)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,58.88,nM,7.23
+CHEMBL3681398,COc1ccc(OC)c(-c2ccc3c(N)nc(N)nc3c2)c1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,4.0,nM,8.4
+CHEMBL2017861,Nc1nc2c(s1)CCCn1c-2c(C2CCCCC2)c2ccc(C(=O)NC3(C(=O)Nc4ccc(/C=C/C(=O)O)cc4)CCCC3)cc21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,4840.0,nM,5.32
+CHEMBL118652,COc1cc(Cc2cnc(N)nc2N)ccc1OCCCOCCCOc1ccccc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.8,nM,8.74
+CHEMBL122351,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,10.0,nM,8.0
+CHEMBL201942,Cc1ccc(/C=C2\SC(=S)N(NS(=O)(=O)c3ccccc3)C2=O)cc1C,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,8000.0,nM,5.1
+CHEMBL60069,CCCOc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,1.0,nM,9.0
+CHEMBL3099825,CN(CC(=O)O)c1ccnc2c1cc(C(=O)NCc1ccc(Cl)cc1)c(=O)n2CC(=O)N1CC(C)(C)C1,CHEMBL3414,DNA polymerase,DNA_synthesis_inhibitor,Human cytomegalovirus (strain AD169) (HHV-5) (Human herpesvirus 5),IC50,50.0,nM,7.3
+CHEMBL1911289,CO[C@H]1/C=C/O[C@@]2(C)Oc3c(C)c(N(C)C)c4c(c3C2=O)C(=O)C=C(NC(=O)/C(C)=C\C=C\[C@H](C)[C@H](O)[C@@H](C)[C@@H](O)[C@@H](C)[C@H](OC(C)=O)[C@@H]1C)C4=O,CHEMBL2006,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Mycobacterium tuberculosis,IC50,503.0,nM,6.3
+CHEMBL184023,CCCC/C(C)=C/C=C(\C)C(=O)c1c(O)cc(CCC/C=C/NC(=O)OC)oc1=O,CHEMBL1852,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Escherichia coli K-12,IC50,340.0,nM,6.47
+CHEMBL350251,N[C@@H]1CCN(c2c(F)cc3c(=O)c(C(=O)O)cn4c3c2Oc2cc3c(ccc5ccccc53)cc2-4)C1,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,2400.0,nM,5.62
+CHEMBL305579,O=C(Nc1ccc(Cl)cc1)c1ccc2ccccc2c1O,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,37000.0,nM,4.43
+CHEMBL7571,CC(C)(C)C1CCc2nc(N)nc(N)c2C1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,18.0,nM,7.75
+CHEMBL524172,O=C(Nc1ccccc1C(=O)O)OCC1c2ccccc2-c2ccccc21,CHEMBL3988586,DNA polymerase,DNA_synthesis_inhibitor,Vaccinia virus (strain Western Reserve) (VACV) (Vaccinia virus (strainWR)),IC50,26000.0,nM,4.58
+CHEMBL3628442,NNC(=O)c1cnc2ccc(F)cc2c1Nc1ccc(OCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,20880.0,nM,4.68
+CHEMBL4450833,COc1ccc(N2CN=c3s/c(=C/c4ccc(F)cc4)c(=O)n3C2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,70.0,nM,7.16
+CHEMBL4109922,COc1ccc2c(c1)C=C1Cn3c-2c(C2CCCCC2)c2ccc(cc23)C(=O)NS(=O)(=O)N(C)C/C=C/CNC1=O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,190.0,nM,6.72
+CHEMBL34641,COc1ccc(/C=C/COc2ccccc2C(=O)O)cc1Cc1cnc(N)nc1N,CHEMBL5457,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium avium,IC50,380.0,nM,6.42
+CHEMBL31891,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1Br,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,2.951,nM,8.53
+CHEMBL94281,CC(C)C1N=C(N)N=C(N)N1c1ccc(Br)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,30.0,nM,7.52
+CHEMBL119206,NC1=NCC(Cc2cccc(C(F)(F)F)c2)C(N)=N1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,95.5,nM,7.02
+CHEMBL120368,CCCCCCCCCCCCOc1c(CC)cc(Cc2cnc(N)nc2N)cc1CC,CHEMBL3963,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium berghei str. ANKA,IC50,350.0,nM,6.46
+CHEMBL479472,C=C1CC[C@]2(C(=O)O)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@@H]5CC[C@]43C)C2=C1C,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,5600.0,nM,5.25
+CHEMBL3114221,CCNC(=O)Nc1nc2cc(-c3cccnc3)c(=O)n(CCC(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,40.0,nM,7.4
+CHEMBL60913,CCOc1cc(Cc2cnc(N)nc2N)cc(OCC)c1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,20.42,nM,7.69
+CHEMBL5532233,O=C1c2c(ccc(O)c2O)CN1Cc1ccc(O)cc1,CHEMBL6066228,RNA polymerase,RNA_synthesis_inhibitor,Bunyavirus La Crosse,IC50,700.0,nM,6.16
+CHEMBL24430,CCc1cc(Cc2cnc(N)nc2N)cc(C)c1O,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,19.0,nM,7.72
+CHEMBL123353,Nc1nc(N)c2c(Sc3ccc(O)cc3)cccc2n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,34.0,nM,7.47
+CHEMBL3263592,CCNC(=O)Nc1nc2cc(-c3cccnc3)c(OC3CCOCC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,9.0,nM,8.05
+CHEMBL278110,CN(Cc1coc2nc(N)nc(N)c12)c1cc(Cl)c(Cl)c(Cl)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,21500.0,nM,4.67
+CHEMBL21799,CCc1nc(N)nc(N)c1-c1ccc(Cl)c(Cl)c1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.0,nM,9.0
+CHEMBL157652,Nc1nc(N)c2c(Sc3ccc4ccccc4c3)cccc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,7.079,nM,8.15
+CHEMBL201550,O=C1/C(=C/c2ccc(Cl)c(Cl)c2)SC(=S)N1NS(=O)(=O)c1cccs1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,200.0,nM,6.7
+CHEMBL203116,Fc1ccc(Nc2nc(NCCN3CCOCC3)nc(Nc3ccc(F)c(F)c3)n2)cc1F,CHEMBL4511,DNA helicase,DNA_synthesis_inhibitor,Pseudomonas aeruginosa (strain ATCC 15692 / PAO1 / 1C / PRS 101 / LMG12228),IC50,19000.0,nM,4.72
+CHEMBL441355,O=C(O)c1nc(-c2sccc2NS(=O)(=O)c2ccc3ccccc3c2)nc(O)c1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1420.0,nM,5.85
+CHEMBL353575,Cc1ccc(Nc2nc(O)nc(O)c2Br)cc1,CHEMBL4320,DNA topoisomerase,DNA_synthesis_inhibitor,Bacillus subtilis (strain 168),Ki,14000.0,nM,4.85
+CHEMBL183722,CCCC(C)Nc1ncnc2nc(-c3ccccc3)c(-c3ccccc3)nc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,6000.0,nM,5.22
+CHEMBL63883,COc1ccc(NC(=O)c2cc3ccccc3cc2O)cc1,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,56000.0,nM,4.25
+CHEMBL1181,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1O,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,11.0,nM,7.96
+CHEMBL4115427,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4nnn([C@H](COC)c5ccc(F)cc5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,1.2,nM,8.92
+CHEMBL347380,Nc1nc(O)cc(NCc2ccccc2)n1,CHEMBL4320,DNA topoisomerase,DNA_synthesis_inhibitor,Bacillus subtilis (strain 168),Ki,33000.0,nM,4.48
+CHEMBL3627727,CCOC(=O)c1cnc2ccccc2c1Nc1ccc(OCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,22830.0,nM,4.64
+CHEMBL5199171,CCOC(=O)C1CCN(C(=O)c2ccc(N(CC)Cc3cnc4nc(N)nc(N)c4n3)cc2)CC1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,IC50,180.0,nM,6.75
+CHEMBL371867,O=C(O)C(=O)/C=C(\O)c1cccn1Cc1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,29000.0,nM,4.54
+CHEMBL432136,Nc1nc(N)c2c(CNc3ccccc3)c[nH]c2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,3900.0,nM,5.41
+CHEMBL3273846,CN(CC1=Nc2c(N)nc(N)nc2NC1)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,IC50,20.0,nM,7.7
+CHEMBL44684,COc1cc(Cc2cnc(N)nc2N)cc(OCCC(=O)NC(CCC(=O)O)C(=O)O)c1Br,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,Ki,1.7,nM,8.77
+CHEMBL3263611,CCNC(=O)Nc1nc2cc(-c3ccc(OCCN(C)C)nc3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,14.0,nM,7.85
+CHEMBL3930991,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4nc(COC)n(Cc5ccc(F)cc5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,2.1,nM,8.68
+CHEMBL23846,Nc1nc(N)c2c(CNc3cccc4ccccc34)coc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,12000.0,nM,4.92
+CHEMBL120920,Cc1cc(Cc2cnc(N)nc2N)cc(C(C)(C)C)c1N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,90.0,nM,7.05
+CHEMBL559638,O=C1c2cccc3c(NCCO)ccc(c23)C(=O)N1c1cccc(Br)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,20.0,nM,7.7
+CHEMBL3114216,CCNC(=O)Nc1nc2cc(-c3cccnc3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,40.0,nM,7.4
+CHEMBL3628440,NNC(=O)c1cnc2ccccc2c1Nc1ccc(OCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,970.0,nM,6.01
+CHEMBL3883607,O=C1C(=O)N(CCN2CCN(NCc3ccc(Cl)cc3Cl)CC2)c2ccccc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,84000.0,nM,4.08
+CHEMBL201501,O=C1/C(=C/c2cc(F)c(F)cc2F)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,200.0,nM,6.7
+CHEMBL183281,O=C(O)c1csc(N(C(=O)c2ccc(Oc3ccccc3)cc2)C2CCCCC2)n1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,10000.0,nM,5.0
+CHEMBL177930,N#Cc1cccc(COc2cccc(/C(O)=C/C(=O)C(=O)O)c2)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,6700.0,nM,5.17
+CHEMBL120366,COc1c(I)cc(Cc2cnc(N)nc2N)cc1I,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,10.0,nM,8.0
+CHEMBL101908,Nc1nc(N)c2nc(CSc3ccc4ccccc4c3)[nH]c2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,45000.0,nM,4.35
+CHEMBL5193564,C#CCN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)N2CCC(C(=O)OC)CC2)cc1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,IC50,710.0,nM,6.15
+CHEMBL282275,CCc1nc(N)nc(N)c1-c1ccc(Br)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,0.3,nM,9.52
+CHEMBL3263609,CCNC(=O)Nc1nc2cc(-c3cncc(C#N)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,12.0,nM,7.92
+CHEMBL247130,O=C(NCc1ccc(Cl)cc1)c1c[nH]c2sc(CN3CCOCC3)cc2c1=O,CHEMBL3414,DNA polymerase,DNA_synthesis_inhibitor,Human cytomegalovirus (strain AD169) (HHV-5) (Human herpesvirus 5),IC50,1100.0,nM,5.96
+CHEMBL4532929,CC(C)OC(=O)[C@H](C)NP(=O)(OC[C@H]1O[C@@H](n2ccc(N)nc2=O)[C@](F)(Br)[C@H]1O)Oc1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,600.0,nM,6.22
+CHEMBL3235074,CCNC(=O)Nc1ccc(-c2cncc(C(=O)O)c2)cn1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,850.0,nM,6.07
+CHEMBL51694,O=c1cc(Nc2ccc(Cl)cc2)[nH]c(=O)[nH]1,CHEMBL3897,DNA polymerase,DNA_synthesis_inhibitor,Bacillus subtilis (strain 168),Ki,14100.0,nM,4.85
+CHEMBL3263603,CCNC(=O)Nc1nc2cc(-c3ccc(F)nc3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,9.0,nM,8.05
+CHEMBL3628354,CCOC(=O)c1cnc2ccc(C(F)(F)F)cc2c1Nc1ccc(NCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,6620.0,nM,5.18
+CHEMBL30594,CC1(C)N=C(N)N=C(N)N1c1ccc(CSc2ccccc2)c(Cl)c1,CHEMBL2575,Dihydrofolate reductase,folate_pathway_inhibitor,Gallus gallus,Ki,46.77,nM,7.33
+CHEMBL120994,Nc1nc(N)c2c(n1)CCC(CNc1ccc(Cl)c(Cl)c1)C2,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,110.0,nM,6.96
+CHEMBL177929,N#Cc1ccccc1COc1cccc(/C(O)=C/C(=O)C(=O)O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,230.0,nM,6.64
+CHEMBL3263607,CCNC(=O)Nc1nc2cc(-c3cnc(C)nc3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,7.0,nM,8.15
+CHEMBL76105,C[C@@]1(O)[C@H](O)[C@@H](CO)O[C@H]1n1cnc2c(O)ncnc21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,4000.0,nM,5.4
+CHEMBL182281,CCCCC(CC)CNc1ncnc2nc(-c3ccc(F)cc3)c(-c3ccc(F)cc3)nc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,10000.0,nM,5.0
+CHEMBL21778,CCc1nc(N)nc(N)c1-c1ccc(C)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,0.4,nM,9.4
+CHEMBL118032,CCc1cc(CC2CN=C(N)N=C2N)cc(CC)c1CC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,15.14,nM,7.82
+CHEMBL3736029,CCNC(=O)Nc1nc(/C=C/c2cccnc2)c(-c2ccc[nH]2)s1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,5800.0,nM,5.24
+CHEMBL4637634,C[C@]1(O)[C@H](n2cnc3c(=O)[nH]c(N)nc32)O[C@](F)(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@H]1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,140.0,nM,6.85
+CHEMBL434787,CS(=O)(=O)Oc1cccc(Cc2cnc(N)nc2N)c1,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,120.23,nM,6.92
+CHEMBL286400,COc1cc(Cc2cnc(N)nc2N)cc(OCCCCCC(=O)O)c1Br,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,0.01202,nM,10.92
+CHEMBL3444466,O=C(NC1CC1)c1ccc2ccc(N3CCN(CC4CC4)CC3)n2c1,CHEMBL4662926,tRNA synthetase,protein_synthesis_inhibitor,Trypanosoma cruzi (strain CL Brener),IC50,41129.89,nM,4.39
+CHEMBL179389,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2cccs2)N1C(=O)c1ccc(Cl)c(Cl)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,600.0,nM,6.22
+CHEMBL197465,O=C(NCc1ccc(Cl)cc1)c1cnc2sc(C#CCO)cc2c1O,CHEMBL3414,DNA polymerase,DNA_synthesis_inhibitor,Human cytomegalovirus (strain AD169) (HHV-5) (Human herpesvirus 5),IC50,2700.0,nM,5.57
+CHEMBL282022,C=CCc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,1.8,nM,8.74
+CHEMBL2178600,COC(=O)C1CCN(C(=O)c2ccc(NCc3cnc4nc(N)nc(N)c4n3)cn2)CC1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,IC50,1360.0,nM,5.87
+CHEMBL196042,O=C(O)C(=O)/C=C(\O)c1ccc(Cc2cccc(F)c2)s1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,74000.0,nM,4.13
+CHEMBL4455349,CC(C)OC(=O)[C@H](C)N[P@](=O)(OC[C@H]1O[C@@H](n2ccc(=O)[nH]c2=O)[C@](F)(Br)[C@H]1O)Oc1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,24.0,nM,7.62
+CHEMBL5572002,Cc1csc(NC(=O)C2CN(c3cccc(Cl)c3)N(c3cccc(Cl)c3)C2=O)n1,CHEMBL1984,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,cell_wall_synthesis_inhibitor,Escherichia coli K-12,IC50,39300.0,nM,4.41
+CHEMBL30837,CC(=O)Nc1ccc(N2C(N)=NC(N)=NC2(C)C)cc1,CHEMBL2575,Dihydrofolate reductase,folate_pathway_inhibitor,Gallus gallus,Ki,20417.38,nM,4.69
+CHEMBL5557593,O=C1c2c(ccc(O)c2O)CN1Cc1ccc(Cl)c(C(F)(F)F)c1,CHEMBL6066226,RNA polymerase,RNA_synthesis_inhibitor,Andes orthohantavirus,IC50,1300.0,nM,5.89
+CHEMBL3907271,CC1(C)CN(C(=O)Cn2c(=O)c(C(=O)NCc3ccc(Cl)cc3)cc3c(-c4cnc(N)nc4)ccnc32)C1,CHEMBL3414,DNA polymerase,DNA_synthesis_inhibitor,Human cytomegalovirus (strain AD169) (HHV-5) (Human herpesvirus 5),IC50,71.0,nM,7.15
+CHEMBL3949753,COCCNc1ccnc2c1cc(C(=O)NCc1ccc(Cl)cc1)c(=O)n2CC(=O)N1CC(C)(C)C1,CHEMBL3414,DNA polymerase,DNA_synthesis_inhibitor,Human cytomegalovirus (strain AD169) (HHV-5) (Human herpesvirus 5),IC50,200.0,nM,6.7
+CHEMBL88409,Cc1cc(O)c2c(c1)O[C@@]1(C(N)=O)C(=CC=C[C@H]1O)C2=O,CHEMBL2671,DNA topoisomerase,DNA_synthesis_inhibitor,Drosophila melanogaster,IC50,29000.0,nM,4.54
+CHEMBL1807579,COc1ccc(/C=C2\CCCc3c2nc(N)nc3-c2ccc(OC)cc2)cc1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,18000.0,nM,4.75
+CHEMBL3628524,CCN1CCN(CCCOc2ccc(Nc3c(C(=O)O)cnc4ccc(F)cc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,6820.0,nM,5.17
+CHEMBL4169358,Nc1nc(N)nc(-c2ccc(OCc3ccc(Cl)cc3)cc2)n1,CHEMBL6065,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium tuberculosis,IC50,5175.0,nM,5.29
+CHEMBL253342,O=C1c2c(ccc(O)c2O)CN1Cc1ccc(F)c(Cl)c1,CHEMBL6066228,RNA polymerase,RNA_synthesis_inhibitor,Bunyavirus La Crosse,IC50,4800.0,nM,5.32
+CHEMBL310759,Nc1nc(N)c2c(Sc3ccc(Cl)cc3)cccc2n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,30.0,nM,7.52
+CHEMBL3604786,Oc1c(F)cc(-c2cnccc2-c2cccc(N3CCOCC3)c2)cc1F,CHEMBL3297641,Ribosomal protein,protein_synthesis_inhibitor,Mus musculus,EC50,2300.0,nM,5.64
+CHEMBL3884702,O=C1C(=O)N(CCN2CCN(NCc3ccccc3F)CC2)c2ccc(F)cc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,20300.0,nM,4.69
+CHEMBL368065,COc1cc(COc2cnc(N)nc2N)ccc1OCCCc1ccccc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,6129.0,nM,5.21
+CHEMBL4207698,Cc1cc(=O)oc2cc(OCc3cn([C@@H]4O[C@H](CO)[C@@H](O)[C@H]4O)nn3)ccc12,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,800.0,nM,6.1
+CHEMBL382345,COc1ccc(/C=C2\SC(=S)N(NS(=O)(=O)c3ccccc3)C2=O)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,5000.0,nM,5.3
+CHEMBL377720,O=C1/C(=C/c2ccc(Cl)cc2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1500.0,nM,5.82
+CHEMBL369057,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OCCCCCCN,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,15.0,nM,7.82
+CHEMBL3114198,CCNC(=O)Nc1nc2cc(-c3cncc(F)c3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,10.0,nM,8.0
+CHEMBL3265225,CC(C)(O/N=C(\C(=O)N[C@H]1CON(C2(C(=O)O)C[C@H](NC(=O)c3cc(=O)c(O)cn3O)C(=O)O2)C1=O)c1csc(N)n1)C(=O)O,CHEMBL3259512,Penicillin-binding protein,cell_wall_synthesis_inhibitor,Pseudomonas aeruginosa PAO1,IC50,46.0,nM,7.34
+CHEMBL4207615,N#CCC(=O)NNC(=S)Nc1ccc(Cl)c(Cl)c1,CHEMBL4295608,RNA polymerase,RNA_synthesis_inhibitor,Candida glabrata (strain ATCC 2001 / CBS 138 / JCM 3761 / NBRC 0622 /NRRL Y-65) (Yeast) (Torulopsis glabrata),Ki,18000.0,nM,4.75
+CHEMBL3273849,CCCCN1CC(CN(C)c2ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc2)=Nc2c(N)nc(N)nc21,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,IC50,380.0,nM,6.42
+CHEMBL173617,Cc1cc2c3c(N)nc(N)nc3ccc2n1C(C)C,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,Ki,0.22,nM,9.66
+CHEMBL320811,Cc1c(Cc2ccccc2)sc2nc(N)nc(N)c12,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,IC50,640.0,nM,6.19
+CHEMBL3114219,CCNC(=O)Nc1nc2cc(-c3cccnc3)c(=O)n(CC(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,25.0,nM,7.6
+CHEMBL121348,CN(CC1CCc2nc(N)nc(N)c2C1)c1cccc2ccccc12,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,23.0,nM,7.64
+CHEMBL5975355,Nc1nc(-n2cccn2)nc2c1[nH]c(=O)n2Cc1ccccc1,CHEMBL5375,RNA polymerase,RNA_synthesis_inhibitor,Hepatitis C virus,EC50,47.0,nM,7.33
+CHEMBL2178453,Cc1c(CC(=O)O)c(=O)oc2c(C)c(OCc3ccc(-c4ccccc4)cc3)ccc12,CHEMBL2176851,DNA helicase,DNA_synthesis_inhibitor,Bacillus anthracis,IC50,9000.0,nM,5.05
+CHEMBL338742,Nc1nc(N)c2c(Sc3cccc(Cl)c3)cccc2n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,42.0,nM,7.38
+CHEMBL3500722,O=C(O)C(F)(F)F.c1cnc(N2CCC3(CC2)CN(CC2CC2)c2ccccc23)nc1,CHEMBL4662926,tRNA synthetase,protein_synthesis_inhibitor,Trypanosoma cruzi (strain CL Brener),IC50,16290.42,nM,4.79
+CHEMBL5575103,COc1cc(C(C)C)c(Oc2cnc(N)nc2N)cc1C1CC1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,IC50,27.84,nM,7.55
+CHEMBL490672,CCc1cc(CC[C@]2(C3CCCC3)CC(O)=C(Cc3nc4nc(C)cc(C)n4n3)C(=O)O2)cc(CC)n1,CHEMBL5375,RNA polymerase,RNA_synthesis_inhibitor,Hepatitis C virus,IC50,7.0,nM,8.15
+CHEMBL3235079,CCNC(=O)Nc1cc(Cl)c(-c2cncc(C(=O)O)c2)cn1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,130.0,nM,6.89
+CHEMBL3099582,Nc1nc2[nH]c3cccc(Sc4ccc5ccccc5c4)c3c2c(=O)[nH]1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,Ki,1.8,nM,8.74
+CHEMBL4172365,Cc1[nH]c(C(=O)Nc2ccc(C(=O)N[C@@H](C)C(=O)NN)cc2OC(C)C)c(Cl)c1Cl,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,280.0,nM,6.55
+CHEMBL445663,CCCC1(C(=O)O)CCc2c1[nH]c1c(Cl)ccc(Cl)c21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,550.0,nM,6.26
+CHEMBL4592781,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(c3ccc(B(O)O)cc3)S(C)(=O)=O)c(C3CC3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,0.9,nM,9.05
+CHEMBL433580,CCCC[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2ccccc2)N1C(=O)c1ccc(C(F)(F)F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3300.0,nM,5.48
+CHEMBL200986,O=C1/C(=C/c2ccc(F)cc2F)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3000.0,nM,5.52
+CHEMBL360946,COc1ccccc1[C@H]1[C@@H](C(=O)O)C[C@@](CC(C)C)(C(=O)O)N1C(=O)c1ccc(C(F)(F)F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,5100.0,nM,5.29
+CHEMBL2376068,Nc1ncc(Sc2nc3ccc(Cl)cc3c(=O)n2Cc2ccccc2)s1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,2000.0,nM,5.7
+CHEMBL146925,COc1ccc(CN2CCc3nc4nc(N)nc(N)c4cc3C2)cc1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,2900.0,nM,5.54
+CHEMBL204869,O=[N+]([O-])c1ccc(OCCCc2c(O)nc(Nc3ccc4c(c3)CCC4)nc2O)cc1,CHEMBL4910,DNA polymerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,2600.0,nM,5.58
+CHEMBL82334,Cc1ccc(Oc2cccc3nc(N)nc(N)c23)cc1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,190.0,nM,6.72
+CHEMBL202191,N#Cc1ccccc1Cn1c(=O)c(C2=NS(=O)(=O)c3ccccc3N2)c(O)c2ccccc21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,780.0,nM,6.11
+CHEMBL373180,CCOC(=O)c1c(NC(=O)NS(=O)(=O)c2ccc(F)cc2)sc2c1CCC(C)(C)C2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,60.0,nM,7.22
+CHEMBL56146,Nc1ncc(Cc2ccc(OCc3ccccc3)cc2)c(N)n1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,6.5,nM,8.19
+CHEMBL180188,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2ccccc2)N1C(=O)c1ccc(C(F)(F)F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,700.0,nM,6.16
+CHEMBL31462,COCc1cccc(Cc2cnc(N)nc2N)c1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,257.04,nM,6.59
+CHEMBL6552,Nc1nc(N)c2c(S(=O)(=O)c3ccc(Cl)c(Cl)c3)cccc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,57543.99,nM,4.24
+CHEMBL32,COc1c(N2C[C@@H]3CCCN[C@@H]3C2)c(F)cc2c(=O)c(C(=O)O)cn(C3CC3)c12,CHEMBL4088,DNA topoisomerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,800.0,nM,6.1
+CHEMBL5206994,CCOC(=O)C1CCN(C(=O)c2ccc(N(C)Cc3cnc4nc(N)nc(N)c4n3)cc2)CC1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,IC50,130.0,nM,6.89
+CHEMBL293258,Cc1cn(C2CC(O)C(OP(=O)(O)O)O2)c(=O)[nH]c1=O,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,2700.0,nM,5.57
+CHEMBL23609,CCOc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,2.5,nM,8.6
+CHEMBL3099581,Nc1nc2[nH]c3cccc(Sc4cccc5ccccc45)c3c2c(=O)[nH]1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,Ki,3.1,nM,8.51
+CHEMBL4544827,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C3CCc4c(B(O)O)cccc43)S(C)(=O)=O)c(C3CC3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,11.0,nM,7.96
+CHEMBL294377,COc1cc(C)c2ccc(Cc3cnc(N)nc3N)cc2n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,110.0,nM,6.96
+CHEMBL3128013,Cc1cc2nc(-c3nccs3)n(-c3cc4nc(N)nc(N)c4cc3C)c2cc1C,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.03,nM,10.52
+CHEMBL367308,Nc1ncc(OCc2c(Cl)cccc2Cl)c(N)n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,2570.0,nM,5.59
+CHEMBL2282810,N=C(N)c1ccc(N2CCN(c3ccc(-c4nc5ccccc5[nH]4)cc3)CC2)cc1,CHEMBL1926,Dihydrofolate reductase,folate_pathway_inhibitor,Pneumocystis carinii,IC50,170.0,nM,6.77
+CHEMBL5797438,Cc1cn[nH]c1-c1nc(N)c2[nH]c(=O)n(Cc3ccccc3)c2n1,CHEMBL5375,RNA polymerase,RNA_synthesis_inhibitor,Hepatitis C virus,EC50,760.0,nM,6.12
+CHEMBL198083,CCOC(=O)c1c(NC(=O)NS(=O)(=O)c2ccccc2OC(F)(F)F)sc2c1CCC(C)(C)C2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,150.0,nM,6.82
+CHEMBL418293,COc1cc(Cc2cnc(N)nc2N)cc2c1NC(C)(CF)C(F)=C2C,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,0.1,nM,10.0
+CHEMBL4648683,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4nc(C)n(Cc5ccc(F)cn5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,1.3,nM,8.89
+CHEMBL443044,CN(C)C1CNC(C(=O)Cn2c(-c3ccc(Cl)cc3)c(C3CCCCC3)c3ccc(C(=O)O)cc32)C1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,13.0,nM,7.89
+CHEMBL2282814,CCc1nc2nc(N)nc(N)c2nc1CC,CHEMBL1926,Dihydrofolate reductase,folate_pathway_inhibitor,Pneumocystis carinii,IC50,620.0,nM,6.21
+CHEMBL119224,Nc1ncc(Cc2cccc(Oc3ccccc3)c2)c(N)n1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,5.3,nM,8.28
+CHEMBL69363,CCOc1ccc(OCC)c(NCc2c[nH]c3nc(N)nc(N)c23)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,5300.0,nM,5.28
+CHEMBL59952,C=CCc1cc(Cc2cnc(N)nc2N)ccc1O,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,150.0,nM,6.82
+CHEMBL420721,CCOc1ccc2nc(N)nc(N)c2c1Sc1ccc(C(C)(C)C)cc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,57.0,nM,7.24
+CHEMBL253137,O=C1c2c(ccc(O)c2O)CN1Cc1ccccc1,CHEMBL6066226,RNA polymerase,RNA_synthesis_inhibitor,Andes orthohantavirus,IC50,1100.0,nM,5.96
+CHEMBL3235080,CCNC(=O)Nc1cc(Br)c(-c2cncc(C(=O)O)c2)cn1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,300.0,nM,6.52
+CHEMBL121680,Nc1nc(N)c2c(Sc3ccc([N+](=O)[O-])cc3)cccc2n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,230.0,nM,6.64
+CHEMBL102303,Nc1nc(N)c2nc(Cc3ccccc3)[nH]c2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,500.0,nM,6.3
+CHEMBL494931,O=C(O)Cn1c2ccc(Cl)cc2c2nc3ccccc3nc21,CHEMBL3988586,DNA polymerase,DNA_synthesis_inhibitor,Vaccinia virus (strain Western Reserve) (VACV) (Vaccinia virus (strainWR)),IC50,46000.0,nM,4.34
+CHEMBL609896,Cc1cccc(C)c1Sc1oc2nc(N)nc(N)c2c1C,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,19700.0,nM,4.71
+CHEMBL31547,CCCCCCOc1cccc(Cc2cnc(N)nc2N)c1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,138.04,nM,6.86
+CHEMBL3326846,Cc1ccc2nc(Sc3nnc(N)s3)n(Cc3ccccc3)c(=O)c2c1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,2000.0,nM,5.7
+CHEMBL3628526,CCN1CCN(CCCNc2ccc(Nc3c(C(=O)O)cnc4ccccc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,11320.0,nM,4.95
+CHEMBL4576861,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(c3cccc(B(O)O)c3)S(C)(=O)=O)c(C3CC3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,2.2,nM,8.66
+CHEMBL362185,N#Cc1ccc(Br)cc1COc1cccc(/C(O)=C/C(=O)C(=O)O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,100.0,nM,7.0
+CHEMBL365894,N/C(=N/O)c1ccc(Oc2c(Cl)cncc2Cl)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,25200.0,nM,4.6
+CHEMBL202736,Clc1ccc(Nc2nc(NCCN3CCOCC3)nc(Nc3ccc(Cl)cc3)n2)cc1,CHEMBL4511,DNA helicase,DNA_synthesis_inhibitor,Pseudomonas aeruginosa (strain ATCC 15692 / PAO1 / 1C / PRS 101 / LMG12228),IC50,20000.0,nM,4.7
+CHEMBL371783,O=C1C(CCCCc2ccccc2)C(=O)N(c2ccc(Cl)cc2)N1c1ccc(Cl)cc1,CHEMBL1984,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,cell_wall_synthesis_inhibitor,Escherichia coli K-12,IC50,23800.0,nM,4.62
+CHEMBL371253,COc1ccc(OCCCc2c(O)nc(Nc3ccc4c(c3)CCC4)nc2O)cc1,CHEMBL4910,DNA polymerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,11600.0,nM,4.94
+CHEMBL3885298,COc1ccccc1CNN1CCN(CCN2C(=O)C(=O)c3cc(C)ccc32)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,14100.0,nM,4.85
+CHEMBL194460,O=C(O)C(=O)/C=C(\O)c1ccc(Cc2ccc(F)cc2)s1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,65000.0,nM,4.19
+CHEMBL3884024,O=C1C(=O)N(CCN2CCN(NCc3ccccc3C(F)(F)F)CC2)c2ccc(Cl)cc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,22100.0,nM,4.66
+CHEMBL442562,O=C(NCc1ccc([N+](=O)[O-])cc1)c1cc2cc(O)ccc2cc1O,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,10600.0,nM,4.97
+CHEMBL1807578,Nc1nc2c(c(-c3ccc(Cl)cc3)n1)CCC/C2=C\c1ccc(Cl)cc1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,17000.0,nM,4.77
+CHEMBL425286,O=C(O)c1ccc2c(C3CCCCC3)c3n(c2c1)COc1ccccc1-3,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,140.0,nM,6.85
+CHEMBL576555,O=C(Nc1cccc(C(F)(F)F)c1)Nc1c(Oc2ccc(Cl)c(Cl)c2)ccc(Cl)c1S(=O)(=O)O,CHEMBL6188,Penicillin-binding protein,cell_wall_synthesis_inhibitor,Streptococcus pneumoniae serotype 4 (strain ATCC BAA-334 / TIGR4),IC50,72000.0,nM,4.14
+CHEMBL3114220,C=CCNC(=O)Nc1nc2cc(-c3cccnc3)c(=O)n(CCC(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,50.0,nM,7.3
+CHEMBL526013,Cc1c(Cc2ccccc2Br)cnc2nc(N)nc(N)c12,CHEMBL6065,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium tuberculosis,IC50,8.2,nM,8.09
+CHEMBL214492,COc1cc(C(c2cnc(N)nc2N)C(C)C)cc(OC)c1OC,CHEMBL2366489,Dihydrofolate reductase,folate_pathway_inhibitor,Cryptosporidium parvum,IC50,100000.0,nM,4.0
+CHEMBL203057,Fc1ccc(Nc2nc(Nc3ccc(F)c(F)c3)nc(N3CCN(Cc4ccccc4)CC3)n2)cc1F,CHEMBL4511,DNA helicase,DNA_synthesis_inhibitor,Pseudomonas aeruginosa (strain ATCC 15692 / PAO1 / 1C / PRS 101 / LMG12228),IC50,6000.0,nM,5.22
+CHEMBL3235083,CCNC(=O)Nc1cc(-c2ccccc2)c(-c2cncc(C(=O)O)c2)cn1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,60.0,nM,7.22
+CHEMBL205726,O=[N+]([O-])c1ccc(Nc2nc(NCCN3CCOCC3)nc(Nc3ccc(Cl)cc3)n2)cc1,CHEMBL4511,DNA helicase,DNA_synthesis_inhibitor,Pseudomonas aeruginosa (strain ATCC 15692 / PAO1 / 1C / PRS 101 / LMG12228),IC50,5000.0,nM,5.3
+CHEMBL177819,COc1ccc(CCc2cnc(N)nc2N)cc1OC,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,35400.0,nM,4.45
+CHEMBL3114223,CCNC(=O)Nc1nc2cc(-c3cccnc3)c(=O)n(CC3CCOCC3)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,14.0,nM,7.85
+CHEMBL3884288,O=C1C(=O)N(CCN2CCN(NCc3ccc([N+](=O)[O-])o3)CC2)c2ccc(Cl)cc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,47500.0,nM,4.32
+CHEMBL164823,CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)N(CCC(=O)O)CC(=O)O)cc1,CHEMBL4564,Dihydrofolate reductase,folate_pathway_inhibitor,Mus musculus,IC50,38.0,nM,7.42
+CHEMBL194519,O=C(O)C(=O)/C=C(\O)c1cccc(Oc2ccccc2)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,19000.0,nM,4.72
+CHEMBL3964459,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4nnn(Cc5ccc(F)cn5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,3.3,nM,8.48
+CHEMBL3819601,Cc1nc(N)nc(N)c1OCCCOc1cc(Cl)c(Cl)cc1Cl,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,IC50,229.0,nM,6.64
+CHEMBL184665,COc1ccc2c(C(=O)N(CC(=O)O)C(=O)OCC(C)C)c(Br)ccc2c1C(F)(F)F,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,7700.0,nM,5.11
+CHEMBL266611,COC(=O)COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,11.0,nM,7.96
+CHEMBL2178599,NC(=O)C1CCN(C(=O)c2ccc(NCc3cnc4nc(N)nc(N)c4n3)cc2)CC1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,IC50,1110.0,nM,5.96
+CHEMBL56757,COCCOc1ccc(Cc2cnc(N)nc2N)cc1OC,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,16.98,nM,7.77
+CHEMBL85364,N#Cc1cc(Cl)ccc1N/C(N)=N/C(=N)N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,320.0,nM,6.5
+CHEMBL3263614,CCNC(=O)Nc1nc2cc(-c3cnn(C)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,10.0,nM,8.0
+CHEMBL61108,Nc1nc(O)c2c(CNc3cc(Cl)cc(Cl)c3)c[nH]c2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,4100.0,nM,5.39
+CHEMBL3114206,CCNC(=O)Nc1nc2cc(-c3cc(C)n(CC)c(=O)c3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,5.0,nM,8.3
+CHEMBL3263599,CCNC(=O)Nc1nc2cc(-c3cccnc3)c(N[C@H]3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,30.0,nM,7.52
+CHEMBL1258983,CC(=O)N1N=C(c2cc3c(Br)cccc3oc2=O)CC1c1ccccc1,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,4000.0,nM,5.4
+CHEMBL2017863,O=C(O)/C=C/c1ccc(NC(=O)C2(NC(=O)c3ccc4c(C5CCCCC5)c5n(c4c3)CCCc3ncccc3-5)CCCC2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1731.0,nM,5.76
+CHEMBL2043027,COc1ccc2c(c1)C=C1Cn3c-2c(C2CCCCC2)c2ccc(cc23)C(=O)NS(=O)(=O)N(C)CCCCN(C)C1=O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,26.0,nM,7.58
+CHEMBL2376077,CCOC(=O)c1nc(N)sc1Sc1nc2ccc(C)cc2c(=O)n1-c1ccccc1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,1000.0,nM,6.0
+CHEMBL425607,CNC(=O)COc1ccc2c(c1)S(=O)(=O)NC(c1c(O)c3cccnc3n(CCC(C)C)c1=O)=N2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,180.0,nM,6.75
+CHEMBL3827911,COc1cc(NS(=O)(=O)c2ccc(NCc3cnc4nc(N)[nH]c(=O)c4n3)cc2)nc(OC)n1,CHEMBL1075045,Dihydropteroate synthase,folate_pathway_inhibitor,Bacillus anthracis,IC50,26800.0,nM,4.57
+CHEMBL90358,Cc1ccc(N2C(N)=NC(N)=NC2C(C)C)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,167.0,nM,6.78
+CHEMBL3884787,Cc1ccc2c(c1)C(=O)C(=O)N2CCN1CCN(NCc2ccccc2OCc2ccccc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,28300.0,nM,4.55
+CHEMBL437897,CCOC(=O)c1c(NC(=O)NS(=O)(=O)c2ccc(C#N)cc2)sc2c1CCC(C)(C)C2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,90.0,nM,7.05
+CHEMBL322315,COc1cc(Cc2sc3nc(N)nc(N)c3c2C)cc(OC)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,630.0,nM,6.2
+CHEMBL5915428,Nc1nc(-c2nc(C3CC3)c[nH]2)nc2c1[nH]c(=O)n2CCCCCCN1CCCC1,CHEMBL5375,RNA polymerase,RNA_synthesis_inhibitor,Hepatitis C virus,EC50,700.0,nM,6.16
+CHEMBL308758,CC1c2ccc3c4ccccc4n(C)c3c2CCN1Cc1cnc(N)nc1N,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,IC50,6800.0,nM,5.17
+CHEMBL5219133,CCOC(=O)C1=C(O)C(=O)N(c2nc3ccc(C)cc3s2)C1c1ccc(-c2ccc(C(F)(F)F)cc2Cl)o1,CHEMBL1984,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,cell_wall_synthesis_inhibitor,Escherichia coli K-12,IC50,4800.0,nM,5.32
+CHEMBL118668,Nc1ncc(Cc2ccc(OCCCc3ccccc3)cc2)c(N)n1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,5.9,nM,8.23
+CHEMBL3114215,CCNC(=O)Nc1nc2cc(-c3cccnc3)c(=O)n(CC)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,30.0,nM,7.52
+CHEMBL3114208,CCNC(=O)Nc1nc2cc(-c3cc(C)n(CCOC)c(=O)c3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,2.5,nM,8.6
+CHEMBL3884153,COc1ccc2c(c1)C(=O)C(=O)N2CCN1CCN(NCc2ccc(Cl)cc2Cl)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,15800.0,nM,4.8
+CHEMBL60827,CC1=CC(C)(C)Nc2c1cc(Cc1cnc(N)nc1N)c1cccnc21,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,0.3,nM,9.52
+CHEMBL165038,Cc1cc(S(=O)(=O)Nc2cc(-c3ccccc3)sc2C(=O)O)c(C)cc1Cl,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,5000.0,nM,5.3
+CHEMBL18967,COc1cccc(Cc2cnc(N)nc2N)c1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,117.49,nM,6.93
+CHEMBL3326851,COc1cc2nc(Sc3sc(N)nc3C)n(Cc3ccccc3)c(=O)c2cc1OC,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,6000.0,nM,5.22
+CHEMBL6693,Nc1nc(N)c2c(S(=O)(=O)c3ccc4ccccc4c3)cccc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,15135.61,nM,4.82
+CHEMBL19633,COc1ccc(Cc2cnc(N)nc2N)cc1OC,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,11.5,nM,7.94
+CHEMBL3627728,NNC(=O)c1cnc2ccc(C(F)(F)F)cc2c1Nc1ccc(NCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,47250.0,nM,4.33
+CHEMBL3735833,CCNC(=O)Nc1c[nH]c2cc(-c3cccnc3)cnc12,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,6500.0,nM,5.19
+CHEMBL66652,O=C(NCc1ccc([N+](=O)[O-])cc1)c1cc2cccc(O)c2cc1O,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,3800.0,nM,5.42
+CHEMBL79465,CCc1nc(N)nc(N)c1-c1ccc(N2CCN(C)CC2)c([N+](=O)[O-])c1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,3900.0,nM,5.41
+CHEMBL2017857,O=C(O)/C=C/c1ccc(NC(=O)C2(NC(=O)c3ccc4c(C5CCCCC5)c5n(c4c3)CCCc3ocnc3-5)CCCC2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,5850.0,nM,5.23
+CHEMBL4645241,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4nc(C)n([C@@H](COC)c5ccc(F)cc5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,0.5,nM,9.3
+CHEMBL55866,CNc1nc(N)nc(O)c1N=O,CHEMBL4032,Dihydropteroate synthase,folate_pathway_inhibitor,Escherichia coli K-12,IC50,1600.0,nM,5.8
+CHEMBL3604794,Oc1c(F)cc(-c2cnccc2-c2ccc(N3CCOCC3)cc2)cc1F,CHEMBL3297641,Ribosomal protein,protein_synthesis_inhibitor,Mus musculus,EC50,210.0,nM,6.68
+CHEMBL3604792,Oc1c(F)cc(-c2cnccc2-c2ccc(N3CCNCC3)cc2)cc1F,CHEMBL3297641,Ribosomal protein,protein_synthesis_inhibitor,Mus musculus,EC50,140.0,nM,6.85
+CHEMBL4537114,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(c3ccc(B(O)O)c(C(F)(F)F)c3)S(C)(=O)=O)c(C3CC3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,1.1,nM,8.96
+CHEMBL202264,N#Cc1ccc(/C=C2\SC(=S)N(NS(=O)(=O)c3ccccc3)C2=O)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,900.0,nM,6.05
+CHEMBL3273854,CN(CC1=Nc2c(N)nc(N)nc2N(Cc2cccc3ccccc23)C1)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,IC50,4500.0,nM,5.35
+CHEMBL202551,Oc1nc(Nc2ccc3c(c2)CCC3)nc(O)c1CCCc1ccccc1,CHEMBL4910,DNA polymerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,3000.0,nM,5.52
+CHEMBL5437507,O=C(CN1CCN(c2ccnc3cc(Cl)ccc23)CC1)Nc1nnc(COc2ccc3ccccc3c2)s1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,2937.0,nM,5.53
+CHEMBL23211,Nc1nc(N)c2cc(CNc3cccc4ccccc34)ccc2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,27.0,nM,7.57
+CHEMBL5170968,COC(=O)C1CCN(C(=O)c2cccc(NCc3cnc4nc(N)nc(N)c4n3)c2)CC1,CHEMBL6195481,Dihydrofolate reductase,folate_pathway_inhibitor,Trypanosoma brucei brucei,IC50,19500.0,nM,4.71
+CHEMBL179681,O=C(O)C(=O)CC(=O)c1ccsc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,4500.0,nM,5.35
+CHEMBL4540766,CC(C)OC(=O)[C@H](C)NP(=O)(OC[C@H]1O[C@@H](n2cnc3c(=O)[nH]c(N)nc32)[C@](F)(Br)[C@H]1O)Oc1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,600.0,nM,6.22
+CHEMBL505529,C=C1NC(=O)C(C)C(CCC(C)C(=O)/C=C/C(C)=C/CC(C)CCCCCCC)OC(=O)[C@H](CC(OS(=O)(=O)O)C(N)=O)NC(=O)[C@@H](C)CNC1=O,CHEMBL5300,DNA topoisomerase,DNA_synthesis_inhibitor,Bos taurus,IC50,17000.0,nM,4.77
+CHEMBL305890,C[C@@]1(O)[C@H](O)[C@@H](CO)O[C@H]1n1cnc2c(N)nc(N)nc21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2600.0,nM,5.58
+CHEMBL199198,O=C(O)C(=O)/C=C(\O)c1ccc(-c2ccc(F)c(Cl)c2)o1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,41000.0,nM,4.39
+CHEMBL141548,Nc1cc(N)c2nc(CSc3ccccc3)cnc2c1,CHEMBL1926,Dihydrofolate reductase,folate_pathway_inhibitor,Pneumocystis carinii,IC50,9500.0,nM,5.02
+CHEMBL4776197,Nc1cc(C(F)(F)F)cc2nc(-c3ccccc3)c(Nc3ccc(C(=O)N4CCC(C(=O)O)CC4)cc3)nc12,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,Ki,17000.0,nM,4.77
+CHEMBL92846,NC1=NCN(c2ccccc2)C(N)=N1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,329.0,nM,6.48
+CHEMBL3628438,CCOC(=O)c1cnc2ccc(F)cc2c1Nc1ccc(NCCCN2CCN(CC)CC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,16920.0,nM,4.77
+CHEMBL2373969,C=C(O)C[C@@H]1[C@@H](C(=O)O)[C@]23c4c5c6c7c8c9c%10c%11c%12c%13c%14c%15c%16c%17c%18c%19c%20c(c2c2c4c4c6c6c8c%10c8c%12c%10c%14c(c%15%19)c%12c%20c2c2c4c6c8c%10c%122)[C@@H]%18[C@H]2c4c6c8c%10c(c4-%17)[C@H]%16[C@@H]%13[C@@H]%11[C@H]%10C=9[C@H]8[C@@H]7C5=C6[C@]23[C@@H]1C(=O)O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2000.0,nM,5.7
+CHEMBL185927,CCCC/C(C)=C/C=C(\C)C(=O)c1c(O)cc(C(C)CCCCNC(=O)OC)oc1=O,CHEMBL1852,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Escherichia coli K-12,IC50,4000.0,nM,5.4
+CHEMBL586115,Nc1nc(N)c2cc(C(F)(F)F)ccc2n1,CHEMBL6065,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium tuberculosis,IC50,22.4,nM,7.65
+CHEMBL4439768,COc1ccc(N2CN=c3s/c(=C/c4ccc(Cl)cc4Cl)c(=O)n3C2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,220.0,nM,6.66
+CHEMBL3263621,CCNC(=O)Nc1nc2cc(-c3ccn(CCN4CCOCC4)c(=O)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,2.2,nM,8.66
+CHEMBL216647,CC(C)(NC(=O)c1ccc2c(C3CCCCC3)c3n(c2c1)CCOc1ccccc1-3)C(=O)O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,46.0,nM,7.34
+CHEMBL84384,COC(=O)N(CC(=O)O)C(=O)c1c(Cl)ccc2c(C(F)(F)F)c(OC)ccc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,5000.0,nM,5.3
+CHEMBL3884003,Cc1ccc2c(c1)C(=O)C(=O)N2CCN1CCN(NCc2cccc(Cl)c2Cl)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,53600.0,nM,4.27
+CHEMBL2376080,CCOC(=O)c1nc(N)sc1Sc1nc2ccc(Cl)cc2c(=O)n1Cc1ccccc1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,1000.0,nM,6.0
+CHEMBL333424,Nc1ncc(Cc2cc(Br)c(N)c(Br)c2)c(N)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,28.0,nM,7.55
+CHEMBL2017864,O=C(O)/C=C/c1ccc(NC(=O)C2(NC(=O)c3ccc4c(C5CCCCC5)c5n(c4c3)CC(=O)Nc3cccnc3-5)CCCC2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3100.0,nM,5.51
+CHEMBL17479,Nc1nc(N)c2c(CSc3cccc4ccccc34)c[nH]c2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,810.0,nM,6.09
+CHEMBL186146,Cc1ccccc1S(=O)(=O)Nc1cc(-c2ccncc2)sc1C(=O)O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,4000.0,nM,5.4
+CHEMBL4640738,CCCC1(CC(=O)O)OCCC2c3c(CC)ccc(Cl)c3NC21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3000.0,nM,5.52
+CHEMBL20368,CC1(C)N=C(N)N=C(N)N1c1cccc(CNc2cc(C(N)=O)cc(C(N)=O)c2)c1,CHEMBL1926,Dihydrofolate reductase,folate_pathway_inhibitor,Pneumocystis carinii,Ki,15.14,nM,7.82
+CHEMBL202129,O=[N+]([O-])c1ccc(OCCCc2c(O)nc(Nc3ccc4c(c3)CCC4)nc2O)nc1,CHEMBL4910,DNA polymerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,5100.0,nM,5.29
+CHEMBL287241,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,17.78,nM,7.75
+CHEMBL3263612,CCNC(=O)Nc1nc2cc(-c3cncc(OCCN(C)C)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,10.0,nM,8.0
+CHEMBL3885446,COc1ccc2c(c1)C(=O)C(=O)N2CCN1CCN(NCc2ccccc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,92000.0,nM,4.04
+CHEMBL198005,O=C(O)C(=O)/C=C(\O)c1ccc(Cc2cccc(Cl)c2)s1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,82000.0,nM,4.09
+CHEMBL3931793,CC1=C2Cn3c(c(C4CCCCC4)c4ccc(cc43)C(=O)NS(=O)(=O)N(C)CCOCCN(C)C2=O)-c2ccc(F)cc21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,38.0,nM,7.42
+CHEMBL5184555,CNC(=O)[C@@H](Cc1cn(C(=O)OC(C)(C)C)c2ccccc12)NCc1ccc(-n2ccnc2)c(-c2ccc(-c3cc(C(=O)O)c4ccccc4n3)cc2)c1,CHEMBL1984,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,cell_wall_synthesis_inhibitor,Escherichia coli K-12,IC50,14100.0,nM,4.85
+CHEMBL316179,COc1ccc2c(C(=O)N(C)CC(=O)O)c(Br)ccc2c1C(F)(F)F,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2000.0,nM,5.7
+CHEMBL440334,CCCCOc1c(CCC)cc(Cc2cnc(N)nc2N)cc1CCC,CHEMBL3963,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium berghei str. ANKA,IC50,5.8,nM,8.24
+CHEMBL196821,O=C(O)C(=O)/C=C(\O)c1cccn1Cc1c(F)cccc1F,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,7400.0,nM,5.13
+CHEMBL442357,Nc1nc(O)c(N=O)c(NCCCCCCCc2ccccc2)n1,CHEMBL4032,Dihydropteroate synthase,folate_pathway_inhibitor,Escherichia coli K-12,IC50,1400.0,nM,5.85
+CHEMBL76,CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,30.1,nM,7.52
+CHEMBL78631,Nc1nc(N)c2cc(COC(=O)Cc3ccccc3)ccc2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,1900.0,nM,5.72
+CHEMBL206052,O=C(O)c1nc(-c2ccc([N+](=O)[O-])s2)nc(O)c1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,16000.0,nM,4.8
+CHEMBL1818127,CCOc1ccc(-c2cccc(NS(C)(=O)=O)c2)cc1-c1ccc2c(N)nc(N)nc2c1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.02,nM,10.7
+CHEMBL382383,O=C(O)c1nc(-c2nccs2)nc(O)c1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,760.0,nM,6.12
+CHEMBL380960,Cc1ccc(/C=C2\SC(=S)N(NS(=O)(=O)c3ccccc3)C2=O)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,10000.0,nM,5.0
+CHEMBL86482,Oc1cc(NCc2ccccc2)nc(O)n1,CHEMBL4320,DNA topoisomerase,DNA_synthesis_inhibitor,Bacillus subtilis (strain 168),Ki,7500.0,nM,5.12
+CHEMBL3736321,CCNC(=O)Nc1cn(-c2ncc(Br)cn2)c2cc(-c3ccn(CCO)c(=O)c3)cnc12,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,8.0,nM,8.1
+CHEMBL424014,Cc1cc(S(=O)(=O)Nc2cc(-c3ccccc3)sc2C(N)=O)c(C)cc1Cl,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,14000.0,nM,4.85
+CHEMBL61357,C=CCOc1ccc(Cc2cnc(N)nc2N)cc1CC=C,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,73.0,nM,7.14
+CHEMBL1232399,COC(=O)C1CCN(C(=O)c2ccc(NCc3cnc4nc(N)nc(N)c4n3)cc2)CC1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,IC50,620.0,nM,6.21
+CHEMBL264392,CC(C)C1N=C(N)N=C(N)N1c1ccc(Cl)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,60.5,nM,7.22
+CHEMBL3128014,Cc1cc2nc(-c3nccs3)n(-c3cc4nc(N)nc(N)c4cc3Cl)c2cc1C,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.011,nM,10.96
+CHEMBL3917159,CCn1cc(-c2c(O)cnc3c2cc(C(=O)NCc2ccc(Cl)cc2)c(=O)n3CC(=O)N2CC(C)(C)C2)cn1,CHEMBL3414,DNA polymerase,DNA_synthesis_inhibitor,Human cytomegalovirus (strain AD169) (HHV-5) (Human herpesvirus 5),IC50,160.0,nM,6.8
+CHEMBL386319,O=C(O)c1ccc2c(C3CCCCC3)c3n(c2c1)CCOc1cc(OCc2ccccc2)ccc1-3,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,17.0,nM,7.77
+CHEMBL178557,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2cccs2)N1C(=O)c1ccc([N+](=O)[O-])cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3200.0,nM,5.5
+CHEMBL3273847,CN(CC1=Nc2c(N)nc(N)nc2N(C)C1)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,IC50,140.0,nM,6.85
+CHEMBL4162886,Cc1[nH]c(C(=O)Nc2ccc(C(=O)N[C@@H](C)C(=O)O)cc2OC(C)C)c(Cl)c1Cl,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,38.0,nM,7.42
+CHEMBL4457123,COc1ccc(OCC(=O)c2ccc(O)cc2O)cc1,CHEMBL4523228,Transcription factor,RNA_synthesis_inhibitor,Mus musculus,IC50,50000.0,nM,4.3
+CHEMBL360543,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2ccccn2)N1C(=O)c1ccc(C(F)(F)F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,700.0,nM,6.16
+CHEMBL416373,CCCCOc1cc(Cc2cnc(N)nc2N)ccc1OCc1cc(OC)c(OC)c(OC)c1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,0.4,nM,9.4
+CHEMBL277176,CC(C)(C)c1cc(Cc2cnc(N)nc2N)cc(C(C)(C)C)c1O,CHEMBL3565,Dihydrofolate reductase,folate_pathway_inhibitor,Neisseria gonorrhoeae,IC50,61.0,nM,7.21
+CHEMBL3944293,Nc1ccc2nc(NC(=O)c3cc(Br)c(Br)[nH]3)sc2c1,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,2000.0,nM,5.7
+CHEMBL281412,CCc1nc(N)nc(N)c1-c1ccc(OC)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,0.9,nM,9.05
+CHEMBL568970,O=C1c2c(ccc(O)c2O)CN1Cc1ccc2ccccc2c1,CHEMBL6066226,RNA polymerase,RNA_synthesis_inhibitor,Andes orthohantavirus,IC50,1900.0,nM,5.72
+CHEMBL361101,Nc1ncc(CCc2ccccc2)c(N)n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,3370.0,nM,5.47
+CHEMBL100239,Nc1nc(N)c2c(Sc3ccccc3)cccc2n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,34.0,nM,7.47
+CHEMBL382763,CS(=O)(=O)NN1C(=O)/C(=C/c2ccc(Cl)c(Cl)c2)SC1=S,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2000.0,nM,5.7
+CHEMBL3681404,[C-]#[N+]Cc1cccc(-c2cc3nc(N)nc(N)c3cc2C)c1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.5,nM,9.3
+CHEMBL186014,CCCC/C(C)=C/C=C(\C)C(=O)c1c(O)cc(C(C)CC/C=C/NC(=O)OC)oc1=O,CHEMBL1852,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Escherichia coli K-12,IC50,920.0,nM,6.04
+CHEMBL23746,CCCc1cc(Cc2cnc(N)nc2N)cc(CCC)c1O,CHEMBL3963,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium berghei str. ANKA,IC50,5.7,nM,8.24
+CHEMBL3884055,O=C1C(=O)N(CCN2CCN(NCc3ccc(Cl)cc3Cl)CC2)c2ccc(F)cc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,43000.0,nM,4.37
+CHEMBL202133,O=S(=O)(NN1C(=S)SC(Cc2ccc(Cl)c(Cl)c2)C1O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,27000.0,nM,4.57
+CHEMBL185050,CCCC/C(C)=C/C=C(\C)C(=O)c1c(OC)cc(C(C)CC/C=C/NC(=O)OC)oc1=O,CHEMBL1852,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Escherichia coli K-12,IC50,4200.0,nM,5.38
+CHEMBL598604,Nc1nc(N)c2c(CNc3cccc4cc5ccccc5cc34)coc2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,15400.0,nM,4.81
+CHEMBL199195,O=C(O)C(=O)/C=C(\O)c1cccn1Cc1ccc(O)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,13000.0,nM,4.89
+CHEMBL382825,O=C1/C(=C/c2cc(F)ccc2F)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1700.0,nM,5.77
+CHEMBL5220137,CCOC(=O)C1=C(O)C(=O)N(c2nc3ccc(C)cc3s2)C1c1ccc(-c2ccc(Cl)cc2)o1,CHEMBL1984,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,cell_wall_synthesis_inhibitor,Escherichia coli K-12,IC50,9900.0,nM,5.0
+CHEMBL62784,O=C(NCc1ccc(Cl)cc1)c1cc2cc(O)ccc2cc1O,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,2400.0,nM,5.62
+CHEMBL1276666,CC[C@@H]1CCN(c2c(F)cc3c(=O)n(N)c(=O)n(C4CC4)c3c2OC)C1,CHEMBL1858,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli K-12,IC50,5900.0,nM,5.23
+CHEMBL425754,Cc1cccc(/C=C2\SC(=S)N(NS(=O)(=O)c3ccccc3)C2=O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,25000.0,nM,4.6
+CHEMBL22477,Nc1nc(N)c2c(COc3ccc4ccccc4c3)coc2n1,CHEMBL1926,Dihydrofolate reductase,folate_pathway_inhibitor,Pneumocystis carinii,IC50,14000.0,nM,4.85
+CHEMBL172495,CCC(C)Oc1c(OC)cc(Cc2cnc(N)nc2N)cc1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,16.0,nM,7.8
+CHEMBL183498,C=CCOC(=O)N(CC(=O)O)C(=O)c1c(Br)ccc2c(C(F)(F)F)c(OC)ccc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3300.0,nM,5.48
+CHEMBL2376082,CCOC(=O)c1nc(N)sc1Sc1nc2cc(OC)c(OC)cc2c(=O)n1Cc1ccccc1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,2000.0,nM,5.7
+CHEMBL1097198,C[n+]1cn([C@@H]2O[C@H](COP(=O)([O-])O)[C@@H](O)[C@H]2O)c2nc(N)[nH]c(=O)c21,CHEMBL5636,Translation initiation factor,protein_synthesis_inhibitor,Oryctolagus cuniculus,IC50,39000.0,nM,4.41
+CHEMBL504977,N=C1S/C(=C/c2ccco2)C(=O)N1c1nccs1,CHEMBL3988586,DNA polymerase,DNA_synthesis_inhibitor,Vaccinia virus (strain Western Reserve) (VACV) (Vaccinia virus (strainWR)),IC50,32000.0,nM,4.5
+CHEMBL3628458,O=C(O)c1cnc2ccc(C(F)(F)F)cc2c1Nc1ccc(OCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,27830.0,nM,4.55
+CHEMBL370137,COc1cccc(/C=C2\SC(=S)N(NS(=O)(=O)c3ccccc3)C2=O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,5000.0,nM,5.3
+CHEMBL83984,COC(=O)N(CC(=O)O)C(=O)c1c(Br)ccc2c(C(F)(F)F)c(OC)ccc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1400.0,nM,5.85
+CHEMBL1258982,CC(=O)N1N=C(c2cc3ccccc3oc2=O)CC1c1ccc(Cl)cc1Cl,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,20700.0,nM,4.68
+CHEMBL457091,COc1cc(C)c(C(=O)O[C@]2(C)C(=O)C3=C(C=C(/C=C/CO)OC3)C[C@@H]2O)c(O)c1,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,60100.0,nM,4.22
+CHEMBL333791,Nc1nc(N)c2c(n1)CCC(CNc1c(Cl)cccc1Cl)C2,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,9.9,nM,8.0
+CHEMBL1807577,Nc1nc2c(c(-c3ccc(Br)cc3)n1)CCC/C2=C\c1ccc(Br)cc1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,16000.0,nM,4.8
+CHEMBL4645615,C#C[C@]1(F)[C@H](n2cnc3c(=O)[nH]c(N)nc32)O[C@](F)(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@H]1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,150.0,nM,6.82
+CHEMBL4162075,Nc1nc(N)nc(-c2ccc(OCc3cccc(Cl)c3)cc2)n1,CHEMBL6065,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium tuberculosis,IC50,5620.0,nM,5.25
+CHEMBL167790,Cc1ccc(S(=O)(=O)Nc2cc(-c3ccccc3)sc2C(=O)O)c(C)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1000.0,nM,6.0
+CHEMBL3681408,COc1cc2c(cc1CO)nc(-c1nccs1)n2-c1cc2nc(N)nc(N)c2cc1C,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.019,nM,10.72
+CHEMBL3350622,C[n+]1cn([C@@H]2O[C@H](COP(=O)([O-])NP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c2nc(N)[nH]c(=O)c21.N.N,CHEMBL5636,Translation initiation factor,protein_synthesis_inhibitor,Oryctolagus cuniculus,IC50,3740.0,nM,5.43
+CHEMBL353929,Cc1cc2c3c(N)nc(N)nc3ccc2n1C,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,Ki,2.0,nM,8.7
+CHEMBL61287,CC(C)c1ccc(Cc2cnc(N)nc2N)cc1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,1100.0,nM,5.96
+CHEMBL151611,Cc1c(CNC2c3ccccc3-c3ccccc32)cnc2nc(N)nc(N)c12,CHEMBL5457,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium avium,IC50,320.0,nM,6.5
+CHEMBL1770495,CC1=NN(S(=O)(=O)CCc2ccc([N+](=O)[O-])cc2)C(c2ccccc2O)C1,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,23500.0,nM,4.63
+CHEMBL5208797,COc1cc(NCc2ccc3nc(N)ncc3c2C)cc(OC)c1OC,CHEMBL1163130,Dihydrofolate reductase,folate_pathway_inhibitor,Trypanosoma cruzi,Ki,6.6,nM,8.18
+CHEMBL3291360,Nc1ccn([C@@H]2O[C@@]3(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)CO[C@@H]2[C@@H]3O)c(=O)n1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1440.0,nM,5.84
+CHEMBL3962573,CC1(C)CN(C(=O)Cn2c(=O)c(C(=O)NCc3ccc(Cl)cc3)cc3c(CCN4CCC4)ccnc32)C1,CHEMBL3414,DNA polymerase,DNA_synthesis_inhibitor,Human cytomegalovirus (strain AD169) (HHV-5) (Human herpesvirus 5),IC50,280.0,nM,6.55
+CHEMBL88430,COc1ccc(OC)c(NCc2ccc3nc(N)nc(N)c3c2Cl)c1,CHEMBL2366489,Dihydrofolate reductase,folate_pathway_inhibitor,Cryptosporidium parvum,IC50,6.5,nM,8.19
+CHEMBL57807,COc1cc(Cc2cnc(N)nc2N)cc2c1NCC(COC(C)=O)C2,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,7.4,nM,8.13
+CHEMBL607235,C[C@@H]1CCCC[C@H]1N(C(=O)c1ccc(Oc2ccccc2)cc1)c1nc(C(=O)O)cs1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,11000.0,nM,4.96
+CHEMBL74781,COc1cc2c(cc1OC)C(C)N(Cc1cnc(N)nc1N)CC2,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,IC50,18000.0,nM,4.75
+CHEMBL37541,Cc1cc(SC2=C(O)OC(CCc3ccc(O)cc3)(C3CCCC3)CC2=O)c(C(C)(C)C)cc1N,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,930.0,nM,6.03
+CHEMBL1094974,C[n+]1cn([C@@H]2O[C@H](COP(=O)([O-])OP(=O)(O)O)[C@@H](O)[C@H]2O)c2nc(N)[nH]c(=O)c21,CHEMBL5636,Translation initiation factor,protein_synthesis_inhibitor,Oryctolagus cuniculus,IC50,2900.0,nM,5.54
+CHEMBL330868,COc1ccc(Sc2cccc3nc(N)nc(N)c23)cc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,20.0,nM,7.7
+CHEMBL122647,COc1ccc(Sc2cccc3nc(N)nc(N)c23)cc1OC,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,50.0,nM,7.3
+CHEMBL432987,CCc1cc(Cc2cnc(N)nc2N)cc(CC)c1OCCO,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,16.0,nM,7.8
+CHEMBL3121193,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(Cc3ccc(B(O)O)c(F)c3)S(C)(=O)=O)c(C3CC3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,130.0,nM,6.89
+CHEMBL413110,Nc1nc(N)c2c(Sc3ccc(C(F)(F)F)cc3)cccc2n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,480.0,nM,6.32
+CHEMBL333779,CCOc1cc(Cc2cnc(N)nc2N)ccc1OCCCc1ccccc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.0,nM,9.0
+CHEMBL116993,CCc1cc(Cc2cnc(N)nc2N)cc(CC)c1OCCOCc1ccccc1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,15.0,nM,7.82
+CHEMBL2382336,CN(c1cc(F)c(F)c(F)c1)c1cnc2nc(N)nc(N)c2c1,CHEMBL1926,Dihydrofolate reductase,folate_pathway_inhibitor,Pneumocystis carinii,IC50,230.0,nM,6.64
+CHEMBL82516,CCOC(=O)N(CC(=O)O)C(=O)c1c(Br)ccc2c(C(F)(F)F)c(OC)ccc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3100.0,nM,5.51
+CHEMBL4548919,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(c3ccc(B(O)O)c(F)c3)S(C)(=O)=O)c(C3CC3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,1.0,nM,9.0
+CHEMBL59470,C=CCc1cc(Cc2cnc(N)nc2N)cc(CC=C)c1O,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,24.0,nM,7.62
+CHEMBL182632,CCNc1ncnc2nc(-c3ccc(F)cc3)c(-c3ccc(F)cc3)nc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2900.0,nM,5.54
+CHEMBL5198380,COC(=O)C(=O)Nc1ncc(Br)s1,CHEMBL1984,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,cell_wall_synthesis_inhibitor,Escherichia coli K-12,IC50,235000.0,nM,3.63
+CHEMBL3235065,O=C(Nc1ccccn1)NC1CC1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,1000000.0,nM,3.0
+CHEMBL2017858,O=C(O)/C=C/c1ccc(NC(=O)C2(NC(=O)c3ccc4c(C5CCCCC5)c5n(c4c3)CCCc3occc3-5)CCCC2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3720.0,nM,5.43
+CHEMBL3134416,CCCCCc1cc(OC(=O)c2c(O)cc(O)cc2CCCCC)cc(O)c1C(=O)O,CHEMBL1795082,DNA topoisomerase,DNA_synthesis_inhibitor,Yersinia pestis,IC50,14000.0,nM,4.85
+CHEMBL60582,CN1CCCc2cc(Cc3cnc(N)nc3N)ccc21,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,156.0,nM,6.81
+CHEMBL435117,O=C1/C(=C/c2ccccc2F)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,6500.0,nM,5.19
+CHEMBL596672,Cc1c(Sc2ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc2)oc2nc(N)nc(N)c12,CHEMBL5457,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium avium,IC50,9.73,nM,8.01
+CHEMBL360456,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](C(C)C)N1C(=O)c1ccc(C(F)(F)F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,500.0,nM,6.3
+CHEMBL66078,COc1ccc2cc(O)c(C(=O)NCc3ccc(Cl)cc3)cc2c1,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,760.0,nM,6.12
+CHEMBL3350624,C[n+]1cn([C@@H]2O[C@H](COP(=O)([O-])OP(=O)(O)OP(=O)(O)NP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c2nc(N)[nH]c(=O)c21.N.N.N,CHEMBL5636,Translation initiation factor,protein_synthesis_inhibitor,Oryctolagus cuniculus,IC50,3520.0,nM,5.45
+CHEMBL378758,CN(C)C(=O)Cn1c(-c2ccccc2)c(C2CCCCC2)c2ccc(C(=O)O)nc21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,320.0,nM,6.5
+CHEMBL607237,C[C@H]1CC[C@@H](N(C(=O)c2ccc(Oc3ccccc3)cc2)c2nc(C(=O)O)cs2)CC1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,5400.0,nM,5.27
+CHEMBL1092581,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(CCO)S(C)(=O)=O)c(C3CC3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,160.0,nM,6.8
+CHEMBL3940579,COc1c(-c2cnn(C)c2)cnc2c1cc(C(=O)NCc1ccc(Cl)cc1)c(=O)n2CC(=O)N1CCC(CO)C1,CHEMBL3414,DNA polymerase,DNA_synthesis_inhibitor,Human cytomegalovirus (strain AD169) (HHV-5) (Human herpesvirus 5),IC50,140.0,nM,6.85
+CHEMBL517522,C=C1[C@H]2C3=CC[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@@H]5CC[C@@]4(C)[C@]3(C)CC[C@@]2(C(=O)O)CC[C@H]1C,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,5300.0,nM,5.28
+CHEMBL120924,COc1cc(Sc2cccc3nc(N)nc(N)c23)cc(OC)c1OC,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,40.0,nM,7.4
+CHEMBL3628453,CCN1CCN(CCCNc2ccc(Nc3c(C(=O)NN)cnc4ccc(F)cc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,1150.0,nM,5.94
+CHEMBL3128018,COc1cc2nc(-c3nccs3)n(-c3cc4nc(N)nc(N)c4cc3Cl)c2cc1OC,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.011,nM,10.96
+CHEMBL141903,COc1ccc(OC)c(CCNc2ccc3nc(N)nc(N)c3c2Cl)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,990.0,nM,6.0
+CHEMBL287553,COc1c(C)cc(Cc2cnc(N)nc2N)cc1C,CHEMBL3963,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium berghei str. ANKA,IC50,120.0,nM,6.92
+CHEMBL183968,COc1ccc2c(C(=O)N(CC(=O)O)C(=O)OCC(C)(C)C)c(Br)ccc2c1C(F)(F)F,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,6400.0,nM,5.19
+CHEMBL3884284,COc1ccc2c(c1)C(=O)C(=O)N2CCN1CCN(NCc2ccccc2C(F)(F)F)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,61500.0,nM,4.21
+CHEMBL1258869,CC(=O)N1N=C(c2cc3ccccc3oc2=O)CC1c1ccccc1,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,6000.0,nM,5.22
+CHEMBL3128015,Cc1cc2nc(-c3cccs3)n(-c3cc4nc(N)nc(N)c4cc3Cl)c2cc1C,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.01,nM,11.0
+CHEMBL371882,O=C1/C(=C/c2ccc3ccccc3c2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3000.0,nM,5.52
+CHEMBL123061,CCC(C)(C)c1ccc(Sc2cccc3nc(N)nc(N)c23)cc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,300.0,nM,6.52
+CHEMBL4163243,Cc1[nH]c(C(=O)Nc2ccc(C(=O)N[C@@H](C)c3n[nH]c(=O)o3)cc2OCCN)c(Cl)c1Cl,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,13.0,nM,7.89
+CHEMBL58744,Cc1ccnc2c(N)cc(Cc3cnc(N)nc3N)cc12,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,24.9,nM,7.6
+CHEMBL531405,COc1ccc(-c2nc3c(N)nc(N)nc3nc2C(C)C)cc1,CHEMBL6065,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium tuberculosis,IC50,54.5,nM,7.26
+CHEMBL357973,COc1cc(CN2CCc3nc4nc(N)nc(N)c4cc3C2)cc(OC)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,2700.0,nM,5.57
+CHEMBL202263,O=C1/C(=C/c2ccc([N+](=O)[O-])cc2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2000.0,nM,5.7
+CHEMBL214015,CCCOc1ccc2c(c1)S(=O)(=O)NC(c1c(O)c3cccnc3n(CCC(C)C)c1=O)=N2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1620.0,nM,5.79
+CHEMBL175752,Nc1ncc(OCc2ccccc2Cl)c(N)n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,730.0,nM,6.14
+CHEMBL217157,N=C(N)/N=C(\N)SCc1cc(C(F)(F)F)cc(C(F)(F)F)c1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,5600.0,nM,5.25
+CHEMBL2236450,CC(C)c1ccc(-c2nc(SCc3ccccc3Br)[nH]c(=O)c2C#N)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3801.89,nM,5.42
+CHEMBL58455,Cc1ccnc2c([N+](=O)[O-])cc(Cc3cnc(N)nc3N)cc12,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,2.0,nM,8.7
+CHEMBL3681407,COc1cc2c(cc1CO)nc(-c1nccs1)n2-c1cc2nc(N)nc(N)c2cc1Cl,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.011,nM,10.96
+CHEMBL372075,O=C1/C(=C/c2ccc(C(F)(F)F)cc2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1000.0,nM,6.0
+CHEMBL174414,Cn1ccc2c3c(N)nc(N)nc3ccc21,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,Ki,25.0,nM,7.6
+CHEMBL183364,COc1ccc2c(C(=O)N(CC(=O)O)CC(=O)O)cccc2c1C(F)(F)F,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,900.0,nM,6.05
+CHEMBL118870,CCCCCOc1ccc(Cc2cnc(N)nc2N)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,8.6,nM,8.07
+CHEMBL3628454,CCN1CCN(CCCNc2ccc(Nc3c(C(=O)NN)cnc4ccc(C(F)(F)F)cc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,26340.0,nM,4.58
+CHEMBL5935259,Cc1noc(-c2nc(N)c3[nH]c(=O)n(Cc4ccccc4)c3n2)n1,CHEMBL5375,RNA polymerase,RNA_synthesis_inhibitor,Hepatitis C virus,EC50,810.0,nM,6.09
+CHEMBL77409,Nc1nc(N)c2cc(COC(=O)c3ccc(C(=O)O)cc3)ccc2n1,CHEMBL1926,Dihydrofolate reductase,folate_pathway_inhibitor,Pneumocystis carinii,IC50,1000.0,nM,6.0
+CHEMBL417833,Cc1cc(Cc2cnc(N)nc2N)cc(C)c1O,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,70.0,nM,7.16
+CHEMBL14201,COc1cc(Cc2cnc(N)nc2N)cc(OCC(=O)O)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,2.6,nM,8.59
+CHEMBL412892,C=CCOc1ccc(Cc2cnc(N)nc2N)cc1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,54.0,nM,7.27
+CHEMBL1807580,COc1ccc(/C=C2\CCCc3c2nc(N)nc3-c2ccc(OC)c(OC)c2)cc1OC,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,14000.0,nM,4.85
+CHEMBL3114207,CCNC(=O)Nc1nc2cc(-c3ccn(CCOC)c(=O)c3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,5.0,nM,8.3
+CHEMBL3982630,CC(C)c1ccnc2c1cc(C(=O)NCc1ccc(Cl)cc1)c(=O)n2CC(=O)N1CC(C)(C)C1,CHEMBL3414,DNA polymerase,DNA_synthesis_inhibitor,Human cytomegalovirus (strain AD169) (HHV-5) (Human herpesvirus 5),IC50,200.0,nM,6.7
+CHEMBL3235073,CCNC(=O)Nc1ccc(-c2ccc(C(=O)O)cc2)cn1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,880.0,nM,6.06
+CHEMBL197761,O=C1/C(=C/c2ccc3c(c2)OCO3)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,15000.0,nM,4.82
+CHEMBL4460355,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(-n3nnnc3-c3ccc(B(O)O)c(Cl)c3)c(C3CC3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,3.8,nM,8.42
+CHEMBL306731,Nc1nc(N)c2cc(C(=O)OCc3ccccc3)ccc2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,360.0,nM,6.44
+CHEMBL3628521,O=C(O)c1cnc2ccc(C(F)(F)F)cc2c1Nc1ccc(NCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,7890.0,nM,5.1
+CHEMBL19780,Nc1ncc(Cc2ccc(F)cc2)c(N)n1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,446.68,nM,6.35
+CHEMBL225071,Cc1nc(=O)c2cc(CN(C)c3ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)s3)ccc2[nH]1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,2300.0,nM,5.64
+CHEMBL371648,CCOC(=O)c1c(NC(=O)NS(=O)(=O)c2ccc(C)cn2)sc2c1CCC(C)(C)C2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,50.0,nM,7.3
+CHEMBL68673,COc1ccc(NCc2c[nH]c3nc(N)nc(N)c23)cc1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,6000.0,nM,5.22
+CHEMBL95609,N/C(=N\O)c1cccc(CS(=O)(=O)c2ccc(Cl)cc2)c1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,38000.0,nM,4.42
+CHEMBL199930,O=C1/C(=C/c2ccc(F)c(F)c2F)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1900.0,nM,5.72
+CHEMBL68439,COc1ccc(NCc2c[nH]c3nc(N)nc(N)c23)cc1OC,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,4300.0,nM,5.37
+CHEMBL207511,C=CCC1(C(=O)O)CCc2c1[nH]c1c(Cl)ccc(Cl)c21,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1200.0,nM,5.92
+CHEMBL3114201,CCNC(=O)Nc1nc2cc(-c3ccc(C#N)nc3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,15.0,nM,7.82
+CHEMBL3323168,CCOC(=O)c1cc2cc(N3CCN(C(=O)C4CCN(C(=O)OC(C)(C)C)CC4)CC3)ccc2o1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,3200.0,nM,5.5
+CHEMBL3628520,O=C(O)c1cnc2ccc(F)cc2c1Nc1ccc(NCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,14980.0,nM,4.82
+CHEMBL24503,C=CCc1cc(Cc2cnc(N)nc2N)cc(CCC)c1O,CHEMBL4012,Dihydrofolate reductase,folate_pathway_inhibitor,Lactococcus lactis subsp. lactis (strain IL1403) (Streptococcuslactis),IC50,20.0,nM,7.7
+CHEMBL5404134,CCc1nc(N)nc(N)c1Cc1ccc(-c2ccc(C(=O)O)cc2)cc1.Cl,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.59,nM,8.8
+CHEMBL298955,CS(=O)(=O)Oc1ccc(Cc2cnc(N)nc2N)cc1,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,251.19,nM,6.6
+CHEMBL18898,Nc1ncc(Cc2cccc(Br)c2)c(N)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,109.65,nM,6.96
+CHEMBL3323165,CCOC(=O)c1cc2cc(N3CCN(C(=O)CCC45CC6CC(CC(C6)C4)C5)CC3)ccc2o1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,12870.0,nM,4.89
+CHEMBL1818118,CCOc1ccccc1-c1ccc2c(N)nc(N)nc2c1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,3.1,nM,8.51
+CHEMBL5568089,O=C1c2c(ccc(O)c2O)CN1Cc1ccc([N+](=O)[O-])cc1,CHEMBL6066226,RNA polymerase,RNA_synthesis_inhibitor,Andes orthohantavirus,IC50,3700.0,nM,5.43
+CHEMBL413358,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2ccc(Cl)cc2)N1C(=O)c1ccc(C(F)(F)F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,900.0,nM,6.05
+CHEMBL180099,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2cccs2)N1C(=O)c1cccc(C(F)(F)F)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,600.0,nM,6.22
+CHEMBL225508,CN(C)CCN1Cc2ccc3c4c(ccc(c24)C1)CN(CCN(C)C)C3,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,25000.0,nM,4.6
+CHEMBL36,CCc1nc(N)nc(N)c1-c1ccc(Cl)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.5,nM,8.82
+CHEMBL3628357,CCOC(=O)c1cnc2ccc(F)cc2c1Nc1ccc(OCCCN2CCN(CC)CC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,23610.0,nM,4.63
+CHEMBL215709,N=C(N)/N=C(\N)SCc1ccc(C(F)(F)F)cc1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,13000.0,nM,4.89
+CHEMBL64785,COc1cc(NCc2c[nH]c3nc(N)nc(O)c23)cc(OC)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,2600.0,nM,5.58
+CHEMBL4107686,C[C@@H](O)[C@H]1O[C@@H](n2ccc3c(N)ncnc32)[C@](C)(O)[C@@H]1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,61000.0,nM,4.21
+CHEMBL57682,COc1cc(-n2ccc3c4c(N)nc(N)nc4nc(=O)c-3c2)cc(OC)c1OC,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,86.0,nM,7.07
+CHEMBL121669,CC(C)COc1ccc2nc(N)nc(N)c2c1Sc1ccc(C(C)(C)C)cc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,3.0,nM,8.52
+CHEMBL3604793,CN1CCN(c2ccc(-c3ccncc3-c3cc(F)c(O)c(F)c3)cc2)CC1,CHEMBL3297641,Ribosomal protein,protein_synthesis_inhibitor,Mus musculus,EC50,340.0,nM,6.47
+CHEMBL5413499,Cc1cccn2c1nc1c3ccccc3nc(-c3cccs3)c12,CHEMBL4296305,DNA topoisomerase,DNA_synthesis_inhibitor,Leishmania donovani (strain BPK282A1),IC50,7250.0,nM,5.14
+CHEMBL60632,CC1CCNc2ccc(Cc3cnc(N)nc3N)cc21,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,130.0,nM,6.89
+CHEMBL116828,Cc1cc(Cc2cnc(N)nc2N)cc(Cl)c1N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,130.0,nM,6.89
+CHEMBL3884147,COc1ccccc1CNN1CCN(CCN2C(=O)C(=O)c3cc(Cl)ccc32)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,76000.0,nM,4.12
+CHEMBL594272,CCCCCCCCCCCCOc1cc(O)c2c(c1)C1=CC(=O)C(O)=CC1(C)OC2=O,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,11000.0,nM,4.96
+CHEMBL443502,O=C1c2c(ccc(O)c2O)CN1Cc1cccc2ccccc12,CHEMBL6066226,RNA polymerase,RNA_synthesis_inhibitor,Andes orthohantavirus,IC50,3800.0,nM,5.42
+CHEMBL3628523,CCN1CCN(CCCOc2ccc(Nc3c(C(=O)O)cnc4ccc(OC)cc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,860.0,nM,6.07
+CHEMBL2043034,CN1CCOCCN(C)S(=O)(=O)NC(=O)c2ccc3c(C4CCCCC4)c4n(c3c2)CC(=Cc2cc(F)ccc2-4)C1=O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,31.0,nM,7.51
+CHEMBL5283880,CC[C@@H]1CC[C@H]2C(CC)(CC)[C@H](O)CC[C@]2(CC)[C@@]12Cc1c(O)cc3c(c1O2)COC3=O,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,IC50,41500.0,nM,4.38
+CHEMBL5567733,O=C1c2c(ccc(O)c2O)CN1CCc1ccc(O)cc1,CHEMBL6066226,RNA polymerase,RNA_synthesis_inhibitor,Andes orthohantavirus,IC50,1000.0,nM,6.0
+CHEMBL58366,COc1cc(Cc2cnc(N)nc2N)cc2c(N(C)C)cc(C)nc12,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,35.0,nM,7.46
+CHEMBL91382,COC(=O)[C@]12Oc3cc(C)cc(O)c3C(=O)C1=CC=C[C@H]2O,CHEMBL2671,DNA topoisomerase,DNA_synthesis_inhibitor,Drosophila melanogaster,IC50,2200.0,nM,5.66
+CHEMBL596680,Cc1c(Sc2c(Cl)cccc2Cl)oc2nc(N)nc(N)c12,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,14400.0,nM,4.84
+CHEMBL90018,NC1=NCN(c2ccc(Cl)cc2)C(N)=N1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,24.4,nM,7.61
+CHEMBL5427724,Cc1cccn2c1nc1c3ccccc3nc(-c3ccc(Cl)cc3)c12,CHEMBL4296305,DNA topoisomerase,DNA_synthesis_inhibitor,Leishmania donovani (strain BPK282A1),IC50,5500.0,nM,5.26
+CHEMBL3263613,CCNC(=O)Nc1nc2cc(-c3cncc(OCCN4CCOCC4)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,4.0,nM,8.4
+CHEMBL318721,CCC(CC)n1ccc2c3c(N)nc(N)nc3ccc21,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,Ki,0.22,nM,9.66
+CHEMBL203546,COc1cc(C#N)ccc1OCCCc1c(O)nc(Nc2ccc3c(c2)CCC3)nc1O,CHEMBL4910,DNA polymerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,3000.0,nM,5.52
+CHEMBL3344003,CCc1cc(=O)nc(SCC(=O)Nc2cccc(C(=O)O)c2)[nH]1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,65000.0,nM,4.19
+CHEMBL426298,CCOC(=O)c1c(NC(=O)NS(=O)(=O)c2ncccn2)sc2c1CCC(C)(C)C2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,50.0,nM,7.3
+CHEMBL292775,O=C(NCc1ccc(Cl)cc1)c1cc2cccc(O)c2cc1O,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,3300.0,nM,5.48
+CHEMBL302633,COc1ccc(OC)c(NCc2c[nH]c3nc(N)nc(O)c23)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,2200.0,nM,5.66
+CHEMBL328897,COc1cc(N(C)Cc2ccc3nc(N)nc(N)c3c2Cl)cc(OC)c1OC,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,6.4,nM,8.19
+CHEMBL9824,CCC(CC1=Nc2c(N)nc(N)nc2NC1)c1ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc1,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,IC50,32.0,nM,7.5
+CHEMBL265493,Nc1ncc(Cc2ccccc2)c(N)n1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,660.69,nM,6.18
+CHEMBL78022,COc1cc(C(=O)OCc2ccc3nc(N)nc(N)c3c2)cc(OC)c1OC,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,26.0,nM,7.58
+CHEMBL3235069,CCNC(=O)Nc1ccc(Oc2cccc(C(=O)O)c2)cn1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,9900.0,nM,5.0
+CHEMBL346871,COc1cc2c(cc1OC)C(c1cnc(N)nc1N)CC2,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,1400.0,nM,5.85
+CHEMBL492896,CCCN(Cc1ccc2ccccc2c1)c1ccc2nc(N)nc(N)c2c1,CHEMBL5457,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium avium,IC50,13.0,nM,7.89
+CHEMBL3628441,COc1ccc2ncc(C(=O)NN)c(Nc3ccc(OCCCN4CCOCC4)cc3)c2c1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,10580.0,nM,4.98
+CHEMBL3235076,CCNC(=O)Nc1ccc(-c2nc3cccc(C(=O)O)c3s2)cn1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,100.0,nM,7.0
+CHEMBL3350233,C[C@@H](CP(=O)(O)[C@@H](C)N)C(=O)O,CHEMBL3641,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,cell_wall_synthesis_inhibitor,Staphylococcus epidermidis (strain ATCC 35984 / RP62A),IC50,35000.0,nM,4.46
+CHEMBL6167843,Cc1cc(NS(=O)(=O)c2ccc(Nc3nc(-c4ccc(Br)cc4)cs3)cc2)no1,CHEMBL6196181,RNA polymerase,RNA_synthesis_inhibitor,Crimean-Congo hemorrhagic fever virus,IC50,54300.0,nM,4.26
+CHEMBL3263616,CCNC(=O)Nc1nc2cc(-c3cc(C)n(C)c(=O)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,4.6,nM,8.34
+CHEMBL46980,COc1cc(Cc2cnc(N)nc2N)cc(OCCCNCCC(=O)O)c1Br,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,Ki,5.3,nM,8.28
+CHEMBL607288,C[C@@H]1C[C@@H](N(C(=O)c2ccc(Oc3ccccc3)cc2)c2nc(C(=O)O)cs2)CC(C)(C)C1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,5500.0,nM,5.26
+CHEMBL32583,COc1cc(C(C)Nc2cnc3nc(N)nc(N)c3c2)cc(OC)c1OC,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,194.0,nM,6.71
+CHEMBL311375,CCc1nc(N)nc(N)c1-c1ccc(N2CCCCC2)c([N+](=O)[O-])c1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,620.0,nM,6.21
+CHEMBL3628359,CCOC(=O)c1cnc2ccccc2c1Nc1ccc(NCCCN2CCN(CC)CC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,11720.0,nM,4.93
+CHEMBL1818129,CCOc1ccc(C(=O)N(CC)CC)cc1-c1cc2nc(N)nc(N)c2cc1C,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,6.0,nM,8.22
+CHEMBL3885289,O=C1C(=O)N(CCN2CCN(NCc3ccccc3OCc3ccccc3)CC2)c2ccccc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,26600.0,nM,4.58
+CHEMBL174719,N#Cc1c(Cl)cc(Cl)cc1COc1cccc(/C(O)=C/C(=O)C(=O)O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,45.0,nM,7.35
+CHEMBL179508,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2ccco2)N1C(=O)c1ccc(C(F)(F)F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,800.0,nM,6.1
+CHEMBL23338,C/C=C/c1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,1.4,nM,8.85
+CHEMBL120807,Nc1ncc(Cc2cc(Cl)c(N)c(Cl)c2)c(N)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,110.0,nM,6.96
+CHEMBL4176270,Cc1[nH]c(C(=O)Nc2ccc(C(=O)NCC(=O)O)cc2OC(C)C)c(Cl)c1Cl,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,47.0,nM,7.33
+CHEMBL3628522,CCN1CCN(CCCOc2ccc(Nc3c(C(=O)O)cnc4ccccc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,21660.0,nM,4.66
+CHEMBL23153,CN(Cc1coc2nc(N)nc(N)c12)c1ccc(Cl)c(Cl)c1,CHEMBL1926,Dihydrofolate reductase,folate_pathway_inhibitor,Pneumocystis carinii,IC50,44800.0,nM,4.35
+CHEMBL263732,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1C,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,7.4,nM,8.13
+CHEMBL274031,Nc1ncc(Cc2cccc(OCc3ccccc3)c2)c(N)n1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,6.3,nM,8.2
+CHEMBL4633659,COC(=O)c1ccc(COc2ccc(OC)cc2)cc1,CHEMBL6065,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium tuberculosis,IC50,26000.0,nM,4.58
+CHEMBL179102,Nc1nc(N)c2cc(NCc3cccc4ccccc34)ccc2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,99.0,nM,7.0
+CHEMBL458178,COc1cc(C)c(C(=O)O[C@H]2CC3=C(COC(/C=C/CO)=C3)C(=O)[C@@]2(C)O)c(O)c1,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,27300.0,nM,4.56
+CHEMBL116650,CC(C)c1cc(Cc2cnc(N)nc2N)cc(C(C)C)c1N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,17.0,nM,7.77
+CHEMBL2376577,Cc1ccc(S(=O)(=O)Nc2ccc(Oc3ccccc3)cc2C(=O)O)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,170.0,nM,6.77
+CHEMBL79216,COc1ccc(OC)c(C(=O)OCc2ccc3nc(N)nc(N)c3c2)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,220.0,nM,6.66
+CHEMBL56101,Nc1ncc(Cc2ccc(-c3ccccc3)cc2)c(N)n1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,117.49,nM,6.93
+CHEMBL3885251,O=C1C(=O)N(CCN2CCN(NCc3ccccc3OCc3ccccc3)CC2)c2ccc(Cl)cc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,13800.0,nM,4.86
+CHEMBL65973,O=C(NCc1ccc([N+](=O)[O-])cc1)c1cc2ccccc2cc1O,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,12000.0,nM,4.92
+CHEMBL58481,CCc1cc(Cc2cnc(N)nc2N)cc2c1OC(C)C2,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,19.0,nM,7.72
+CHEMBL8,O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O,CHEMBL1858,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli K-12,IC50,1000.0,nM,6.0
+CHEMBL5402769,Nc1nc(N)c2c(ccc3c2ccn3Cc2nc3ccccc3s2)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,369.8,nM,6.43
+CHEMBL194678,O=C(O)C(=O)/C=C(\O)c1cccc(OCc2cccc(Oc3ccccc3)c2)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,50000.0,nM,4.3
+CHEMBL5184936,COC(=O)C1CCN(C(=O)c2ccc(N(Cc3ccccc3)Cc3cnc4nc(N)nc(N)c4n3)cc2)CC1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,IC50,910.0,nM,6.04
+CHEMBL196211,COc1cccc(/C(O)=C/C(=O)C(=O)O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,40000.0,nM,4.4
+CHEMBL5182125,COC(=O)C1CCN(C(=O)c2ccc(SCc3cnc4nc(N)nc(N)c4n3)nc2)CC1,CHEMBL6195481,Dihydrofolate reductase,folate_pathway_inhibitor,Trypanosoma brucei brucei,IC50,2400.0,nM,5.62
+CHEMBL3263596,CCNC(=O)Nc1nc2cc(-c3cncnc3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,10.0,nM,8.0
+CHEMBL278785,O=C(O)[C@H](Cc1ccccc1)N(Cc1ccc(-c2cc3ccccc3o2)s1)C(=O)c1ccc(Cl)cc1Cl,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,8600.0,nM,5.07
+CHEMBL4569028,Cc1cc(O)c2c(c1)[C@H](O)[C@H]1C=C[C@H](O)[C@@H](O)[C@@H]1C2=O,CHEMBL4523955,DNA topoisomerase,DNA_synthesis_inhibitor,Bos taurus,IC50,23000.0,nM,4.64
+CHEMBL5431960,Cc1cccn2c1nc1c3ccccc3nc(-c3ccccc3)c12,CHEMBL4296305,DNA topoisomerase,DNA_synthesis_inhibitor,Leishmania donovani (strain BPK282A1),IC50,6750.0,nM,5.17
+CHEMBL3885317,O=C(c1cc(Br)c(F)[nH]1)c1cc(Cl)cc(Cl)c1O,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,170.0,nM,6.77
+CHEMBL3088272,CCOC(=O)c1sc(-c2ccncc2)nc1N1CCC(NCc2ccc(Cl)cc2Cl)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,27120.0,nM,4.57
+CHEMBL577755,CN1CC=Nc2c1nc(N)[nH]c2=O,CHEMBL1075045,Dihydropteroate synthase,folate_pathway_inhibitor,Bacillus anthracis,IC50,86700.0,nM,4.06
+CHEMBL3235072,CCNC(=O)Nc1ccc(-c2cccc(C(=O)O)c2)cn1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,3400.0,nM,5.47
+CHEMBL2376067,Nc1ncc(Sc2nc3ccc(Cl)cc3c(=O)n2-c2ccccc2)s1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,4000.0,nM,5.4
+CHEMBL2376081,CCOC(=O)c1nc(N)sc1Sc1nc2cc(OC)c(OC)cc2c(=O)n1-c1ccccc1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,300.0,nM,6.52
+CHEMBL150082,Cc1c(CNc2ccc3c(c2)Cc2ccccc2-3)cnc2nc(N)nc(N)c12,CHEMBL5457,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium avium,IC50,0.86,nM,9.07
+CHEMBL61927,COc1ccc(OC)c(N(C)Cc2c[nH]c3nc(N)nc(O)c23)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,10300.0,nM,4.99
+CHEMBL56318,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1SC,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,8.511,nM,8.07
+CHEMBL2376069,COc1cc2nc(Sc3cnc(N)s3)n(-c3ccccc3)c(=O)c2cc1OC,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,500.0,nM,6.3
+CHEMBL493718,CCN(Cc1cccc2ccccc12)c1ccc2nc(N)nc(N)c2c1,CHEMBL1926,Dihydrofolate reductase,folate_pathway_inhibitor,Pneumocystis carinii,IC50,2.5,nM,8.6
+CHEMBL366966,O=C(O)C(=O)CC(=O)c1cccc(NC(=O)c2ccccc2)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,11000.0,nM,4.96
+CHEMBL19023,COc1ccc(Cc2cnc(N)nc2N)cc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,23.5,nM,7.63
+CHEMBL204127,N#Cc1ccc(OCCCc2c(O)nc(Nc3ccc4c(c3)CCC4)nc2O)cc1,CHEMBL4910,DNA polymerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,5600.0,nM,5.25
+CHEMBL200965,O=C1/C(=C/c2ccc(Br)cc2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,700.0,nM,6.16
+CHEMBL372590,N#Cc1cc(Cl)c(Cl)cc1COc1cccc(/C(O)=C/C(=O)C(=O)O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,56.0,nM,7.25
+CHEMBL4560888,O=c1/c(=C\c2ccc(F)cc2)sc2n1CN(c1ccccc1)CN=2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2200.0,nM,5.66
+CHEMBL3291361,O=c1ccn([C@@H]2O[C@@]3(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)CO[C@@H]2[C@@H]3O)c(=O)[nH]1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,12800.0,nM,4.89
+CHEMBL3884309,Cc1ccc2c(c1)C(=O)C(=O)N2CCN1CCN(NCc2ccccc2F)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,76000.0,nM,4.12
+CHEMBL5571350,O=C(Nc1nc(C(F)(F)F)cs1)C1CN(c2cccc(Cl)c2)N(c2cccc(Cl)c2)C1=O,CHEMBL1984,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,cell_wall_synthesis_inhibitor,Escherichia coli K-12,IC50,38600.0,nM,4.41
+CHEMBL3114199,CCNC(=O)Nc1nc2cc(-c3ccc(OC)nc3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,23.0,nM,7.64
+CHEMBL30999,COc1cc(Cc2cnc(N)nc2N)cc(OCC(=O)O)c1Br,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,1.585,nM,8.8
+CHEMBL5393757,Nc1nc(N)c2c(ccc3c2ccn3Cc2ccc3ccccc3n2)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,680.6,nM,6.17
+CHEMBL17323,COc1ccc(OC)c(NCc2c[nH]c3nc(N)nc(N)c23)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,1700.0,nM,5.77
+CHEMBL199809,O=C1/C(=C/c2cc(F)c(F)c(F)c2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1000.0,nM,6.0
+CHEMBL4164066,Cc1[nH]c(C(=O)Nc2ccc(C(=O)N[C@@H](C)C(=O)O)cc2OCCNC(=O)OC(C)(C)C)c(Cl)c1Cl,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,590.0,nM,6.23
+CHEMBL119378,CCc1cc(Cc2cnc(N)nc2N)cc(C)c1N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,48.0,nM,7.32
+CHEMBL137844,COc1ccc(Sc2ccc3nc(N)nc(N)c3n2)cc1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,45.0,nM,7.35
+CHEMBL4579787,O=c1/c(=C\c2ccc(Cl)cc2Cl)sc2n1CN(c1ccc(Cl)cc1)CN=2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,540.0,nM,6.27
+CHEMBL119,COc1cc(NCc2ccc3nc(N)nc(N)c3c2C)cc(OC)c1OC,CHEMBL4564,Dihydrofolate reductase,folate_pathway_inhibitor,Mus musculus,Ki,0.06,nM,10.22
+CHEMBL2364573,NC(=O)c1ccc[n+]([C@H]2O[C@@H](COP(=O)([O-])OP(=O)(O)OC[C@H]3O[C@@H](n4cnc5c(N)ncnc54)[C@H](OP(=O)(O)O)[C@@H]3O)[C@H](O)[C@@H]2O)c1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,4.7,nM,8.33
+CHEMBL1276635,CC[C@@H]1CCN(c2c(F)cc3c(=O)c(C(=O)O)cn(C4CC4)c3c2OC)C1,CHEMBL1858,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli K-12,IC50,1400.0,nM,5.85
+CHEMBL4067687,Cc1[nH]c(C(=O)NC2CCN(C(=O)CCC(=O)O)CC2)c(Cl)c1Cl,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,480.0,nM,6.32
+CHEMBL60029,CCc1ccc(Cc2cnc(N)nc2N)cc1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,650.0,nM,6.19
+CHEMBL3326849,Cc1ccc2nc(Sc3sc(N)nc3C)n(Cc3ccccc3)c(=O)c2c1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,5000.0,nM,5.3
+CHEMBL4442797,COc1ccc(N2CN=c3s/c(=C/c4ccccc4Cl)c(=O)n3C2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1260.0,nM,5.9
+CHEMBL1818109,Nc1ccc(-c2ccc3c(N)nc(N)nc3c2)cc1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,2.7,nM,8.57
+CHEMBL360800,O=C(O)[C@H]1C[C@@](Cc2ccccc2)(C(=O)O)N(C(=O)c2ccc(C(F)(F)F)cc2)[C@H]1c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1900.0,nM,5.72
+CHEMBL372836,O=C1/C(=C/c2ccc(Cl)c(F)c2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1000.0,nM,6.0
+CHEMBL171305,CC(C)(C)c1cc2c(ccc3nc(N)nc(N)c32)[nH]1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,Ki,0.12,nM,9.92
+CHEMBL157434,CCc1[nH]c(N)nc2ncc(CCc3ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc3)c1-2,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,920.0,nM,6.04
+CHEMBL366823,N#Cc1c(Cl)cccc1COc1cccc(/C(O)=C/C(=O)C(=O)O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,110.0,nM,6.96
+CHEMBL3128017,COc1cc2nc(-c3nccs3)n(-c3cc4nc(N)nc(N)c4cc3C)c2cc1OC,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.019,nM,10.72
+CHEMBL3142796,Cc1cn(CC[C@H]2C[C@H](O)[C@@H](COP(=O)(O)O)O2)c(=O)[nH]c1=O,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,2700.0,nM,5.57
+CHEMBL3115730,COc1ccc(/C=C2\CCCc3c2nc(C)nc3-c2ccc(OC)c(OC)c2)cc1OC,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,100.0,nM,7.0
+CHEMBL57787,C=C(C)c1c(OC)cc(Cc2cnc(N)nc2N)cc1OC,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,7.586,nM,8.12
+CHEMBL291540,Cc1cc(Cc2cnc(N)nc2N)cc2c1OC(C)(C)C2,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,55.0,nM,7.26
+CHEMBL20861,CC1(C)N=C(N)N=C(N)N1c1cccc([N+](=O)[O-])c1,CHEMBL2575,Dihydrofolate reductase,folate_pathway_inhibitor,Gallus gallus,Ki,112.2,nM,6.95
+CHEMBL1818111,CS(=O)(=O)c1ccc(-c2ccc3c(N)nc(N)nc3c2)cc1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,5.0,nM,8.3
+CHEMBL57459,Nc1ncc(Cc2ccc3ncccc3c2)c(N)n1,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,90.0,nM,7.05
+CHEMBL4632955,C#C[C@]1(O)[C@H](n2cnc3c(=O)[nH]c(N)nc32)O[C@](F)(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@H]1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,130.0,nM,6.89
+CHEMBL5203880,CCOC(=O)Cc1csc(Br)n1,CHEMBL1984,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,cell_wall_synthesis_inhibitor,Escherichia coli K-12,IC50,217000.0,nM,3.66
+CHEMBL421319,Nc1nc(N)c2cc(COC(=O)c3ccccc3)ccc2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,99.0,nM,7.0
+CHEMBL2376562,Cc1ccc(S(=O)(=O)Nc2cc(Oc3ccccc3)ccc2C(=O)O)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,52.0,nM,7.28
+CHEMBL416177,Cc1ccc(Cc2cnc(N)nc2N)cc1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,331.13,nM,6.48
+CHEMBL4636179,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4nnn(C(C)c5ccc(F)cc5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,2.8,nM,8.55
+CHEMBL181634,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2nccs2)N1C(=O)c1ccc(C(F)(F)F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,400.0,nM,6.4
+CHEMBL3885169,O=C1C(=O)N(CCN2CCN(NCc3ccccc3C(F)(F)F)CC2)c2ccc(F)cc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,10600.0,nM,4.97
+CHEMBL181491,CS(=O)(=O)c1nc(-c2cccs2)nc(C(=O)O)c1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,49000.0,nM,4.31
+CHEMBL137981,COc1ccc(Sc2ccc3nc(N)nc(N)c3n2)cc1OC,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,18.0,nM,7.75
+CHEMBL3628452,CCN1CCN(CCCNc2ccc(Nc3c(C(=O)NN)cnc4ccc(OC)cc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,3260.0,nM,5.49
+CHEMBL62295,COc1ccc2cc(O)c(C(=O)NCc3ccc([N+](=O)[O-])cc3)cc2c1,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,820.0,nM,6.09
+CHEMBL334919,CC(C)Oc1cccc(Cc2cnc(N)nc2N)c1,CHEMBL1163130,Dihydrofolate reductase,folate_pathway_inhibitor,Trypanosoma cruzi,Ki,23.0,nM,7.64
+CHEMBL185900,CCCC/C=C/C=C(\C)C(=O)c1c(O)cc(C(C)CC/C=C/NC(=O)OC)oc1=O,CHEMBL1852,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Escherichia coli K-12,IC50,1040.0,nM,5.98
+CHEMBL64729,COc1cc(NCc2c[nH]c3nc(N)nc(O)c23)cc(OC)c1OC,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,9300.0,nM,5.03
+CHEMBL4062117,O=C(O)CCC(=O)N1CCC(N(Cc2ccccc2)C(=O)c2cc(Br)c(Br)[nH]2)CC1,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,49500.0,nM,4.3
+CHEMBL1911286,CO[C@H]1/C=C/O[C@@]2(C)Oc3c(C)c(OS(=O)(=O)c4ccc(C)cc4)c4c(c3C2=O)C(=O)C=C(NC(=O)/C(C)=C\C=C\[C@H](C)[C@H](O)[C@@H](C)[C@@H](O)[C@@H](C)[C@H](OC(C)=O)[C@@H]1C)C4=O,CHEMBL2006,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Mycobacterium tuberculosis,IC50,21.0,nM,7.68
+CHEMBL361429,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2cccs2)N1C(=O)c1ccc(Cl)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1700.0,nM,5.77
+CHEMBL3628353,CCOC(=O)c1cnc2ccc(F)cc2c1Nc1ccc(NCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,11340.0,nM,4.95
+CHEMBL3402956,NC(=O)c1cc(-c2ccccc2)sc1NC(=O)C1CCCCC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,10190.0,nM,4.99
+CHEMBL380141,Oc1nc(Nc2ccc3c(c2)CCC3)nc(O)c1Cc1ccccc1,CHEMBL4910,DNA polymerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,37000.0,nM,4.43
+CHEMBL57343,CCc1cc(Cc2cnc(N)nc2N)cc(NC(C)=O)c1CO,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,9.55,nM,8.02
+CHEMBL3963648,Cc1c(/N=C/c2cc(Br)cc(Br)c2Br)cccc1C(=O)O,CHEMBL3988586,DNA polymerase,DNA_synthesis_inhibitor,Vaccinia virus (strain Western Reserve) (VACV) (Vaccinia virus (strainWR)),IC50,26000.0,nM,4.58
+CHEMBL426830,O=C(O)C(=O)/C=C(\O)c1cc(O)cc(OCc2ccccc2)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1400.0,nM,5.85
+CHEMBL310098,COc1ccc2c(C(=O)N(C)CC(=O)O)c(Cl)ccc2c1C(F)(F)F,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,5100.0,nM,5.29
+CHEMBL495066,C=C(C)[C@@H]1CC[C@]2(C)[C@H](CC=C3[C@@H]4C[C@@](C)(C(=O)O)CC[C@]4(C)CC[C@]32C)[C@@]1(C)CCC(=O)O,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,20000.0,nM,4.7
+CHEMBL3235078,CCNC(=O)Nc1ccc(-c2nc3cccc(C(N)=O)c3s2)cn1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,39.0,nM,7.41
+CHEMBL3628447,CCN1CCN(CCCOc2ccc(Nc3c(C(=O)NN)cnc4ccccc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,28440.0,nM,4.55
+CHEMBL3949897,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4ncn(Cc5ccccc5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,3.2,nM,8.49
+CHEMBL3128016,COc1cc2nc(-c3nccs3)n(-c3ccc4c(N)nc(N)nc4c3)c2cc1OC,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.16,nM,9.8
+CHEMBL291461,Oc1cc(Nc2cccc(Br)c2)nc(O)n1,CHEMBL4320,DNA topoisomerase,DNA_synthesis_inhibitor,Bacillus subtilis (strain 168),Ki,10303.86,nM,4.99
+CHEMBL83762,COC(=O)N(CC(=O)O)C(=O)c1c(OC)ccc2c(C(F)(F)F)c(OC)ccc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,11300.0,nM,4.95
+CHEMBL1917196,CCCCCCCCCCCC(=O)Oc1cccc2c1C(=O)C=CC2=O,CHEMBL5159,DNA polymerase,DNA_synthesis_inhibitor,Mus musculus,IC50,7100.0,nM,5.15
+CHEMBL3681414,COc1cc2c(cc1CO)nc(-c1nccs1)n2-c1ccc2c(N)nc(N)nc2c1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.16,nM,9.8
+CHEMBL22327,COc1cc(Cc2cnc(N)nc2N)ccc1OCCCc1ccccc1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.8,nM,8.74
+CHEMBL2043032,COc1ccc2c(c1)C=C1Cn3c-2c(C2CCCCC2)c2ccc(cc23)C(=O)NS(=O)(=O)N2CCN(CCNC1=O)CC2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,290.0,nM,6.54
+CHEMBL3120779,C[C@@]1(O)[C@H](O)[C@@H](CO)O[C@@]1(C#N)c1ccc2c(N)ncnn12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,370.0,nM,6.43
+CHEMBL6708,Nc1nc(N)c2c(Cl)c(N)ccc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,660.69,nM,6.18
+CHEMBL440573,O=C1/C(=C/c2ccc(Br)c(Br)c2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,200.0,nM,6.7
+CHEMBL55656,Nc1nc(N)c2nc(CSc3cccc4ccccc34)ccc2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,49.0,nM,7.31
+CHEMBL19293,Nc1ncc(Cc2ccc(Br)cc2)c(N)n1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,151.36,nM,6.82
+CHEMBL3628443,NNC(=O)c1cnc2ccc(C(F)(F)F)cc2c1Nc1ccc(OCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,38660.0,nM,4.41
+CHEMBL1651956,C/C=C/C[C@@H](C)[C@@H](O)[C@H]1C(=O)N[C@@H](CC)C(=O)N(C)[C@H](C)C(=O)N(CC)[C@@H](C(C)C)C(=O)N[C@@H](C(C)C)C(=O)N(C)[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)N[C@H](C)C(=O)N(C)[C@@H](CC(C)C)C(=O)N(C)[C@@H](CC(C)C)C(=O)N(C)[C@@H](C(C)C)C(=O)N1C,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,15.8,nM,7.8
+CHEMBL182728,C#CCOC(=O)N(CC(=O)O)C(=O)c1c(Br)ccc2c(C(F)(F)F)c(OC)ccc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2900.0,nM,5.54
+CHEMBL250450,O=c1c(O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,CHEMBL6196077,Elongation factor,protein_synthesis_inhibitor,Mus musculus,IC50,37000.0,nM,4.43
+CHEMBL3884913,O=C1C(=O)N(CCN2CCN(NCc3cccc(Cl)c3Cl)CC2)c2ccc(Cl)cc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,43200.0,nM,4.37
+CHEMBL121319,Nc1nc(N)c2c(n1)CCC(CNc1cc(Cl)ccc1Cl)C2,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,97.0,nM,7.01
+CHEMBL57383,COc1cc(Cc2cnc(N)nc2N)ccc1OS(C)(=O)=O,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,11.48,nM,7.94
+CHEMBL3681412,COC(=O)c1ccc2c(c1)nc(-c1nccs1)n2-c1ccc2c(N)nc(N)nc2c1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,0.021,nM,10.68
+CHEMBL19406,Cc1cccc(Cc2cnc(N)nc2N)c1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,199.53,nM,6.7
+CHEMBL420393,COc1cc(OC)cc(C(=O)OCc2ccc3nc(N)nc(N)c3c2)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,150.0,nM,6.82
+CHEMBL31351,COCCOc1cccc(Cc2cnc(N)nc2N)c1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,295.12,nM,6.53
+CHEMBL173175,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OCC(O)CO,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,14.0,nM,7.85
+CHEMBL361781,O=C(O)[C@H]1C[C@@H](C(=O)O)N(C(=O)c2ccc(C(F)(F)F)cc2)C1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,7600.0,nM,5.12
+CHEMBL4093499,O=C(NCc1ccc(C(F)(F)F)cc1)c1cccc(CN2CCCCC2)c1,CHEMBL4105946,Translation initiation factor,protein_synthesis_inhibitor,Rattus norvegicus,IC50,37.0,nM,7.43
+CHEMBL2376066,Cc1ccc2nc(Sc3cnc(N)s3)n(-c3ccccc3)c(=O)c2c1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,800.0,nM,6.1
+CHEMBL607171,CC(C)(C)[C@H]1CC[C@@H](N(C(=O)c2ccc(Oc3ccccc3)cc2)c2nc(C(=O)O)cs2)CC1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,4700.0,nM,5.33
+CHEMBL362227,CCCC(C)Nc1ncnc2nc(-c3ccc(F)cc3)c(-c3ccc(F)cc3)nc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1500.0,nM,5.82
+CHEMBL421353,O=C(O)C(=O)/C=C(\O)c1cccn1Cc1ccc(F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,93000.0,nM,4.03
+CHEMBL3114213,CCNC(=O)Nc1nc2cc(-c3cncnc3)c(=O)[nH]c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,84.0,nM,7.08
+CHEMBL491841,O=C(O)c1[nH]c(C(=O)O)c(-c2c[nH]c3ccccc23)c1-c1c[nH]c2ccccc12,CHEMBL1075292,Transcription factor,RNA_synthesis_inhibitor,Mus musculus,IC50,6000.0,nM,5.22
+CHEMBL2177802,Cc1c(CCC(=O)O)c(=O)oc2c(C)c(OCc3ccc4ccc(Cl)cc4n3)ccc12,CHEMBL2176851,DNA helicase,DNA_synthesis_inhibitor,Bacillus anthracis,IC50,56000.0,nM,4.25
+CHEMBL1770494,CC1=NN(S(=O)(=O)c2ccc(C)cc2)C(c2ccccc2O)C1,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,30000.0,nM,4.52
+CHEMBL1260,COc1cc(C(O)c2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,4466.84,nM,5.35
+CHEMBL3628437,CCOC(=O)c1cnc2ccc(OC)cc2c1Nc1ccc(NCCCN2CCN(CC)CC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,9550.0,nM,5.02
+CHEMBL202154,Nc1ccc(OCCCc2c(O)nc(Nc3ccc4c(c3)CCC4)nc2O)cc1,CHEMBL4910,DNA polymerase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,9000.0,nM,5.05
+CHEMBL369909,O=C(O)C(=O)/C=C(\O)c1cccc(OCc2cccc3ccccc23)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,670.0,nM,6.17
+CHEMBL3273853,CN(CC1=Nc2c(N)nc(N)nc2N(Cc2ccc(Cl)c(Cl)c2)C1)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,IC50,3600.0,nM,5.44
+CHEMBL32039,COCCOc1c(OC)cc(Cc2cnc(N)nc2N)cc1OC,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,4.467,nM,8.35
+CHEMBL175533,O=C(O)C(=O)CC(=O)c1cccc(NS(=O)(=O)c2ccccc2)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,16000.0,nM,4.8
+CHEMBL2236419,Cc1ccccc1-c1nc(SCc2ccccc2Br)[nH]c(=O)c1C#N,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,32359.37,nM,4.49
+CHEMBL1911295,CO[C@H]1/C=C/O[C@@]2(C)Oc3c(C)c(NC4CCCCCC4)c4c(c3C2=O)C(=O)C=C(NC(=O)/C(C)=C\C=C\[C@H](C)[C@H](O)[C@@H](C)[C@@H](O)[C@@H](C)[C@H](OC(C)=O)[C@@H]1C)C4=O,CHEMBL2006,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Mycobacterium tuberculosis,IC50,15400.0,nM,4.81
+CHEMBL120783,N#Cc1ccc(Sc2cccc3nc(N)nc(N)c23)cc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,320.0,nM,6.5
+CHEMBL421959,Nc1nc(N)c2cc3c(nc2n1)CCN(Cc1ccccc1)C3,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,1400.0,nM,5.85
+CHEMBL522678,CCN(Cc1ccc2ccccc2c1)c1ccc2nc(N)nc(N)c2c1,CHEMBL5457,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium avium,IC50,2.3,nM,8.64
+CHEMBL1540399,COc1ccc(OCc2ccc(C(=O)O)cc2)cc1,CHEMBL6065,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium tuberculosis,IC50,31000.0,nM,4.51
+CHEMBL4161729,Cc1[nH]c(C(=O)Nc2ccc(C(=O)N[C@@H](C)C(=O)O)cc2OCCN)c(Cl)c1Cl.Cl,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,28.0,nM,7.55
+CHEMBL116183,CCOc1cc(Cc2cnc(N)nc2N)cc(OCC)c1OCC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,3.0,nM,8.52
+CHEMBL5555808,O=C1c2c(ccc(O)c2O)CN1Cc1cc(O)c(O)c(O)c1,CHEMBL5725024,RNA polymerase,RNA_synthesis_inhibitor,Toscana virus,IC50,900.0,nM,6.05
+CHEMBL5440218,CCc1nc(N)nc(N)c1Cc1ccc(-c2ccc(C(=O)OC)cc2)cc1.Cl,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.06,nM,8.97
+CHEMBL88555,COc1cc(NCc2ccc3nc(N)nc(N)c3c2Cl)cc(OC)c1OC,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,5.2,nM,8.28
+CHEMBL3925436,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4nc(C)n(Cc5ccc(F)cc5)c(=O)c4n3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,1.1,nM,8.96
+CHEMBL122468,COc1cc(Cc2cnc(N)nc2N)ccc1N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,140.0,nM,6.85
+CHEMBL60821,C/C=C/c1cc(Cc2cnc(N)nc2N)cc(CCC)c1OC,CHEMBL4012,Dihydrofolate reductase,folate_pathway_inhibitor,Lactococcus lactis subsp. lactis (strain IL1403) (Streptococcuslactis),IC50,33.0,nM,7.48
+CHEMBL386726,O=C(O)c1ccc2c(C3CCCCC3)c3n(c2c1)CCOc1ccccc1-3,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,26.0,nM,7.58
+CHEMBL2017866,O=C(O)/C=C/c1ccc(NC(=O)C2(NC(=O)c3ccc4c(C5CCCCC5)c5n(c4c3)CCOc3ncccc3-5)CCCC2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2800.0,nM,5.55
+CHEMBL1911287,CO[C@H]1/C=C/O[C@@]2(C)Oc3c(C)c(N)c4c(c3C2=O)C(=O)C=C(NC(=O)/C(C)=C\C=C\[C@H](C)[C@H](O)[C@@H](C)[C@@H](O)[C@@H](C)[C@H](OC(C)=O)[C@@H]1C)C4=O,CHEMBL2006,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Mycobacterium tuberculosis,IC50,4400.0,nM,5.36
+CHEMBL3314588,CO[C@H]1CN(c2nc(-c3cncc(NCCN4CCN(C)CC4)n3)c(C(=O)O)s2)CC[C@H]1NC(=O)c1[nH]c(C)c(Cl)c1Cl,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,1.2,nM,8.92
+CHEMBL1258868,CC(=O)N1N=C(c2cc3ccccc3oc2=O)CC1c1ccccc1Cl,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,16800.0,nM,4.78
+CHEMBL3628449,CCN1CCN(CCCOc2ccc(Nc3c(C(=O)NN)cnc4ccc(F)cc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,2920.0,nM,5.54
+CHEMBL3402949,NC(=O)c1cc(-c2ccccc2)sc1NC(=O)c1cc2ccccc2[nH]1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,22020.0,nM,4.66
+CHEMBL205026,O=C(O)c1nc(-c2ccco2)nc(O)c1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,2900.0,nM,5.54
+CHEMBL74782,Nc1ncc(CN2CCc3ccccc3C2)c(N)n1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,IC50,40000.0,nM,4.4
+CHEMBL1818113,COc1ccccc1-c1ccc2c(N)nc(N)nc2c1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,2.7,nM,8.57
+CHEMBL180948,CC(C)C[C@@]1(C(=O)O)C[C@H](C(=O)O)[C@H](c2cccs2)N1C(=O)c1ccc(C(F)(F)F)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,300.0,nM,6.52
+CHEMBL3961240,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3cc(OC)c4nnn(Cc5ccc(F)cc5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,0.8,nM,9.1
+CHEMBL5413005,Nc1nc(N)c2c(ccc3c2ccn3Cc2cc3ccccc3s2)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,700.6,nM,6.16
+CHEMBL4578489,CC(C)OC(=O)[C@H](C)NP(=O)(OC[C@H]1O[C@@H](n2cnc3c(N)ncnc32)[C@](F)(Br)[C@H]1O)Oc1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,7100.0,nM,5.15
+CHEMBL334565,Nc1ncc(Cc2ccccc2Cl)c(N)n1,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,Ki,9549.93,nM,5.02
+CHEMBL2335416,COc1cc(C(C)C#Cc2c(C)nc(N)nc2N)cc(N2CCOCC2)c1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,21.0,nM,7.68
+CHEMBL5199836,CNC(=O)[C@@H](Cc1c[nH]c2ccccc12)NCc1ccc(-n2ccnc2)c(-c2ccc(-c3cc(C(=O)O)c4ccccc4n3)cc2)c1,CHEMBL1984,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,cell_wall_synthesis_inhibitor,Escherichia coli K-12,IC50,15500.0,nM,4.81
+CHEMBL4585210,CN(CCCN1CCN(c2nccc3ccccc23)CC1)c1cc(=O)oc2ccccc12,CHEMBL2424506,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,12100.0,nM,4.92
+CHEMBL329985,CC(C)(C)c1ccc(Sc2cccc3nc(N)nc(N)c23)cc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,8.0,nM,8.1
+CHEMBL293299,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1N(C)C,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,Ki,354.81,nM,6.45
+CHEMBL199200,O=C(O)C(=O)/C=C(\O)c1cccn1Cc1cccc(F)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,30000.0,nM,4.52
+CHEMBL65137,COc1ccc2cc(O)c(C(=O)Nc3nc4c(Cl)cccc4s3)cc2c1,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,6400.0,nM,5.19
+CHEMBL3885052,COc1ccc2c(c1)C(=O)C(=O)N2CCN1CCN(NCc2ccccc2OC)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,81200.0,nM,4.09
+CHEMBL202043,O=C1/C(=C/c2ccc(F)cc2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1000.0,nM,6.0
+CHEMBL3628450,CCN1CCN(CCCOc2ccc(Nc3c(C(=O)NN)cnc4ccc(C(F)(F)F)cc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,11880.0,nM,4.92
+CHEMBL69681,COc1cc(NCc2c[nH]c3nc(N)nc(N)c23)cc(OC)c1OC,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,8100.0,nM,5.09
+CHEMBL309713,Nc1nc(N)[n+](-c2ccc(F)cc2)c(-c2ccc(F)cc2)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,11000.0,nM,4.96
+CHEMBL5315124,C[C@H]1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23.C[C@H]1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23.O,CHEMBL4165,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium tuberculosis,IC50,52000.0,nM,4.28
+CHEMBL566812,Cc1cn([C@H]2CC[C@@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O2)c(=O)[nH]c1=O,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,30800.0,nM,4.51
+CHEMBL3957774,COc1ccc2c(c1)C(C)=C1Cn3c-2c(C2CCCCC2)c2ccc(cc23)C(=O)NS(=O)(=O)N(C)CCOCCN(C)C1=O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,40.0,nM,7.4
+CHEMBL3402948,NC(=O)c1cc(-c2ccccc2)sc1NC(=O)c1cnccn1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,18360.0,nM,4.74
+CHEMBL3099580,Nc1nc2[nH]c3cccc(Sc4ccccc4)c3c2c(=O)[nH]1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,Ki,2.0,nM,8.7
+CHEMBL322001,CCOC(=O)COc1c(OC)cc(Cc2cnc(N)nc2N)cc1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,2.7,nM,8.57
+CHEMBL2236420,N#Cc1c(-c2ccccc2C(F)(F)F)nc(SCc2ccccc2Br)[nH]c1=O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,21379.62,nM,4.67
+CHEMBL54419,CC(C)c1ccc(Nc2cc(O)nc(O)n2)cc1,CHEMBL4320,DNA topoisomerase,DNA_synthesis_inhibitor,Bacillus subtilis (strain 168),Ki,21978.6,nM,4.66
+CHEMBL121947,Nc1nc(N)c2c(n1)CCC(CNc1ccc(Cl)cc1)C2,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,78.0,nM,7.11
+CHEMBL59416,C=CCc1cc(Cc2cnc(N)nc2N)cc(OC)c1O,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,1.2,nM,8.92
+CHEMBL2236416,N#Cc1c(-c2ccc(Br)cc2)nc(SCc2ccccc2Br)[nH]c1=O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,10000.0,nM,5.0
+CHEMBL1160541,Cc1cc(CNC(=N)/N=C(/N)S)c(C)cc1CNC(=N)CC(=N)S,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,109.0,nM,6.96
+CHEMBL121644,Nc1nc(N)c2c(Sc3ccc(F)cc3)cccc2n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,50.0,nM,7.3
+CHEMBL83547,Cc1ccc(Sc2cccc3nc(N)nc(N)c23)cc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,23.0,nM,7.64
+CHEMBL355093,Nc1nc(N)c2c(Cl)c(NCc3cccc(Br)c3)ccc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,7.586,nM,8.12
+CHEMBL3263604,CCNC(=O)Nc1nc2cc(-c3cncc(F)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,7.0,nM,8.15
+CHEMBL80110,CCc1nc(N)nc(N)c1-c1ccc(N2CCOCC2)c([N+](=O)[O-])c1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,8000.0,nM,5.1
+CHEMBL212812,CCC(c1cc(OC)c(OC)c(OC)c1)c1cnc(N)nc1N,CHEMBL2366489,Dihydrofolate reductase,folate_pathway_inhibitor,Cryptosporidium parvum,IC50,4200.0,nM,5.38
+CHEMBL3884677,O=C1C(=O)N(CCN2CCN(NCc3cccc(Cl)c3Cl)CC2)c2ccccc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,21690.0,nM,4.66
+CHEMBL3263615,CCNC(=O)Nc1nc2cc(-c3ccn(C)c(=O)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,1.0,nM,9.0
+CHEMBL611984,Cc1cccc(C(C)C)c1Sc1oc2nc(N)nc(N)c2c1C,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,16200.0,nM,4.79
+CHEMBL4763597,O=C(O)C1CCN(C(=O)c2ccc(Nc3cnc4cc(C(F)(F)F)ccc4n3)cc2)CC1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,Ki,40000.0,nM,4.4
+CHEMBL358297,COc1ccc2c(ccn2Cc2cnc3nc(N)nc(N)c3c2C)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,77.0,nM,7.11
+CHEMBL293977,COc1cc(Cc2cnc(N)nc2N)cc2c1NCC(CO)C2,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,22.0,nM,7.66
+CHEMBL5184646,COc1ccc(Oc2ccc(CN(C)Cc3cnc4nc(N)nc(N)c4n3)cc2)cc1,CHEMBL6195481,Dihydrofolate reductase,folate_pathway_inhibitor,Trypanosoma brucei brucei,IC50,34900.0,nM,4.46
+CHEMBL123638,Oc1cc(Nc2cccc3ccccc23)nc(O)n1,CHEMBL4320,DNA topoisomerase,DNA_synthesis_inhibitor,Bacillus subtilis (strain 168),Ki,82600.0,nM,4.08
+CHEMBL118597,Cc1cc(Cc2cnc(N)nc2N)cc(C)c1N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,180.0,nM,6.75
+CHEMBL294131,COc1ccc(NCc2c[nH]c3nc(N)nc(O)c23)c(OC)c1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,7100.0,nM,5.15
+CHEMBL19414,Nc1ncc(Cc2ccc([N+](=O)[O-])cc2)c(N)n1,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,630.96,nM,6.2
+CHEMBL367802,CN(Cc1cccc2ccccc12)c1ccc2nc(N)nc(N)c2c1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,17.0,nM,7.77
+CHEMBL2261696,CCOC(=O)C1=C(C)NC(S/C(=C\c2ccc(OC)cc2)C(=O)OCC)=NC1c1ccccc1,CHEMBL2366489,Dihydrofolate reductase,folate_pathway_inhibitor,Cryptosporidium parvum,IC50,38.0,nM,7.42
+CHEMBL29773,CCc1nc(N)nc(N)c1-c1cccc(OC)c1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.07,nM,8.97
+CHEMBL355793,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC(C)C,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,24.0,nM,7.62
+CHEMBL3263620,CCNC(=O)Nc1nc2cc(-c3ccn(CCN(C)C)c(=O)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,3.0,nM,8.52
+CHEMBL138060,COc1ccc(OC)c(CNc2ccc3nc(N)nc(N)c3c2Cl)c1,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,IC50,0.39,nM,9.41
+CHEMBL31619,Nc1ncc(Cc2cc(CO)cc(CO)c2)c(N)n1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,489.78,nM,6.31
+CHEMBL197815,CCOC(=O)c1c(NC(=O)NS(=O)(=O)c2ccccc2C(F)(F)F)sc2c1CCC(C)(C)C2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,50.0,nM,7.3
+CHEMBL3263606,CCNC(=O)Nc1nc2cc(-c3cncc(OC)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,8.0,nM,8.1
+CHEMBL6168070,Cc1cc(NS(=O)(=O)c2ccc(Nc3nc(-c4ccc(C(F)(F)F)cc4)cs3)cc2)no1,CHEMBL6196181,RNA polymerase,RNA_synthesis_inhibitor,Crimean-Congo hemorrhagic fever virus,IC50,51000.0,nM,4.29
+CHEMBL5197107,CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)N2CCCCC2)cc1,CHEMBL6195481,Dihydrofolate reductase,folate_pathway_inhibitor,Trypanosoma brucei brucei,IC50,1450.0,nM,5.84
+CHEMBL89464,Cc1cc(O)c2c(c1)O[C@@]1(C(=O)NCCO)C(=CC=C[C@H]1O)C2=O,CHEMBL2671,DNA topoisomerase,DNA_synthesis_inhibitor,Drosophila melanogaster,IC50,23000.0,nM,4.64
+CHEMBL162270,COc1cc(N(C)Cc2cccc3nc(N)nc(N)c23)cc(OC)c1OC,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,53000.0,nM,4.28
+CHEMBL6173939,Cc1cc(NS(=O)(=O)c2ccc(Nc3nc(-c4ccc(F)cc4)cs3)cc2)no1,CHEMBL6196181,RNA polymerase,RNA_synthesis_inhibitor,Crimean-Congo hemorrhagic fever virus,IC50,86000.0,nM,4.07
+CHEMBL61110,Nc1nc(O)c2c(CNc3cccc(Cl)c3)c[nH]c2n1,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,3500.0,nM,5.46
+CHEMBL118237,Cc1cc(Cc2cnc(N)nc2N)cc(C(C)C)c1N,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,110.0,nM,6.96
+CHEMBL178904,Nc1nc(N)c2c(n1)CCC(CNc1cccc(Cl)c1)C2,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,78.0,nM,7.11
+CHEMBL174404,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OCC(C)C,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,20.0,nM,7.7
+CHEMBL3263608,CCNC(=O)Nc1nc2cc(-c3ccc(C#N)nc3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,14.0,nM,7.85
+CHEMBL6461,C[C@]1(/C=C/C#N)[C@H](C(=O)[O-])N2C(=O)C[C@H]2S1(=O)=O.[Na+],CHEMBL3825,Penicillin-binding protein,cell_wall_synthesis_inhibitor,Staphylococcus aureus,IC50,17000.0,nM,4.77
+CHEMBL332481,CCOc1c(CC)cc(Cc2cnc(N)nc2N)cc1CC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,20.0,nM,7.7
+CHEMBL519411,C/C(=C\CC[C@H](C)[C@]1(C)CC[C@]2(C)C3=CC[C@H]4C(C)(C)[C@@H](O)CC[C@]4(C)[C@H]3CC[C@@]12C)C(=O)O,CHEMBL4343,DNA polymerase,DNA_synthesis_inhibitor,Rattus norvegicus,IC50,23000.0,nM,4.64
+CHEMBL141781,COc1cc(C(C)c2cnc(N)nc2N)cc(OC)c1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,100000.0,nM,4.0
+CHEMBL333696,CCc1cc(Cc2cnc(N)nc2N)cc(CC)c1N,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,3.2,nM,8.49
+CHEMBL2165064,N#Cc1ccc2ccc(=O)n(CCN3CC[C@H](NCc4cc5c(cn4)OCCO5)[C@H](F)C3)c2c1,CHEMBL2424506,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,32000.0,nM,4.5
+CHEMBL2375366,Cc1ccc2nc(Sc3cnc(N)s3)n(Cc3ccccc3)c(=O)c2c1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,1000.0,nM,6.0
+CHEMBL3885381,O=C1C(=O)N(CCN2CCN(NCc3ccccc3C(F)(F)F)CC2)c2ccccc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,51000.0,nM,4.29
+CHEMBL334021,Nc1ncc(Cc2cc(I)c(OCCCOc3ccccc3)c(I)c2)c(N)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,29.0,nM,7.54
+CHEMBL199403,CCOC(=O)c1c(NC(=O)NS(=O)(=O)c2ccnn2C)sc2c1CCC(C)(C)C2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,50.0,nM,7.3
+CHEMBL22561,CN(Cc1coc2nc(N)nc(N)c12)c1ccc2ccccc2c1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,14600.0,nM,4.84
+CHEMBL57377,COc1cc(Cc2cnc(N)nc2N)cc2c(C)cc(C)nc12,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,1.9,nM,8.72
+CHEMBL275860,C[N+](C)(C)CCCN1C(=O)c2ccc3c4c(ccc(c24)C1=O)C(=O)N(CCC[N+](C)(C)C)C3=O,CHEMBL3564,DNA polymerase,DNA_synthesis_inhibitor,Thermus aquaticus,IC50,5000.0,nM,5.3
+CHEMBL1911296,CO[C@H]1/C=C/O[C@@]2(C)Oc3c(C)c(SC)c4c(c3C2=O)C(=O)C=C(NC(=O)/C(C)=C\C=C\[C@H](C)[C@H](O)[C@@H](C)[C@@H](O)[C@@H](C)[C@H](OC(C)=O)[C@@H]1C)C4=O,CHEMBL2006,DNA-directed RNA polymerase,RNA_synthesis_inhibitor,Mycobacterium tuberculosis,IC50,15.0,nM,7.82
+CHEMBL277391,COc1ccc(Cc2cnc(N)nc2N)cc1C(F)(F)F,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,20.42,nM,7.69
+CHEMBL2205318,C=C1CC[C@@H](O[C@H]2C[C@@](O)([C@H](C)NC(=O)c3[nH]c(C)c(Cl)c3Cl)[C@H](O)[C@@H](C)O2)[C@@H]2C=C[C@H](C)C(/C(O)=C3\C(=O)[C@H](C(C)C)N([C@H]4O[C@H](C)[C@H](OC(N)=O)[C@H](OC(C)=O)[C@@H]4OC)C3=O)[C@@H]12,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,9.0,nM,8.05
+CHEMBL1807581,COc1cc(/C=C2\CCCc3c2nc(N)nc3-c2cc(OC)c(OC)c(OC)c2)cc(OC)c1OC,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,21000.0,nM,4.68
+CHEMBL412659,Cc1cc(N2CCOCC2)nc2c(C)cc(Cc3cnc(N)nc3N)cc12,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,7.5,nM,8.12
+CHEMBL177125,Nc1ncc(Cc2ccc3ccccc3c2)c(N)n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,4770.0,nM,5.32
+CHEMBL56719,COc1cc(C)nc2c(OC)cc(Cc3cnc(N)nc3N)cc12,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,3.1,nM,8.51
+CHEMBL5567661,O=C1c2c(ccc(O)c2O)CN1Cc1ccc(O)c(O)c1,CHEMBL6066226,RNA polymerase,RNA_synthesis_inhibitor,Andes orthohantavirus,IC50,500.0,nM,6.3
+CHEMBL30734,Nc1ncc(Cc2cccc(O)c2)c(N)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,338.84,nM,6.47
+CHEMBL3115731,COc1cc(/C=C2\CCCc3c2nc(C)nc3-c2cc(OC)c(OC)c(OC)c2)cc(OC)c1OC,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,500.0,nM,6.3
+CHEMBL5739594,Cc1cnn(-c2nc(N)c3[nH]c(=O)n(Cc4ccccc4)c3n2)c1,CHEMBL5375,RNA polymerase,RNA_synthesis_inhibitor,Hepatitis C virus,EC50,170.0,nM,6.77
+CHEMBL293187,O=C(NCc1ccc(Cl)cc1)c1cc2ccccc2cc1O,CHEMBL4009,DNA polymerase,DNA_synthesis_inhibitor,Human herpesvirus 6A (strain Uganda-1102) (HHV-6 variant A) (Human Blymphotropic virus),IC50,52000.0,nM,4.28
+CHEMBL292621,CCOC(=O)C1CNc2c(OC)cc(Cc3cnc(N)nc3N)c(OC)c2C1,CHEMBL2627,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,220.0,nM,6.66
+CHEMBL19332,O=C(O)C(=O)CC(=O)c1ccccc1,CHEMBL5375,RNA polymerase,RNA_synthesis_inhibitor,Hepatitis C virus,IC50,5700.0,nM,5.24
+CHEMBL310807,COc1ccc(C(=O)OCc2ccc3nc(N)nc(N)c3c2)cc1OC,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,66.0,nM,7.18
+CHEMBL3978278,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3cc(C)c4nnn(Cc5ccc(F)cc5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,1.8,nM,8.74
+CHEMBL123276,Nc1nc(N)c2c(n1)CCC(CNc1cccc(Br)c1)C2,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,30.0,nM,7.52
+CHEMBL202580,O=C1/C(=C/c2ccc(Cl)c(Cl)c2)SC(=S)N1NS(=O)(=O)c1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,200.0,nM,6.7
+CHEMBL4171156,Cc1[nH]c(C(=O)Nc2ccc(C(=O)N[C@@H](C)c3n[nH]c(=O)o3)cc2OCCNC(=O)OC(C)(C)C)c(Cl)c1Cl,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,1600.0,nM,5.8
+CHEMBL6885,Nc1ccc2nc(N)nc(N)c2c1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,26915.35,nM,4.57
+CHEMBL3883815,O=C1C(=O)N(CCN2CCN(NCc3ccc([N+](=O)[O-])o3)CC2)c2ccccc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,20200.0,nM,4.7
+CHEMBL4460481,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C3CCc4cc(B(O)O)ccc43)S(C)(=O)=O)c(C3CC3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,9.2,nM,8.04
+CHEMBL280374,COc1c(C(C)C)cc(Cc2cnc(N)nc2N)cc1C(C)C,CHEMBL3963,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium berghei str. ANKA,IC50,23.0,nM,7.64
+CHEMBL336725,CS(=O)(=O)Oc1ccccc1Cc1cnc(N)nc1N,CHEMBL2575,Dihydrofolate reductase,folate_pathway_inhibitor,Gallus gallus,Ki,22908.68,nM,4.64
+CHEMBL359523,O=C(O)c1ncnc2c1nc(-c1ccoc1)n2C1CCCCC1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,1600.0,nM,5.8
+CHEMBL174433,CCc1c(OC)cc(Cc2cnc(N)nc2N)cc1OC,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,9.9,nM,8.0
+CHEMBL6142662,Cc1cc(NS(=O)(=O)c2ccc(Nc3nc(-c4ccc(Cl)cc4)cs3)cc2)no1,CHEMBL6196181,RNA polymerase,RNA_synthesis_inhibitor,Crimean-Congo hemorrhagic fever virus,IC50,62900.0,nM,4.2
+CHEMBL201236,C/C(=C1/SC(=S)N(NS(=O)(=O)c2ccccc2)C1=O)c1ccc(Cl)c(Cl)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,600.0,nM,6.22
+CHEMBL280884,Nc1ncc(Cc2ccc(Cl)cc2)c(N)n1,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,354.81,nM,6.45
+CHEMBL3628525,CCN1CCN(CCCOc2ccc(Nc3c(C(=O)O)cnc4ccc(C(F)(F)F)cc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,7910.0,nM,5.1
+CHEMBL1162149,CC(=O)Nc1ccc(/C=C/c2ccc(N=C=S)cc2S(=O)(=O)O)c(S(=O)(=O)O)c1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,32300.0,nM,4.49
+CHEMBL33633,CC1(C)N=C(N)N=C(N)N1c1ccc(Cl)c(CSc2ccccc2)c1,CHEMBL2575,Dihydrofolate reductase,folate_pathway_inhibitor,Gallus gallus,Ki,26.3,nM,7.58
+CHEMBL3114200,CCNC(=O)Nc1nc2cc(-c3cncc(OC)c3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,6.0,nM,8.22
+CHEMBL183179,CCNc1ncnc2nc(-c3ccccc3)c(-c3ccccc3)nc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,16000.0,nM,4.8
+CHEMBL202934,CCCCS(=O)(=O)NN1C(=O)/C(=C/c2ccc(Cl)c(Cl)c2)SC1=S,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,700.0,nM,6.16
+CHEMBL309792,COc1ccc(C(=O)OCc2ccc3nc(N)nc(N)c3c2)c(OC)c1OC,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,140.0,nM,6.85
+CHEMBL416376,COc1cc(COc2ccc(Cc3cnc(N)nc3N)cc2)cc(OC)c1OC,CHEMBL1939,Dihydrofolate reductase,folate_pathway_inhibitor,Plasmodium falciparum K1,Ki,1.3,nM,8.89
+CHEMBL3604888,CC(C)Nc1ncc(-c2cc(F)c(O)c(F)c2)c(-c2ccc(N3CCN(C)CC3)cc2)n1,CHEMBL3297641,Ribosomal protein,protein_synthesis_inhibitor,Mus musculus,EC50,610.0,nM,6.21
+CHEMBL5183748,COC(=O)C1CCN(C(=O)Cc2ccc(NCc3cnc4nc(N)nc(N)c4n3)cc2)CC1,CHEMBL6195481,Dihydrofolate reductase,folate_pathway_inhibitor,Trypanosoma brucei brucei,IC50,620.0,nM,6.21
+CHEMBL279273,Nc1ncc(Cc2ccc(O)c(O)c2)c(N)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,346.74,nM,6.46
+CHEMBL3114209,CCNC(=O)Nc1nc2cc(-c3ccc(=O)n(CCOC)c3)c(=O)n(C(C)C)c2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,175.0,nM,6.76
+CHEMBL3137312,COc1c(-c2ccc3cc(NS(C)(=O)=O)ccc3c2)cc(-n2ccc(=O)[nH]c2=O)cc1C(C)(C)C,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,1.8,nM,8.74
+CHEMBL2017856,O=C(O)/C=C/c1ccc(NC(=O)C2(NC(=O)c3ccc4c(C5CCCCC5)c5n(c4c3)CCCc3ccccc3-5)CCCC2)cc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,3390.0,nM,5.47
+CHEMBL333769,Nc1ccc(Sc2cccc3nc(N)nc(N)c23)cc1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,60.0,nM,7.22
+CHEMBL4635092,CC(C)OC(=O)[C@H](C)N[P@](=O)(OC[C@H]1O[C@@H](n2ccc(=O)[nH]c2=O)[C@](Cl)(Br)[C@@H]1OC(=O)[C@@H](N)C(C)C)Oc1cccc2ccccc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,94.0,nM,7.03
+CHEMBL1818107,Nc1nc(N)c2ccc(-c3ccccc3)cc2n1,CHEMBL1681620,Dihydrofolate reductase,folate_pathway_inhibitor,Staphylococcus aureus,Ki,9.1,nM,8.04
+CHEMBL53516,CCc1cc(Cc2cnc(N)nc2N)cc(CO)c1CO,CHEMBL4888,Dihydrofolate reductase,folate_pathway_inhibitor,Salmonella enterica subsp. enterica serovar Typhi,Ki,10.96,nM,7.96
+CHEMBL2376079,CCOC(=O)c1nc(N)sc1Sc1nc2ccc(Cl)cc2c(=O)n1-c1ccccc1,CHEMBL1075051,Dihydrofolate reductase,folate_pathway_inhibitor,Bos taurus,IC50,3000.0,nM,5.52
+CHEMBL2382325,Nc1nc(N)c2cc(Nc3cc(F)c(F)c(F)c3)cnc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,5200.0,nM,5.28
+CHEMBL118316,Nc1nc(N)c2c(Sc3ccc(Br)cc3)cccc2n1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,30.0,nM,7.52
+CHEMBL1232702,COC(=O)C1CCN(C(=O)c2ccc(N(C)Cc3cnc4nc(N)nc(N)c4n3)cc2)CC1,CHEMBL4614,Dihydrofolate reductase,folate_pathway_inhibitor,Leishmania major,IC50,260.0,nM,6.58
+CHEMBL3883348,COc1ccc2c(c1)C(=O)C(=O)N2CCN1CCN(NCc2cccc(Cl)c2Cl)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,73000.0,nM,4.14
+CHEMBL371538,COc1cccc(Cn2cccc2/C(O)=C/C(=O)C(=O)O)c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,7600.0,nM,5.12
+CHEMBL2335417,CCc1nc(N)nc(N)c1C#CC(C)c1cc(OC)cc(N2CCOCC2)c1,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,23.0,nM,7.64
+CHEMBL54949,Oc1cc(Nc2cccc(Cl)c2)nc(O)n1,CHEMBL4320,DNA topoisomerase,DNA_synthesis_inhibitor,Bacillus subtilis (strain 168),Ki,25003.45,nM,4.6
+CHEMBL604709,CCn1c2ccccc2c2cc(N(C)Cc3coc4nc(N)nc(N)c34)ccc21,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,22600.0,nM,4.65
+CHEMBL194466,O=C(O)C(=O)/C=C(\O)c1cccn1Cc1ccc2ccccc2c1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,13000.0,nM,4.89
+CHEMBL82825,CC1CC2N=C(N)N=C(N)C2CC1C,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,790.0,nM,6.1
+CHEMBL3628446,NNC(=O)c1cnc2ccc(F)cc2c1Nc1ccc(NCCCN2CCOCC2)cc1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,18670.0,nM,4.73
+CHEMBL219624,COc1cc(CC#Cc2cnc(N)nc2N)cc(OC)c1OC,CHEMBL2329,Dihydrofolate reductase,folate_pathway_inhibitor,Candida albicans,IC50,820.0,nM,6.09
+CHEMBL3273852,CN(CC1=Nc2c(N)nc(N)nc2N(Cc2ccccc2)C1)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1,CHEMBL2902,Dihydrofolate reductase,folate_pathway_inhibitor,Lactobacillus casei,IC50,740.0,nM,6.13
+CHEMBL158113,Nc1nc(Cl)cc(NCc2ccccc2)n1,CHEMBL4320,DNA topoisomerase,DNA_synthesis_inhibitor,Bacillus subtilis (strain 168),Ki,17000.0,nM,4.77
+CHEMBL3263617,CCNC(=O)Nc1nc2cc(-c3cc(C(C)C)n(C)c(=O)c3)c(OCC3CCOC3)nc2s1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,8.0,nM,8.1
+CHEMBL4639827,CC(C)OC(=O)[C@H](C)N[P@](=O)(OC[C@H]1O[C@@H](n2ccc(=O)[nH]c2=O)[C@](Cl)(Br)[C@@H]1OC(=O)[C@@H](N)C(C)C)Oc1ccccc1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,156.0,nM,6.81
+CHEMBL372525,O=C(O)C(=O)/C=C(O)/C=C/c1c[nH]c2ccc(Cl)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,18000.0,nM,4.75
+CHEMBL4089648,COC(=O)CCC(=O)N1CCC(NC(=O)c2[nH]c(C)c(Cl)c2Cl)CC1,CHEMBL1826,DNA gyrase,DNA_synthesis_inhibitor,Escherichia coli,IC50,20000.0,nM,4.7
+CHEMBL3958500,CNC(=O)c1c(-c2ccc(F)cc2)oc2cc(N(C)S(C)(=O)=O)c(-c3ccc4nc(CNC(C)=O)n(Cc5ccc(F)cc5)c(=O)c4c3)cc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,1.1,nM,8.96
+CHEMBL3884510,O=C1C(=O)N(CCN2CCN(NCc3ccccc3OCc3ccccc3)CC2)c2ccc(F)cc21,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,70100.0,nM,4.15
+CHEMBL185589,O=C(NS(=O)(=O)C(F)(F)F)c1nc(-c2cccs2)nc(O)c1O,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,6200.0,nM,5.21
+CHEMBL418584,COCCOc1ccc(Cc2cnc(N)nc2N)cc1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,398.11,nM,6.4
+CHEMBL199961,CCOC(=O)c1c(NC(=O)NS(=O)(=O)c2nccn2C)sc2c1CCC(C)(C)C2,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,IC50,80.0,nM,7.1
+CHEMBL3628451,CCN1CCN(CCCNc2ccc(Nc3c(C(=O)NN)cnc4ccccc34)cc2)CC1,CHEMBL3085613,DNA gyrase,DNA_synthesis_inhibitor,Mycobacterium smegmatis,IC50,10830.0,nM,4.96
+CHEMBL3980903,Cn1cc(-c2c(N)nc(N)nc2C2CC2)c2ccccc21,CHEMBL2425,Dihydrofolate reductase,folate_pathway_inhibitor,Toxoplasma gondii,IC50,460.0,nM,6.34
+CHEMBL2158050,COc1ccc2ncc(F)c([C@@H](O)CC[C@@H]3CCN(CCSc4cccs4)C[C@@H]3C(=O)O)c2c1,CHEMBL2424506,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,125.0,nM,6.9
+CHEMBL19772,Nc1ncc(Cc2cccc(F)c2)c(N)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,Ki,588.84,nM,6.23
+CHEMBL5407162,Nc1nc(N)c2c(ccc3c2ccn3Cc2ccc(C(=O)O)c3ccccc23)n1,CHEMBL1809,Dihydrofolate reductase,folate_pathway_inhibitor,Escherichia coli,IC50,163.9,nM,6.79
+CHEMBL493717,CCN(Cc1ccccc1)c1ccc2nc(N)nc(N)c2c1,CHEMBL5457,Dihydrofolate reductase,folate_pathway_inhibitor,Mycobacterium avium,IC50,1.1,nM,8.96
+CHEMBL4641335,CC(C)OC(=O)[C@H](C)N[P@](=O)(OC[C@H]1O[C@@H](n2ccc(=O)[nH]c2=O)[C@](Cl)(Br)[C@@H]1O)Oc1cccc2ccccc12,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,106.0,nM,6.97
+CHEMBL3735431,CCNC(=O)Nc1nc(CO)c(-c2ccc[nH]2)s1,CHEMBL1921666,DNA gyrase,DNA_synthesis_inhibitor,Staphylococcus aureus,IC50,2500.0,nM,5.6
+CHEMBL427605,Nc1nc(N)c2c(Sc3ccc(Cl)c(Cl)c3)cccc2n1,CHEMBL2363,Dihydrofolate reductase,folate_pathway_inhibitor,Rattus norvegicus,IC50,199.53,nM,6.7
+CHEMBL91834,O=C([O-])P(=O)([O-])Oc1ccccc1.[Na+].[Na+],CHEMBL1872,DNA polymerase,DNA_synthesis_inhibitor,Herpes simplex virus (type 1 / strain 17),IC50,79000.0,nM,4.1
+CHEMBL4083322,CCCC(=O)Nc1ccn([C@@H]2O[C@H](CO[P@@](=O)(N[C@@H](C)C(=O)OC(C)C)Oc3ccccc3)[C@@H](O)[C@@]2(C)F)c(=O)n1,CHEMBL4296320,RNA polymerase,RNA_synthesis_inhibitor,Hepacivirus hominis,EC50,366.0,nM,6.44

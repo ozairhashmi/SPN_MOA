@@ -1,0 +1,3 @@
+consensus_rank,target,target_label,rank_product,mean_rank,best_rank,worst_rank,mean_consensus_z,best_consensus_z,borda,mean_affinity,n_actives,n_background
+1,1ZFJ,1ZFJ (INOSINE MONOPHOSPHATE DEHYDROGENASE),1.149,1.2,1,2,-2.3677,-3.2409,9,-7.08,5,4
+2,3FN5,3FN5 (Sortase A),1.741,1.8,1,2,-1.745,-2.7618,6,-7.718,5,4

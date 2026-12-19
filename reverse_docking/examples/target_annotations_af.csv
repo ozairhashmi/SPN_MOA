@@ -1,0 +1,30 @@
+target,uniprot,gene,description,category,note
+AF-P0DB08,P0DB08,folP,Dihydropteroate synthase,alphafold,dihydropteroate synthase - sulfonamide target
+AF-Q5XCA6,Q5XCA6,folK,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase,alphafold,"6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase"
+AF-P0C0C1,P0C0C1,folE,GTP cyclohydrolase 1,alphafold,GTP cyclohydrolase I
+AF-Q5XCX7,Q5XCX7,murA,UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1,alphafold,UDP-GlcNAc enolpyruvyl transferase - fosfomycin target
+AF-Q5XCA5,Q5XCA5,murB,UDP-N-acetylenolpyruvoylglucosamine reductase,alphafold,UDP-N-acetylenolpyruvoylglucosamine reductase
+AF-Q1JNC1,Q1JNC1,murC,UDP-N-acetylmuramate--L-alanine ligase,alphafold,UDP-N-acetylmuramate--L-alanine ligase
+AF-P0C0D7,P0C0D7,murD,UDP-N-acetylmuramoylalanine--D-glutamate ligase,alphafold,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase
+AF-Q9A196,Q9A196,murE,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--L-lysine ligase,alphafold,UDP-N-acetylmuramoyl-tripeptide synthetase
+AF-Q99Z35,Q99Z35,murF,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,alphafold,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+AF-P0DB43,P0DB43,mraY,Phospho-N-acetylmuramoyl-pentapeptide-transferase,alphafold,phospho-N-acetylmuramoyl-pentapeptide-transferase
+AF-Q1JG11,Q1JG11,murG,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,alphafold,N-acetylglucosaminyl transferase
+AF-A2RDW0,A2RDW0,ddl,D-alanine--D-alanine ligase,alphafold,D-alanine--D-alanine ligase - D-cycloserine target
+AF-A2RCT3,A2RCT3,alr,Alanine racemase,alphafold,alanine racemase - D-cycloserine target
+AF-Q8P116,Q8P116,gyrA,DNA gyrase subunit A,alphafold,DNA gyrase subunit A - fluoroquinolone target
+AF-P0DG05,P0DG05,gyrB,DNA gyrase subunit B,alphafold,DNA gyrase subunit B - novobiocin/ATP-site target
+AF-Q5XCJ9,Q5XCJ9,parC,DNA topoisomerase 4 subunit A,alphafold,topoisomerase IV subunit A - fluoroquinolone target
+AF-A0A0H2UU62,A0A0H2UU62,parE,DNA topoisomerase 4 subunit B,alphafold,topoisomerase IV subunit B
+AF-Q99YD4,Q99YD4,fabK,Probable nitronate monooxygenase,alphafold,trans-2-enoyl-ACP reductase II - triclosan-insensitive isoform
+AF-P64110,P64110,fabZ,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,alphafold,3-hydroxyacyl-ACP dehydratase
+AF-A2RCX0,A2RCX0,fabH,Beta-ketoacyl-[acyl-carrier-protein] synthase III,alphafold,beta-ketoacyl-ACP synthase III
+AF-Q1J744,Q1J744,thyA,Thymidylate synthase,alphafold,thymidylate synthase
+AF-P0DG43,P0DG43,ileS,Isoleucine--tRNA ligase,alphafold,isoleucyl-tRNA synthetase - mupirocin target
+AF-Q99YV7,Q99YV7,ftsZ,Cell division protein FtsZ,alphafold,cell division protein FtsZ
+AF-A2RF66,A2RF66,lspA,Lipoprotein signal peptidase,alphafold,lipoprotein signal peptidase II - globomycin target
+AF-P0DC62,P0DC62,nadD,Probable nicotinate-nucleotide adenylyltransferase,alphafold,nicotinate-nucleotide adenylyltransferase
+AF-P0DC03,P0DC03,tmk,Thymidylate kinase,alphafold,thymidylate kinase
+AF-Q8NZF8,Q8NZF8,pyrG,CTP synthase,alphafold,CTP synthase
+AF-A0A0H2UUM4,A0A0H2UUM4,dyr,dihydrofolate reductase,alphafold,dihydrofolate reductase - trimethoprim/methotrexate target
+AF-Q99YK1,Q99YK1,pbpX,penicillin binding protein 2X,alphafold,penicillin-binding protein 2X - beta-lactam target

@@ -1,0 +1,6 @@
+id,smiles,role,mic_uM,known_target,note
+FAS-I-53a,[N+](=O)([O-])C1=CC=C(C=C1)/C=C/C(=O)C1=NC=CC=C1,active,15.6,,(E)-3-(4-nitrophenyl)-1-(pyridin-2-yl)prop-2-en-1-one
+BA-II-19,ClC1=C(C=CC=C1Cl)NC(NNC(=O)C1=CC=C(C=C1)Cl)=S,active,62.5,,"4-(2,3-dichlorophenyl)-1-[(4-chlorophenyl)carbonyl]thiosemicarbazide"
+MTM-II-62,BrC=1C=C(C=CC1)C(C=1C(=NN(C1O)C1=CC=CC=C1)C)C=1C(=NN(C1O)C1=CC=CC=C1)C,active,125.0,,"4,4'-((3-bromophenyl)methylene)bis(3-methyl-1-phenyl-1H-pyrazol-5-ol)"
+MTM-II-41,C1=C(C=CC2=CC=CC=C12)C(C=1C(=NN(C1O)C1=CC=CC=C1)C)C=1C(=NN(C1O)C1=CC=CC=C1)C,active,125.0,,"4,4'-(naphthalen-2-ylmethylene)bis(3-methyl-1-phenyl-1H-pyrazol-5-ol)"
+MTM-I-74,[N+](=O)([O-])C1=C(C=CC=C1)C(C=1C(=NN(C1O)C1=CC=CC=C1)C)C=1C(=NN(C1O)C1=CC=CC=C1)C,active,250.0,,"4,4'-((2-nitrophenyl)methylene)bis(3-methyl-1-phenyl-1H-pyrazol-5-ol)"

@@ -1,0 +1,11 @@
+id,smiles,role,mic_uM,known_target,note
+FSH-II-53,CC(=O)OC1CC[C@@]2(C)C(=CCC3C2CC[C@]2(C)C(/C(C)=N/Nc4nc(-c5ccc([N+](=O)[O-])cc5)cs4)=CCC32),assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669
+MIF-II-34,CCCCCCCCS(=O)(=O)Oc1ccc2c(C)cc(=O)oc2c1,assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669
+BA-III-25,O=C(CSc1nnc(-c2ccncc2)n1-c1ccccc1)c1ccc(-c2ccccc2)cc1,assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669
+BA-III-21,O=C(CSc1nnc(-c2ccccc2)n1-c1ccccc1)c1ccc(-c2ccccc2)cc1,assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669
+RR-II-35a,CCCc1ccc(S(=O)(=O)N/N=C2\CC(C)(C)Cc3c2cnn3-c2ccccc2)cc1,assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669
+FSH-II-195,C[C@]12CC[C@H](O)CC1CCC1C2CC[C@]2(C)/C(=N/NC(=S)Nc3cccc([N+](=O)[O-])c3)CCC12,assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669
+SH-I-70,O=C(CSc1nnc(-c2ccccc2)o1)c1ccc(Cl)cc1,assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669
+SH-I-79,O=C(CSc1nnc(-c2cccnc2)o1)c1cc2ccccc2oc1=O,assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669
+RR-I-157a,CC1(C)C/C(=N\NC(=S)Nc2cccc(Br)c2)c2cnn(-c3ccccc3)c2C1,assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669
+HW-I-79a,Cc1ccc(C(=O)CSc2nc3ccccc3c(=O)n2-c2cccc(Br)c2)cc1,assayed_inactive,,,MIC > 500 uM against S. pneumoniae ATCC 700669

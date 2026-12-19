@@ -1,0 +1,11 @@
+id,smiles,role,mic_uM,known_target,note
+trimethoprim,COC1=CC(=CC(=C1OC)OC)CC2=CN=C(N=C2N)N,control,,"dihydrofolate reductase, folA, dyr, dfr",dihydrofolate reductase (FolA)
+sulfamethoxazole,CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N,control,,"dihydropteroate synthase, folP",dihydropteroate synthase (FolP)
+ciprofloxacin,C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O,control,,"DNA gyrase, topoisomerase 4, gyrA, parC",DNA gyrase / topoisomerase IV
+levofloxacin,CC1COC2=C3N1C=C(C(=O)C3=CC(=C2N4CCN(CC4)C)F)C(=O)O,control,,"DNA gyrase, topoisomerase 4, gyrA, parC",DNA gyrase / topoisomerase IV
+novobiocin,CC1=C(C=CC2=C1OC(=O)C(=C2O)NC(=O)C3=CC(=C(C=C3)O)CC=C(C)C)OC4C(C(C(C(O4)(C)C)OC)OC(=O)N)O,control,,"DNA gyrase subunit B, gyrB",DNA gyrase B ATPase
+fosfomycin,CC1C(O1)P(=O)(O)O,control,,"carboxyvinyltransferase, murA",UDP-GlcNAc enolpyruvyl transferase (MurA)
+D-cycloserine,C1C(C(=O)NO1)N,control,,"alanine racemase, D-alanine--D-alanine ligase, alr, ddl",alanine racemase (Alr) / D-Ala-D-Ala ligase (Ddl)
+triclosan,C1=CC(=C(C=C1Cl)O)OC2=C(C=C(C=C2)Cl)Cl,control,,"enoyl-[acyl-carrier-protein] reductase, fabK, fabI",enoyl-ACP reductase (FabK/FabI)
+benzylpenicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C,control,,"penicillin binding protein, pbpX, pbp2X",penicillin-binding protein transpeptidase
+methotrexate,CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)NC(CCC(=O)O)C(=O)O,control,,"dihydrofolate reductase, folA, dyr, dfr",dihydrofolate reductase (FolA)
